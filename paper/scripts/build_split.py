@@ -6,18 +6,20 @@ applies that paper's replacement prose, renumbers figures, tables, supplementary
 references within each paper, restyles the tables and writes a .docx and a .pdf per document.
 
 The sources are never written to. Idempotent: rerunning replaces the outputs."""
-import re, sys, shutil, subprocess, copy, io
+import re, sys, shutil, subprocess, copy, io, json
 from pathlib import Path
 import docx
 from docx.oxml.ns import qn
+from docx.shared import Mm
 from docx.text.paragraph import Paragraph
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import split, tablestyle
+import split, tablestyle, suppmap
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC_M = ROOT/"paper/manuscript/TWINKLE_manuscript_reorganized_clean.docx"
 SRC_S = ROOT/"paper/manuscript/TWINKLE_supplement_matched_clean.docx"
 OUT = ROOT/"paper/split"
+PROM = ROOT/"paper/figures/promoted"       # figs_promoted.py: the same figures at main-figure size
 SOFFICE = Path("/root/.claude/skills/synced/3d10b2ed-e9f6-469c-a84d-962744ee6577_73ff2e28-79b8-4e93-afa1-497220c20aec/docx/scripts/office/soffice.py")
 XMLSPACE = "{http://www.w3.org/XML/1998/namespace}space"
 dangling = []
@@ -173,6 +175,14 @@ def build_main(paper):
     tablestyle.normalize(d)
     return d, cited, dropped
 
+def main_render(old):
+    """(png, width in mm) of the main-figure rendering of supplementary figure `old`, if there is one"""
+    stems = suppmap.FILES.get(old, ([], ""))[0]
+    sizes = json.loads((PROM/"sizes.json").read_text()) if (PROM/"sizes.json").exists() else {}
+    if len(stems) != 1 or stems[0] not in sizes: return None
+    png = PROM/f"{stems[0]}.png"
+    return (png, sizes[stems[0]]["width_mm"]) if png.exists() else None
+
 def promote(d, paper):
     """move the supplementary figures this paper promotes into its figure legends, images and all"""
     if not split.PROMOTE[paper]: return
@@ -180,8 +190,18 @@ def promote(d, paper):
     anchor = next(e for e in d.element.body.iterchildren()          # the legend of this paper's first figure
                   if e.tag == qn("w:p") and txt(e).strip().startswith("Figure 1."))
     for old in sorted(split.PROMOTE[paper], key=lambda k: split.PROMOTE[paper][k]):
+        main = main_render(old)
         for i in blocks[("F", old)]:
             p = copy.deepcopy(items[i])
+            drawn = p.find(".//"+qn("w:drawing")) is not None
+            if drawn and main:                                    # a main figure carries the paper's ink at 7 pt type,
+                png, w = main                                     # not the supplement's black labels shrunk to fit
+                for r in list(p.iter(qn("w:r"))):
+                    if r.findall(qn("w:drawing")): r.getparent().remove(r)
+                anchor.addnext(p); anchor = p
+                Paragraph(p, d).add_run().add_picture(str(png), width=Mm(w))
+                print(f"  paper {paper}: S{old} -> Figure {split.PROMOTE[paper][old]} from {png.name} at {w} mm")
+                continue
             for blip in p.iter(qn("a:blip")):                     # the image is copied into this package, not shared
                 rid, _ = d.part.get_or_add_image(io.BytesIO(src.part.related_parts[blip.get(qn("r:embed"))].blob))
                 blip.set(qn("r:embed"), rid)

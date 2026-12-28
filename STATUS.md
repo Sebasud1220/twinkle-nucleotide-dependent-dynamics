@@ -152,3 +152,11 @@ README, whose 274 other files are byte-identical copies of files in `paper/`, `f
 `analysis/`. `README.md` says how to rebuild both. Nothing secret was found in the project: no keys,
 tokens, `.env` files or credentials, and no virtual environments or installed packages. GitHub warns
 about the two talk decks (60 and 54 MB); they are under its 100 MB limit and were pushed as they are.
+
+## The promoted figures at main-figure size, 28 December 2026
+`paper/scripts/figs_promoted.py` re-exports the two supplementary figures that paper 2 promotes, at
+main-figure size and in the paper's ink: Figure 2 (old S17) goes from 123 to 155 mm wide and its
+labels from 4.9 to 7.0 pt, Figure 3 (old S7) from 170 to 178 mm and 6.4 to 7.0 pt. Scaling type in
+a converted vector moves hand-placed text, so the script infers each element's alignment from the
+file and keeps it; both figures were rendered and read by eye. `build_split.py` now embeds these
+renderings instead of copying the supplement's black-label images.

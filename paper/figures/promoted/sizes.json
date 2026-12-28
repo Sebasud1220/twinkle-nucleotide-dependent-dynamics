@@ -1,0 +1,18 @@
+{
+ "FigS07": {
+  "becomes": "Figure 3, from Supplementary Figure S7",
+  "height_mm": 153.9,
+  "past_right_edge_pt": 0.0,
+  "type_before_pt": 6.36,
+  "type_pt": 7.0,
+  "width_mm": 178.0
+ },
+ "FigS11": {
+  "becomes": "Figure 2, from Supplementary Figure S17",
+  "height_mm": 220.0,
+  "past_right_edge_pt": 0.0,
+  "type_before_pt": 4.88,
+  "type_pt": 7.0,
+  "width_mm": 155.0
+ }
+}

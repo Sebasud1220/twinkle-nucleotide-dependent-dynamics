@@ -84,7 +84,28 @@ Both papers, and the one-paper version as well
   "Step 2." and "Step 3." in `build_manuscript.py`, which the pass cannot match. This was a bug in
   the single manuscript too, and it is fixed there.
 
+## The promoted figures, 28 December 2026
+Paper 2's Figures 2 and 3 are no longer the supplement's renderings. `paper/scripts/figs_promoted.py`
+re-exports them at main-figure size from the colour versions, so they carry the paper's ink rather
+than the supplement's black labels, and scales the type up by exactly what the document scales the
+canvas down, so the labels land at 7 pt like every other main figure:
+
+| Paper 2 | Was | Width | Labels |
+|---|---|---|---|
+| Figure 2 | Supplementary Figure S17 (`FigS11`) | 123 → 155 mm | 4.9 → 7.0 pt |
+| Figure 3 | Supplementary Figure S7 (`FigS07`) | 170 → 178 mm | 6.4 → 7.0 pt |
+
+Scaling type in a converted vector moves text that was placed by hand: these files split a legend
+row such as "UTP + ssDNA (1)" into three text elements at fixed x, and right-align the y-axis
+numbers by their x. The script works out each element's alignment from the file itself and keeps it,
+so rows reflow from their left edge and columns of numbers keep their right edge. Both figures were
+rendered and checked by eye afterwards. `build_split.py` embeds them at the widths in
+`paper/figures/promoted/sizes.json`; the supplement of the one paper still uses the black-label
+versions, as its own rule asks.
+
 ## Not done
-- The promoted figures keep the supplement's rendering: all-black labels, sized for a supplement
-  page. Re-exporting them at main-figure width would suit them better.
 - The two drafts have not been read again after these repairs.
+- Figure 2 is a full-page figure, so its legend falls on the following page.
+- Figure 2 keeps the vertical reference lines at 1, 2, 4, 6 and 12 apparent subunits that the
+  archive figure draws. They mark subunit positions rather than ruling the panel, but they are the
+  only lines of that kind in either paper's main figures.
