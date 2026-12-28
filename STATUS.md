@@ -141,3 +141,14 @@ step markers "(1)(2)(3)" as citations, so Figure 10 read "(3) One route … (1) 
 markers are now "Step 1." to "Step 3." in `paper/scripts/build_manuscript.py`, and the one paper was
 rebuilt through the full chain. Both drafts, the manuscript, the supplement, the NAR mock and
 `deliverables/` are rebuilt from these sources; 418 outputs hashed.
+
+## The repository, 28 December 2026
+The project now lives in the private GitHub repository
+`Sebasud1220/twinkle-nucleotide-dependent-dynamics`, at the root of its checkout, and work continues
+there. Five commits carry it: the pipeline and notes, the source material and system builds, the
+figures, the paper, and the talk. Two kinds of build output are deliberately untracked and stay on
+disk: the thirteen solvated `simulations/*/system.cif` files, and `deliverables/` apart from its
+README, whose 274 other files are byte-identical copies of files in `paper/`, `figures/` and
+`analysis/`. `README.md` says how to rebuild both. Nothing secret was found in the project: no keys,
+tokens, `.env` files or credentials, and no virtual environments or installed packages. GitHub warns
+about the two talk decks (60 and 54 MB); they are under its 100 MB limit and were pushed as they are.
