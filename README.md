@@ -33,8 +33,8 @@ hpc/           Slurm submission. submit_production.sh refuses to run without
 analysis/      Analysis code and the CSV/JSON summaries it writes. Trajectories are never loaded
                into an LLM context.
 figures/       Figure generation (Python and R) and the rendered figures, including PyMOL sessions.
-paper/         The manuscript and supplement: build scripts, tracked and clean .docx, PDFs, the NAR
-               mock, and paper/split/, the two-paper division of the same work.
+paper/         The manuscript and supplement: build scripts, tracked and clean .docx, PDFs and the
+               NAR mock. One paper, one supplement; there is no split version.
 talk/          The 20-minute talk with its animations.
 movies/        Movie scripts. They read real trajectories only and refuse test data.
 reports/       Resource estimates and QC reports.

@@ -1125,27 +1125,6 @@ outputs:
       paper/figures/Fig8_model.svg:
         bytes: 940402
         sha256: 5611483d77326cde7f15fab1365269156968a8f3a7849d76e6767565b2d5755b
-      paper/figures/promoted/FigS07.pdf:
-        bytes: 24369
-        sha256: 937d5a9f5bdf04ca3b60a912788a68d3655a6ac0909a1b2332019d908d3a2f07
-      paper/figures/promoted/FigS07.png:
-        bytes: 577050
-        sha256: bfb2122320c40e9b055946cca4d3ab4d1181ac4df21790f0471faf392284a417
-      paper/figures/promoted/FigS07.svg:
-        bytes: 30801
-        sha256: 0e75f7e0945953c1933a85040486a9d14bbb061bf1a4eb2e7803036619978adf
-      paper/figures/promoted/FigS11.pdf:
-        bytes: 99289
-        sha256: 3fa336b5080a1612e08d5af6733f9f5ab8226c5ad65f373cea3b14c093dcd3be
-      paper/figures/promoted/FigS11.png:
-        bytes: 1497789
-        sha256: 2d3f9053892e68d6be2a10c2eb76231a5444f1ef80c85ec89df07615c97c16b0
-      paper/figures/promoted/FigS11.svg:
-        bytes: 262449
-        sha256: 69a5e7896652afcd53f0aeaec921db3a449202632fd79cc3d22dddf1322361a7
-      paper/figures/promoted/sizes.json:
-        bytes: 378
-        sha256: 41b81c2845c52e68f509018a6879edf6b753eab45cb6cc8bb815cf34e11420d7
       paper/figures/supp/FigS02_trap.pdf:
         bytes: 23958
         sha256: 39b5e4d29583c20134ec67f5775dc8c580f3ffab4798992a613842e1bb8dbd3d
@@ -1803,36 +1782,6 @@ outputs:
       paper/manuscript/TWINKLE_supplement_matched_clean.pdf:
         bytes: 6171632
         sha256: 3596e881b63e6a56c2665127debc7aeb8a71c37f9736cf9524d6cf0f55311b2e
-  paper/split:
-    made_by: paper/scripts/build_split.py
-    files:
-      paper/split/README.md:
-        bytes: 6563
-        sha256: f6a562731138a93717af8e70e780f07c07168f3099d155ca3fb3a1af673340de
-      paper/split/paper1/TWINKLE_paper1.docx:
-        bytes: 7467421
-        sha256: 7fb0d29d084474f1c6c601891d222b7082d0387ad782779077a82075ff89b973
-      paper/split/paper1/TWINKLE_paper1.pdf:
-        bytes: 2546202
-        sha256: 58225a32e0e6d2ecf9bd89505ae460ce122ef7dfe389dba175491efd28ce9742
-      paper/split/paper1/TWINKLE_paper1_supplement.docx:
-        bytes: 13413390
-        sha256: 6bbf305f4deaac43f3326fccc33fa35e1672aa9b358d56bf11242d4ad14be410
-      paper/split/paper1/TWINKLE_paper1_supplement.pdf:
-        bytes: 3309728
-        sha256: 379dbc00e526d407059953abab6ff6ea22db12fa8b5f6347ff63eebe07e9e548
-      paper/split/paper2/TWINKLE_paper2.docx:
-        bytes: 9277206
-        sha256: 00fca6962498620925382fe40b599e186ae4ade8fbac6bdee72f3a3025d7dcf0
-      paper/split/paper2/TWINKLE_paper2.pdf:
-        bytes: 1603940
-        sha256: b51f2fbfbe812f6d33b935b6fd5b8d31176a6be71c0ad1bed50ebf9221095cd1
-      paper/split/paper2/TWINKLE_paper2_supplement.docx:
-        bytes: 13410822
-        sha256: c2f4fdb4986d551b9d176ee8373a50200f269ce612de092d78d18cc560fca5db
-      paper/split/paper2/TWINKLE_paper2_supplement.pdf:
-        bytes: 3134422
-        sha256: d6198bc3c3138ecc7edbe9cd4954ab1babfdc769b3d332a30314b152d3178649
   paper/data:
     made_by: paper/scripts/refit.py
     files:

@@ -184,3 +184,24 @@ gels, the 44 Sanger order folders, and everything belonging to other projects.
 Not resolved: which construct `diff*.csv` and `ibarra*.csv` are; what is in the 17
 analysis-output folders that were catalogued but not opened. Nothing in `inputs/` was
 touched and no figure script was rewired.
+
+## One paper again, 28 December 2026
+
+The two-paper split is withdrawn. The single unified manuscript is the deliverable, and the
+repository now holds only that:
+
+- `paper/manuscript/TWINKLE_manuscript_reorganized.docx` — tracked changes
+- `paper/manuscript/TWINKLE_manuscript_reorganized_clean.docx` / `.pdf` — 41 pp, 10 main figures
+- `paper/manuscript/TWINKLE_supplement_matched_clean.docx` / `.pdf` — 47 pp, Figures S1–S29, Tables S1–S14
+- `paper/manuscript/TWINKLE_manuscript_NAR_mock.pdf` — the NAR mock of the same paper
+- `deliverables/main`, `deliverables/supp`, `deliverables/data`, `deliverables/plots`, `deliverables/R`
+
+Removed: `paper/split/` (both drafts and their supplements), `paper/scripts/split.py`,
+`build_split.py`, `figs_promoted.py`, `paper/figures/promoted/` and `deliverables/split/`.
+They remain in git history at `de7a26a` if the split is ever wanted again. The nine prose
+repairs that lived in `split.py` were fixes for cross-paper references and do not apply to
+the unified paper; the one real bug among them, the Figure 10 step markers being renumbered
+as citations, was fixed in `build_manuscript.py` and is in the unified PDF ("Step 1." …).
+
+The supplementary figures keep their one numbering, S1–S29: nothing is promoted into the
+main text.
