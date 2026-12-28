@@ -160,3 +160,27 @@ labels from 4.9 to 7.0 pt, Figure 3 (old S7) from 170 to 178 mm and 6.4 to 7.0 p
 a converted vector moves hand-placed text, so the script infers each element's alignment from the
 file and keeps it; both figures were rendered and read by eye. `build_split.py` now embeds these
 renderings instead of copying the supplement's black-label images.
+
+## The raw data, 28 December 2026
+
+The shared Drive folder (`1b2XJaXuv3ZcI0q7kWqiNcrelkJNKwJL0`) turned out to be the
+user's whole *Downloads* directory — 171 direct children, 152 of them folders, most
+unrelated to Twinkle. Two subfolders held the data, and both were pulled:
+
+- `Spreadsheets and Data` → the unwinding plate reads (`Raw_R1/R2/R3`), the malachite
+  green hydrolysis workbooks, the filter binding intensities, and ten derived tables.
+- `mass photometry` → 13 Refeyn event-level CSV exports, 44 MB, 2 869 to 45 319 events
+  each.
+
+They now sit in `data/raw/`, `data/processed/` and `data/plotting/`, original names and
+bytes kept in the raw tier. `data/catalogue/drive_index.csv` catalogues all 286 Drive
+entries with their ids; `scripts/15_data_index.py` checksums the three tiers into
+`data/catalogue/index.csv` (33 files, 43.5 MB) and is idempotent.
+
+Left in Drive: the 19 `.mpr` acquisitions (2.3 GB), `WT100.csv` (11.4 MB, over the Drive
+connector's per-file limit), the 16 MB compilation workbooks and the Prism masters, the
+gels, the 44 Sanger order folders, and everything belonging to other projects.
+
+Not resolved: which construct `diff*.csv` and `ibarra*.csv` are; what is in the 17
+analysis-output folders that were catalogued but not opened. Nothing in `inputs/` was
+touched and no figure script was rewired.
