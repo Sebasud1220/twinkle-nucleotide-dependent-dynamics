@@ -1,0 +1,13 @@
+structure,pair,rotation_deg,rise_A,ring_size_if_closed,superposition_rmsd_A
+"8E2L (Lates, cryo-EM)",A->D,58.8,4.87,6.12,0.46
+"8E2L (Lates, cryo-EM)",A->E,58.3,4.98,6.17,0.43
+"8E2L (Lates, cryo-EM)",C->D,58.9,4.95,6.11,0.56
+"8E2L (Lates, cryo-EM)",C->G,65.7,23.73,5.48,6.56
+"8E2L (Lates, cryo-EM)",E->F,58.4,5.07,6.16,0.29
+"8E2L (Lates, cryo-EM)",F->G,64.2,4.46,5.6,6.53
+AF3 hexamer (prepared),A->B,59.8,0.02,6.02,0.1
+AF3 hexamer (prepared),B->C,60.1,0.05,5.99,0.11
+AF3 hexamer (prepared),C->D,59.8,0.06,6.02,0.1
+AF3 hexamer (prepared),D->E,60.0,0.07,6.0,0.15
+AF3 hexamer (prepared),E->F,60.5,0.07,5.95,0.17
+AF3 hexamer (prepared),F->A,59.8,0.08,6.02,0.13

@@ -1,0 +1,58 @@
+nM,sample,trace_light_to_dark,file,scale
+25,WT,1,018_150 nM WT3 11.23.26,0.82
+25,Δtail,1,012_25 nM Hexamer_Tail_R3,0.77
+25,Δtail,2,014_25 nM Hexamer_Tail_R2,0.876
+25,Δtail,3,027_25 nM Hexamer_Tail_R1,0.808
+25,Δcap,16 Dec,015_Apo delta cap_ 25 nM Hexamer_events.csv,1.0
+25,ΔCTT,1,019_25 nM Hexamer_CTT_R2,0.888
+25,ΔPrimase,16 Dec,017_apo delta primase_25 nM hexamer_events.csv,1.0
+100,WT,1,007_600 nM WT 11.23.26,1.074
+100,WT,2,013_600 nM WT2 11.23.26,0.928
+100,WT,3,014_600 nm WT3 11.23.26,0.914
+100,Δtail,1,012_100 nM Hexamer_Tail_R2,0.816
+100,Δtail,2,012_100 nM Hexamer_Tail_R3,0.77
+100,Δtail,3,025_100 nM Hexamer_Tail_R1,0.83
+100,PPGG,1,012_600 nM PPGG 11.23.26,1.074
+100,PPGG,2,018_600 nM PPGG2 11.23.26,0.92
+100,PPGG,3,019_600 nM PPGG3 11.23.26,0.896
+100,ΔZBD,1,006_100 nM Hexamer_ZBD_R2,0.776
+100,ΔZBD,2,010_100 nM Hexamer_ZBD_R3,0.786
+100,Δcap,16 Dec,009_Apo delta cap_100 nM hexamer_events.csv,1.0
+100,ΔCTT,1,013_100 nM Hexamer_CTT_R1,0.812
+100,ΔCTT,2,017_100 nM Hexamer_CTT_R2,0.77
+100,ΔCTT,3,021_100 nM Hexamer_CTT_R3,0.806
+100,ΔPrimase,16 Dec,011_Apo delta primase_100 nM Hexamer_events.csv,1.0
+200,WT,1,006_1200 nM WT 11.23.26,1.074
+200,WT,2,011_1200 nM WT2 11.23.26,0.948
+200,WT,3,012_1200 nM WT3 11.23.26,1.056
+200,Δtail,1,012_200 nM Hexamer_Tail_R3,0.822
+200,Δtail,2,024_200 nM Hexamer_Tail_R1,0.798
+200,Δtail,3,028_200 nM Hexamer_Tail_R2,0.808
+200,PPGG,1,011_1200 nM PPGG 11.23.26,1.03
+200,PPGG,2,016_1200 nM PPGG2 11.23.26,0.916
+200,PPGG,3,017_1200 nM PPGG3 11.23.26,0.924
+200,ΔZBD,1,001_200 nM Hexamer_ZBD,0.882
+200,ΔZBD,2,005_200 nM Hexamer_ZBD_R2,0.82
+200,ΔZBD,3,009_200 nM Hexamer_ZBD_R3,0.78
+200,Δcap,16 Dec,006_Apo Delta CAP_200 nM Hexamer_events.csv,1.0
+200,ΔCTT,1,012_200 nM Hexamer_CTT_R1,0.776
+200,ΔCTT,2,016_200 nM Hexamer_CTT_R2,0.8
+200,ΔCTT,3,020_200 nM Hexamer_CTT_R3,0.77
+200,ΔPrimase,16 Dec,008_Apo delta primase_200 nM Hexamer_events.csv,1.0
+50,WT,1,raw/WT + PPGG 12.14.26/12.14.26/Events/001_300 nM WT _events.csv,1.0
+50,WT,2,015_300 nM WT2 11.23.26,1.0
+50,WT,3,016_300 nM WT3 11.23.26,1.0
+50,Δtail,1,012_50 nM Hexamer_Tail_R3,1.0
+50,Δtail,2,013_50 nM Hexamer_Tail_R2,1.0
+50,Δtail,3,026_50 nM Hexamer_Tail_R1,1.0
+50,PPGG,1,raw/WT + PPGG 12.14.26/12.14.26/Events/001_300 nM PPGG_events.csv,1.0
+50,PPGG,2,020_300 nM PPGG2 11.23.26,1.0
+50,PPGG,3,021_300 nM PPGG3 11.23.26,1.0
+50,ΔZBD,1,003_50 nM Hexamer_ZBD,1.0
+50,Δcap,1,012_apo delta cap_50 nM Hexamer_events.csv,1.0
+50,ΔCTT,1,014_50 nM Hexamer_CTT_R1,1.0
+50,ΔCTT,2,018_50 nM Hexamer_CTT_R2,1.0
+50,ΔCTT,3,022_50 nM Hexamer_CTT_R3,1.0
+50,ΔPrimase,1,014_Apo delta primase_ 50nM Hexamer_events.csv,1.0
+50,ΔPrimase,2,raw/WT + PPGG + Helicase 12.15.26/Events/001_300 nM Helicase_events.csv,1.0
+50,K623A,1,018_Apo K623A_50 nM Hexamer_events.csv,1.0

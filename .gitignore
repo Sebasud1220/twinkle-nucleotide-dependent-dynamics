@@ -5,11 +5,11 @@
 # stays in the repository.
 simulations/*/system.cif
 
-# The packaged bundle: 274 of its 275 files are byte-identical copies of files
-# that are already in paper/, figures/ and analysis/. Rebuild it with
+# The packaged bundle (deliverables/) is tracked, at the user's request, so the
+# ready-to-send set is on GitHub. Most of its files are byte-identical copies of
+# files in paper/, figures/ and analysis/, so git stores them as the same blobs.
+# Rebuild it with
 #   python paper/scripts/95_package.py --force
-deliverables/*
-!deliverables/README.md
 
 # Python and pytest caches
 __pycache__/

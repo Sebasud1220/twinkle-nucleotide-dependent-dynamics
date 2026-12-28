@@ -1,0 +1,20 @@
+job,model,reference,motor_core_rmsd_A,motor_core_rmsd_sd,hexamer_core_rmsd_A
+Δcap GTP,0,WT GTP,3.22,0.01,3.28
+Δcap GTP,1,WT GTP,3.26,0.02,3.34
+Δcap GTP,2,WT GTP,3.26,0.01,3.43
+Δcap GTP,3,WT GTP,3.16,0.01,3.22
+Δcap GTP,4,WT GTP,3.11,0.02,3.19
+Δcap UTP,0,WT UTP+fork,3.81,0.01,4.06
+Δcap UTP,1,WT UTP+fork,3.56,0.03,3.6
+Δcap UTP,2,WT UTP+fork,3.46,0.02,3.56
+Δcap UTP,3,WT UTP+fork,3.98,0.01,4.36
+Δcap UTP,4,WT UTP+fork,3.62,0.03,3.87
+WT GTP,1,WT GTP,0.74,0.03,0.92
+WT GTP,2,WT GTP,0.99,0.02,1.28
+WT GTP,3,WT GTP,0.93,0.02,1.19
+WT GTP,4,WT GTP,0.95,0.02,1.07
+WT CTP,0,WT GTP,0.15,0.02,0.18
+WT CTP,1,WT GTP,0.72,0.03,0.86
+WT CTP,2,WT GTP,1.29,0.02,1.59
+WT CTP,3,WT GTP,0.93,0.02,1.22
+WT CTP,4,WT GTP,0.99,0.02,1.1

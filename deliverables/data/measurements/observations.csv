@@ -1,0 +1,36 @@
+sample,series,window,dose,n,pct,se
+WT,Original,six,25.0,1,28.3,
+WT,Original,six,50.0,2,28.7,2.4
+WT,Original,six,100.0,3,34.0,4.8
+WT,Original,six,200.0,2,45.4,16.8
+PPGG,Original,six,50.0,1,21.5,
+PPGG,Original,six,100.0,3,21.4,0.3
+PPGG,Original,six,200.0,3,26.1,15.7
+Δtail,Original,six,25.0,2,37.2,1.1
+Δtail,Original,six,50.0,2,44.6,2.7
+Δtail,Original,six,100.0,2,37.4,0.7
+Δtail,Original,six,200.0,3,26.0,1.3
+ΔZBD,Original,six,25.0,1,8.4,
+ΔZBD,Original,higher,25.0,1,46.6,
+ΔZBD,Original,six,50.0,2,8.5,0.6
+ΔZBD,Original,higher,50.0,2,38.8,7.7
+ΔZBD,Original,six,100.0,3,7.9,1.6
+ΔZBD,Original,higher,100.0,3,47.1,2.7
+ΔZBD,Original,six,200.0,3,4.5,0.5
+ΔZBD,Original,higher,200.0,3,59.5,2.2
+ΔCTT,Original,six,25.0,2,13.2,1.7
+ΔCTT,Original,higher,25.0,2,48.6,1.5
+ΔCTT,Original,six,50.0,3,10.2,0.9
+ΔCTT,Original,higher,50.0,3,56.7,0.7
+ΔCTT,Original,six,100.0,3,9.0,1.0
+ΔCTT,Original,higher,100.0,3,45.3,3.0
+ΔCTT,Original,six,200.0,3,12.0,1.8
+ΔCTT,Original,higher,200.0,3,45.6,9.0
+Δcap,16 Dec,six,200.0,1,34.00073475385746,
+ΔPrimase,16 Dec,six,200.0,1,2.0018730976352144,
+Δcap,16 Dec,six,100.0,1,52.146690518783544,
+ΔPrimase,16 Dec,six,100.0,1,0.2701972439881113,
+Δcap,16 Dec,six,50.0,1,50.408639813193226,
+ΔPrimase,16 Dec,six,50.0,2,0.262298904173467,0.262298904173467
+Δcap,16 Dec,six,25.0,1,42.772861356932154,
+K623A,16 Dec,six,50.0,1,23.047567125528143,
