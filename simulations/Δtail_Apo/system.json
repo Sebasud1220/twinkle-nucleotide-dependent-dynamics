@@ -1,0 +1,10 @@
+{
+ "condition": "\u0394tail_Apo",
+ "atoms": 522103,
+ "waters": 154823,
+ "K": 146,
+ "Cl": 140,
+ "solute_charge": -6,
+ "box_image_distance_A": 195.0,
+ "min_periodic_solute_distance_A": 31.4
+}

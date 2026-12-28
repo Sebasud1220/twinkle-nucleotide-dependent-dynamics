@@ -1,0 +1,10 @@
+{
+ "condition": "\u0394CTT_Apo",
+ "atoms": 522001,
+ "waters": 155103,
+ "K": 152,
+ "Cl": 140,
+ "solute_charge": -12,
+ "box_image_distance_A": 195.0,
+ "min_periodic_solute_distance_A": 31.4
+}

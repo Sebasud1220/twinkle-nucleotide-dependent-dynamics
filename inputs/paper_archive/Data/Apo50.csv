@@ -1,0 +1,21 @@
+id,sample,hex_nM,condition,series,landings,below60,raw_over2000,on,off,net_bins,above100,components,flag,source,result,verified,use
+D012,Δcap,50.0,apo,16 Dec,5512,582,1,3720,294,3425,2694,3,,012_apo delta cap_50 nM Hexamer_events.csv,MP_16.12.2026/Twinkle+RNA/Results/012_apo delta cap_50 nM Hexamer_results.mpr,True,True
+D013,Δtail,50.0,apo,16 Dec,4616,238,7,3421,92,3324,2950,3,"Second tail series, identity unconfirmed",013_apo delta tail_50 nM hexamer_events.csv,MP_16.12.2026/Twinkle+RNA/Results/013_apo delta tail_50 nM hexamer_results.mpr,True,False
+D014,ΔPrimase,50.0,apo,16 Dec,10582,3823,0,4976,1,4975,263,1,,014_Apo delta primase_ 50nM Hexamer_events.csv,MP_16.12.2026/Twinkle+RNA/Results/014_Apo delta primase_ 50nM Hexamer_results.mpr,True,True
+D018,K623A,50.0,apo,16 Dec,12249,0,261,7361,24,7135,7337,1,,018_Apo K623A_50 nM Hexamer_events.csv,MP_16.12.2026/Twinkle+RNA/Results/018_Apo K623A_50 nM Hexamer_results.mpr,True,True
+M11,PPGG,50.0,apo,Ligand series,4665,106,0,3444,124,3321,3234,3,,raw/WT + PPGG 12.14.26/12.14.26/Events/001_300 nM PPGG_events.csv,WT + PPGG 12.14.26/12.14.26/Results/001_300 nM PPGG_results.mpr,True,True
+M31,WT,50.0,apo,Ligand series,4440,147,0,3253,126,3128,3061,3,,raw/WT + PPGG 12.14.26/12.14.26/Events/001_300 nM WT _events.csv,WT + PPGG 12.14.26/12.14.26/Results/001_300 nM WT _results.mpr,True,True
+M45,ΔPrimase,50.0,apo,Ligand series,13546,1028,1,8608,30,8577,1444,1,,raw/WT + PPGG + Helicase 12.15.26/Events/001_300 nM Helicase_events.csv,WT + PPGG + Helicase 12.15.26/Results/001_300 nM Helicase_results.mpr,True,True
+A03,ΔZBD,50.0,apo,Earlier apo,1564,286,0,1044,165,890,599,0,,003_50 nM Hexamer_ZBD,,False,True
+A11,WT,50.0,apo,Earlier apo,337,245,5,78,13,62,41,0,Low count,008_300 nM WT 11.23.26,,False,False
+A25,Δtail,50.0,apo,Earlier apo,704,3,6,493,143,430,380,0,,012_50 nM Hexamer_Tail_R3,,False,True
+A28,PPGG,50.0,apo,Earlier apo,508,247,2,209,34,178,61,0,Low count,013_300 nM PPGG 11.23.26,,False,False
+A29,Δtail,50.0,apo,Earlier apo,1492,210,15,1010,207,792,705,0,,013_50 nM Hexamer_Tail_R2,,False,True
+A33,ΔCTT,50.0,apo,Earlier apo,3883,219,7,2837,223,2609,2167,0,,014_50 nM Hexamer_CTT_R1,,False,True
+A37,WT,50.0,apo,Earlier apo,975,137,2,673,8,663,614,0,,015_300 nM WT2 11.23.26,,False,True
+A40,WT,50.0,apo,Earlier apo,1755,285,2,1165,50,1113,1017,0,,016_300 nM WT3 11.23.26,,False,True
+A45,ΔCTT,50.0,apo,Earlier apo,3054,62,5,2322,393,1940,1756,0,,018_50 nM Hexamer_CTT_R2,,False,True
+A52,PPGG,50.0,apo,Earlier apo,586,195,2,307,13,292,239,0,,020_300 nM PPGG2 11.23.26,,False,True
+A54,PPGG,50.0,apo,Earlier apo,874,287,2,461,107,352,294,0,,021_300 nM PPGG3 11.23.26,,False,True
+A56,ΔCTT,50.0,apo,Earlier apo,3516,258,8,2520,265,2250,1920,0,,022_50 nM Hexamer_CTT_R3,,False,True
+A64,Δtail,50.0,apo,Earlier apo,3522,404,27,2467,254,2189,1824,0,,026_50 nM Hexamer_Tail_R1,,False,True

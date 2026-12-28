@@ -1,0 +1,10 @@
+{
+ "condition": "dGTP",
+ "atoms": 522197,
+ "waters": 153161,
+ "K": 139,
+ "Cl": 169,
+ "solute_charge": 30,
+ "box_image_distance_A": 195.0,
+ "min_periodic_solute_distance_A": 26.5
+}

@@ -1,0 +1,98 @@
+{
+ "ΔZBD_Apo": {
+  "construct": "ΔZBD",
+  "state": "Apo",
+  "atoms": 49092,
+  "residues_per_chain": 514,
+  "energy_before": -1201.2,
+  "energy_after": -4447.8,
+  "max_force_kJ_nm": 366.3,
+  "file": "structures/variants/ΔZBD_Apo_dry.cif"
+ },
+ "ΔZBD_UTP": {
+  "construct": "ΔZBD",
+  "state": "UTP",
+  "atoms": 49392,
+  "residues_per_chain": 514,
+  "energy_before": -51244.0,
+  "energy_after": -53358.0,
+  "max_force_kJ_nm": 239.1,
+  "file": "structures/variants/ΔZBD_UTP_dry.cif"
+ },
+ "Δtail_Apo": {
+  "construct": "Δtail",
+  "state": "Apo",
+  "atoms": 57348,
+  "residues_per_chain": 601,
+  "energy_before": -29774.2,
+  "energy_after": -39617.9,
+  "max_force_kJ_nm": 243.8,
+  "file": "structures/variants/Δtail_Apo_dry.cif"
+ },
+ "Δtail_UTP": {
+  "construct": "Δtail",
+  "state": "UTP",
+  "atoms": 57648,
+  "residues_per_chain": 601,
+  "energy_before": -79497.9,
+  "energy_after": -88534.4,
+  "max_force_kJ_nm": 269.7,
+  "file": "structures/variants/Δtail_UTP_dry.cif"
+ },
+ "Δcap_from_prediction": {
+  "construct": "Δcap",
+  "source": "inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_model_0.cif",
+  "deleted": "622-632",
+  "construct_deletion": "623-632 (the prediction removes N622 as well)",
+  "frame_rmsd_A": 3.26,
+  "atoms_UTP": 61356,
+  "atoms_Apo": 61056,
+  "residues_per_chain": 642,
+  "junction_C621_N633_A": [
+   1.35,
+   1.35,
+   1.35,
+   1.34,
+   1.35,
+   1.34
+  ],
+  "mg_shell": [
+   {
+    "n_protein_ntp_ligands": 3,
+    "water_min_contact": 2.55,
+    "cost": 0.2
+   },
+   {
+    "n_protein_ntp_ligands": 3,
+    "water_min_contact": 2.53,
+    "cost": 0.34
+   },
+   {
+    "n_protein_ntp_ligands": 3,
+    "water_min_contact": 2.55,
+    "cost": 0.24
+   },
+   {
+    "n_protein_ntp_ligands": 3,
+    "water_min_contact": 2.57,
+    "cost": 0.21
+   },
+   {
+    "n_protein_ntp_ligands": 3,
+    "water_min_contact": 2.55,
+    "cost": 0.23
+   },
+   {
+    "n_protein_ntp_ligands": 3,
+    "water_min_contact": 2.5,
+    "cost": 0.39
+   }
+  ],
+  "min_ntp_protein_heavy_A": 2.56,
+  "energy_before": 5369377.2,
+  "energy_after": -53106.5,
+  "max_force_kJ_nm": 340.5,
+  "frame_fitted_on": "motor core (CORE in config/project.py)",
+  "note_frame": "the written coordinates were placed with an all-residue fit (31.61 A); the placement is a rigid transform and does not change the geometry. The N-terminal domains of the prediction sit differently from the prepared wild-type system."
+ }
+}

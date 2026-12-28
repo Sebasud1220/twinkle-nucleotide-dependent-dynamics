@@ -1,0 +1,75 @@
+id,series,sample,hex_nM,condition,flag,source
+M01,Ligand series,PPGG,25.0,Fork,,raw/WT + PPGG + Helicase 12.15.26/Events/002_150 nM PPGG + Fork_events.csv
+M02,Ligand series,PPGG,25.0,UTP,,raw/WT + PPGG + Helicase 12.15.26/Events/004_150 nM PPGG + UTP_events.csv
+M03,Ligand series,PPGG,25.0,UTP + Fork,,raw/WT + PPGG + Helicase 12.15.26/Events/006_150 nM PPGG + Fork + UTP_events.csv
+M04,Ligand series,PPGG,25.0,UTP + ssDNA,,raw/WT + PPGG + Helicase 12.15.26/Events/007_150 nM PPGG + ssDNA + UTP_events.csv
+M05,Ligand series,PPGG,25.0,apo,,raw/WT + PPGG + Helicase 12.15.26/Events/001_150 nM PPGG_events.csv
+M06,Ligand series,PPGG,25.0,ssDNA,,raw/WT + PPGG + Helicase 12.15.26/Events/005_150 nM PPGG + ssDNA_events.csv
+M07,Ligand series,PPGG,50.0,Fork,,raw/WT + PPGG 12.14.26/12.14.26/Events/002_300 nM PPGG + Fork_events.csv
+M08,Ligand series,PPGG,50.0,UTP,,raw/WT + PPGG 12.14.26/12.14.26/Events/003_300 nM PPGG + UTP_events.csv
+M09,Ligand series,PPGG,50.0,UTP + Fork,,raw/WT + PPGG 12.14.26/12.14.26/Events/005_300 nM PPGG + UTP + Fork_events.csv
+M10,Ligand series,PPGG,50.0,UTP + ssDNA,,raw/WT + PPGG 12.14.26/12.14.26/Events/006_300 nM PPGG + UTP + ssDNA_events.csv
+M11,Ligand series,PPGG,50.0,apo,,raw/WT + PPGG 12.14.26/12.14.26/Events/001_300 nM PPGG_events.csv
+M12,Ligand series,PPGG,50.0,ssDNA,,raw/WT + PPGG 12.14.26/12.14.26/Events/004_300 nM PPGG + ssDNA_events.csv
+M13,Ligand series,PPGG,100.0,Fork,,WT + PPGG 12.4.26/12.3.26/Results/Results/003_600 nM PPGG + 2.4 Fork_results.mpr
+M14,Ligand series,PPGG,100.0,UTP,,WT + PPGG 12.4.26/12.3.26/Results/Results/005_600 nM PPGG + 1.0 UTP_results.mpr
+M15,Ligand series,PPGG,100.0,UTP,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/010_600 nM PPGG2 + 1.0 UTP_events.csv
+M16,Ligand series,PPGG,100.0,UTP + Fork,,WT + PPGG 12.4.26/12.3.26/Results/Results/006_600 nM PPGG + 1.0 UTP + 2.4 Fork_results.mpr
+M17,Ligand series,PPGG,100.0,UTP + ssDNA,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/011_600 nM PPGG + 1.0 UTP + 2.4 ssDNA_events.csv
+M18,Ligand series,PPGG,100.0,apo,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/008_600 nM PPGG2_events.csv
+M19,Ligand series,PPGG,100.0,apo,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events/001_600 nM PPGG 12.3.26_events.csv
+M20,Ligand series,PPGG,100.0,ssDNA,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/009_600 nM PPGG + 2.4 ssDNA_events.csv
+M21,Ligand series,WT,25.0,Fork,,raw/WT + PPGG + Helicase 12.15.26/Events/002_150 nM Wt + Fork_events.csv
+M22,Ligand series,WT,25.0,UTP,,raw/WT + PPGG + Helicase 12.15.26/Events/003_150 nM WT + UTP_events.csv
+M23,Ligand series,WT,25.0,UTP + Fork,,raw/WT + PPGG + Helicase 12.15.26/Events/005_150 nM WT +Fork + UTP_events.csv
+M24,Ligand series,WT,25.0,UTP + ssDNA,,raw/WT + PPGG + Helicase 12.15.26/Events/006_150 nM WT + ssDNA + UTP_events.csv
+M25,Ligand series,WT,25.0,apo,,raw/WT + PPGG + Helicase 12.15.26/Events/001_150 nM WT_events.csv
+M26,Ligand series,WT,25.0,ssDNA,,raw/WT + PPGG + Helicase 12.15.26/Events/004_150 nM WT + ssDNA_events.csv
+M27,Ligand series,WT,50.0,Fork,,raw/WT + PPGG 12.14.26/12.14.26/Events/002_300 nM WT + Fork_events.csv
+M28,Ligand series,WT,50.0,UTP,,raw/WT + PPGG 12.14.26/12.14.26/Events/003_300 nM WT + UTP_events.csv
+M29,Ligand series,WT,50.0,UTP + Fork,,raw/WT + PPGG 12.14.26/12.14.26/Events/005_300 nM WT + Fork + UTP_events.csv
+M30,Ligand series,WT,50.0,UTP + ssDNA,,raw/WT + PPGG 12.14.26/12.14.26/Events/006_300 nM WT + UTP + ssDNA_events.csv
+M31,Ligand series,WT,50.0,apo,,raw/WT + PPGG 12.14.26/12.14.26/Events/001_300 nM WT _events.csv
+M32,Ligand series,WT,50.0,ssDNA,,raw/WT + PPGG 12.14.26/12.14.26/Events/004_300 nM WT + ssDNA_events.csv
+M33,Ligand series,WT,100.0,Fork,,WT + PPGG 12.4.26/12.3.26/Results/Results/003_600 nM WT + 2.4 Fork 12.3.26_results.mpr
+M34,Ligand series,WT,100.0,UTP,,WT + PPGG 12.4.26/12.3.26/Results/Results/004_600 nM WT + 1.0 UTP_results.mpr
+M35,Ligand series,WT,100.0,UTP,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/009_600 nM WT2 + 1.0 UTP_events.csv
+M36,Ligand series,WT,100.0,UTP + Fork,,WT + PPGG 12.4.26/12.3.26/Results/Results/005_600 nM WT + 1.0 UTP + 2.4 Fork_results.mpr
+M37,Ligand series,WT,100.0,UTP + ssDNA,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/010_600 nM WT + 1.0 UTP + 2.4 ssDNA_events.csv
+M38,Ligand series,WT,100.0,apo,,WT + PPGG 12.4.26/12.3.26/Results/Results/001_600 nM WT 12.3.26_results.mpr
+M39,Ligand series,WT,100.0,apo,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/007_600 nM WT2_events.csv
+M40,Ligand series,WT,100.0,ssDNA,,raw/WT + PPGG 12.4.26/12.3.26/Events/Events ssDNA/008_600 nM WT + 2.4 ssDNA_events.csv
+M41,Ligand series,ΔPrimase,50.0,Fork,,raw/WT + PPGG + Helicase 12.15.26/Events/002_300 nM Helicase + Fork_events.csv
+M42,Ligand series,ΔPrimase,50.0,UTP,,raw/WT + PPGG + Helicase 12.15.26/Events/003_300 nM Helicase + UTP_events.csv
+M43,Ligand series,ΔPrimase,50.0,UTP + Fork,,raw/WT + PPGG + Helicase 12.15.26/Events/005_300 nM Helicase + Fork + UTP_events.csv
+M44,Ligand series,ΔPrimase,50.0,UTP + ssDNA,,raw/WT + PPGG + Helicase 12.15.26/Events/006_300 nM Helicase + ssDNA + UTP_events.csv
+M45,Ligand series,ΔPrimase,50.0,apo,,raw/WT + PPGG + Helicase 12.15.26/Events/001_300 nM Helicase_events.csv
+M46,Ligand series,ΔPrimase,50.0,ssDNA,,raw/WT + PPGG + Helicase 12.15.26/Events/004_300 nM Helicase + ssDNA_events.csv
+L01,Earlier ligands,ΔZBD,50.0,UTP + Fork,,001_50 nM Hexamer_ZBD_1mM UTP_1600 nM Fork_R1_events.csv
+L02,Earlier ligands,ΔZBD,50.0,UTP,,001_50 nM Hexamer_ZBD_1mM UTP_R1_events.csv
+L03,Earlier ligands,ΔCTT,50.0,UTP + Fork,,002_50 nM Hexamer_CTT_1mM UTP_1600 nM Fork_R1_events.csv
+L04,Earlier ligands,ΔCTT,50.0,UTP,,002_50 nM Hexamer_CTT_1mM UTP_R1_events.csv
+L05,Earlier ligands,Δtail,50.0,UTP + Fork,,003_50 nM Hexamer_Tail_1mM UTP_1600 nM Fork_R1_events.csv
+L06,Earlier ligands,Δtail,50.0,UTP,,003_50 nM Hexamer_Tail_1mM UTP_R1_events.csv
+L07,Earlier ligands,WT,50.0,UTP + Fork,,004_50 nM Hexamer_WT_1mM UTP_1600 nM Fork_R1_events.csv
+L08,Earlier ligands,ΔZBD,50.0,UTP,,009_50 nM Hexamer_ZBD_1mM UTP_R3_events.csv
+L09,Earlier ligands,ΔCTT,50.0,UTP,,010_50 nM Hexamer_CTT_1mM UTP_R3_events.csv
+L10,Earlier ligands,Δtail,50.0,UTP,,011_50 nM Hexamer_Tail_1mM UTP_R3_events.csv
+L11,Earlier ligands,WT,50.0,UTP,,012_50 nM Hexamer_WT_1mM UTP_R3_events.csv
+L12,Earlier ligands,WT,50.0,UTP,,013_50 nM Hexamer_WT_1mM UTP_R1_events.csv
+L13,Earlier ligands,Δtail,50.0,Fork,,014_50 nM Hexamer_Tail_600 nM Fork_R1_events.csv
+L14,Earlier ligands,ΔCTT,50.0,Fork,,015_50 nM Hexamer_CTT_600 nM Fork_R1_events.csv
+L15,Earlier ligands,WT,50.0,Fork,,016_50 nM Hexamer_WT_600 nM Fork_R1_events.csv
+L16,Earlier ligands,ΔZBD,50.0,Fork,,017_50 nM Hexamer_ZBD_600 nM Fork_R1_events.csv
+L17,Earlier ligands,ΔZBD,50.0,Fork,,018_50 nM Hexamer_ZBD_600 nM Fork_R2_events.csv
+L18,Earlier ligands,Δtail,50.0,Fork,,019_50 nM Hexamer_Tail_600 nM Fork_R2_events.csv
+L19,Earlier ligands,ΔCTT,50.0,Fork,,020_50 nM Hexamer_CTT_600 nM Fork_R2_events.csv
+L20,Earlier ligands,WT,50.0,Fork,,021_50 nM Hexamer_WT_600 nM Fork_R2_events.csv
+L21,Earlier ligands,ΔZBD,50.0,Fork,,022_50 nM Hexamer_ZBD_600 nM Fork_R3_events.csv
+L22,Earlier ligands,Δtail,50.0,Fork,,023_50 nM Hexamer_Tail_600 nM Fork_R3_events.csv
+L23,Earlier ligands,ΔCTT,50.0,Fork,,024_50 nM Hexamer_CTT_600 nM Fork_R3_events.csv
+L24,Earlier ligands,WT,50.0,Fork,,025_50 nM Hexamer_WT_600 nM Fork_R3_events.csv
+L25,Earlier ligands,ΔCTT,50.0,UTP,,50 nM Hexamer_CTT_1mM UTP_R2_events.csv
+L26,Earlier ligands,Δtail,50.0,UTP,,50 nM Hexamer_Tail_1mM UTP_R2_events.csv
+L27,Earlier ligands,WT,50.0,UTP,Low count,50 nM Hexamer_WT_1mM UTP_R1_events.csv
+L28,Earlier ligands,ΔZBD,50.0,UTP,,50 nM Hexamer_ZBD_1mM UTP_R2_events.csv

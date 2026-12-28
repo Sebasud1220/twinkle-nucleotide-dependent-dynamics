@@ -1,0 +1,10 @@
+{
+ "condition": "\u0394ZBD_UTP",
+ "atoms": 521372,
+ "waters": 157216,
+ "K": 142,
+ "Cl": 190,
+ "solute_charge": 48,
+ "box_image_distance_A": 195.0,
+ "min_periodic_solute_distance_A": 34.4
+}

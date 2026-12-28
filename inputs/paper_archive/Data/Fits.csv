@@ -1,0 +1,10 @@
+sample,series,window,doses,min_nM,max_nM,start_pct,end_pct,pp_per_doubling,R2,RMSE_pp,at_boundary
+PPGG,Original,six,3,50.0,200.0,20.7,25.3,2.3,0.7337,1.1314,False
+WT,Original,six,4,25.0,200.0,25.61,42.59,5.66,0.8408,2.7533,False
+ΔCTT,Original,higher,4,25.0,200.0,52.11,45.99,-2.04,0.2457,3.9963,False
+ΔCTT,Original,six,4,25.0,200.0,11.82,10.38,-0.48,0.1103,1.5238,False
+ΔPrimase,16 Dec,six,3,50.0,200.0,0.0,1.7096,0.8548,0.753,0.4066,True
+ΔZBD,Original,higher,4,25.0,200.0,40.95,55.05,4.7,0.5028,5.2252,False
+ΔZBD,Original,six,4,25.0,200.0,9.17,5.48,-1.23,0.6973,0.906,False
+Δcap,16 Dec,six,4,25.0,200.0,48.519,41.1455,-2.4578,0.1465,6.6324,False
+Δtail,Original,six,4,25.0,200.0,42.42,30.18,-4.08,0.4702,4.8417,False

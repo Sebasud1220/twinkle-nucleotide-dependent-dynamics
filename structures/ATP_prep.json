@@ -1,0 +1,9 @@
+{
+ "atoms": 62406,
+ "protein_atoms": 62088,
+ "protein_max_shift_vs_shared_A": 0.0,
+ "min_ntp_protein_heavy_A": 2.57,
+ "E0": 63583.15061095506,
+ "E1": 55413.123474956294,
+ "max_force": 459.030258014714
+}

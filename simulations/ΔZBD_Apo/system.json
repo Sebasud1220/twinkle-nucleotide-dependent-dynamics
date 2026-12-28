@@ -1,0 +1,10 @@
+{
+ "condition": "\u0394ZBD_Apo",
+ "atoms": 521324,
+ "waters": 157296,
+ "K": 142,
+ "Cl": 202,
+ "solute_charge": 60,
+ "box_image_distance_A": 195.0,
+ "min_periodic_solute_distance_A": 34.4
+}

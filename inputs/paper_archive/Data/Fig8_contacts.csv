@@ -1,0 +1,47 @@
+residue,type,model,count,pockets,pct
+T423,H-bond,True,24,24,100.0
+T423,H-bond,False,5,5,100.0
+T422,H-bond,True,24,24,100.0
+T422,H-bond,False,5,5,100.0
+S419,H-bond,True,24,24,100.0
+S419,H-bond,False,0,5,0.0
+R609,salt bridge,True,24,24,100.0
+R609,salt bridge,False,5,5,100.0
+K607,salt bridge,True,24,24,100.0
+K607,salt bridge,False,5,5,100.0
+R601,H-bond,True,24,24,100.0
+R601,H-bond,False,4,5,80.0
+R601,π–cation,True,24,24,100.0
+R601,π–cation,False,0,5,0.0
+F621,π stack,True,24,24,100.0
+F621,π stack,False,1,5,20.0
+G420,H-bond,True,24,24,100.0
+G420,H-bond,False,5,5,100.0
+H558,salt bridge,True,24,24,100.0
+H558,salt bridge,False,5,5,100.0
+K421,salt bridge,True,24,24,100.0
+K421,salt bridge,False,5,5,100.0
+G418,H-bond,True,24,24,100.0
+G418,H-bond,False,5,5,100.0
+K421,H-bond,True,24,24,100.0
+K421,H-bond,False,5,5,100.0
+R609,H-bond,True,18,24,75.0
+R609,H-bond,False,3,5,60.0
+P416,H-bond,True,14,24,58.333333333333336
+P416,H-bond,False,1,5,20.0
+D611,H-bond,True,12,24,50.0
+D611,H-bond,False,4,5,80.0
+T417,H-bond,True,10,24,41.666666666666664
+T417,H-bond,False,0,5,0.0
+E445,H-bond,True,9,24,37.5
+E445,H-bond,False,0,5,0.0
+K623,H-bond,True,5,24,20.833333333333332
+K623,H-bond,False,0,5,0.0
+Q581,H-bond,True,2,24,8.333333333333334
+Q581,H-bond,False,0,5,0.0
+F628,π stack,True,0,24,0.0
+F628,π stack,False,0,5,0.0
+Q445,H-bond,True,0,24,0.0
+Q445,H-bond,False,5,5,100.0
+G612,H-bond,True,0,24,0.0
+G612,H-bond,False,3,5,60.0

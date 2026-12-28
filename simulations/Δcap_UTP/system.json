@@ -1,0 +1,10 @@
+{
+ "condition": "\u0394cap_UTP",
+ "atoms": 521876,
+ "waters": 153406,
+ "K": 139,
+ "Cl": 163,
+ "solute_charge": 24,
+ "box_image_distance_A": 195.0,
+ "min_periodic_solute_distance_A": 29.5
+}
