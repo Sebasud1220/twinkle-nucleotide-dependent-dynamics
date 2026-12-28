@@ -214,3 +214,16 @@ as citations, was fixed in `build_manuscript.py` and is in the unified PDF ("Ste
 
 The supplementary figures keep their one numbering, S1–S29: nothing is promoted into the
 main text.
+
+## The bundle is tracked, 28 December 2026
+
+`deliverables/` is no longer ignored: the packaged set is on GitHub, 266 files — `main/`
+(manuscript, NAR mock, Figures 1–10 as `.pdf`, `.svg`, `.png`, `.ai`), `supp/` (supplement,
+Figures S1–S29), `data/`, `plots/` and `R/`. Because most of those files are byte-identical
+to files already tracked in `paper/` and `figures/`, git reused the existing blobs and the
+repository's `.git` did not grow. Tracked content is now 975 MB in 1 044 files, which is
+close to the 1 GB GitHub asks repositories to stay under; the two talk decks (60 MB and
+54 MB) and the tracked-changes `.docx` files are most of it.
+
+The bundle is still rebuilt by `paper/scripts/95_package.py --force`, so a rebuild will show
+up as modified files rather than as an untracked tree.
