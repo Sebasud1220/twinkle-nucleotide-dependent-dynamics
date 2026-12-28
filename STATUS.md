@@ -108,6 +108,9 @@ carry the protocol numbers and the assay caveats, and merging them is a separate
 
 ## Two papers, 27 December 2026
 
+> Superseded: the split was withdrawn on 28 December 2026 (see *One paper again* below).
+> The files this section names are no longer in the repository; they remain in history at `de7a26a`.
+
 The one paper now also exists as two drafts, built by `paper/scripts/build_split.py` from the accepted
 manuscript and supplement; `paper/scripts/split.py` holds the allocation and the prose the split needs.
 The one-paper documents are untouched and remain the source, so a change there is re-split by one command.
@@ -134,6 +137,9 @@ their images; the builder carries the images into the package, cuts them from th
 every reference to them in both documents.
 
 ## The read-through, 27 December 2026
+
+> Superseded: the split was withdrawn on 28 December 2026 (see *One paper again* below).
+> The files this section names are no longer in the repository; they remain in history at `de7a26a`.
 Read both split drafts end to end. Nine sentences read oddly without their neighbours and are
 repaired in `paper/scripts/split.py`; `paper/split/README.md` lists each one. One of them was a bug
 in the single manuscript as well: the citation-renumbering pass had rewritten the model figure's
@@ -154,6 +160,9 @@ tokens, `.env` files or credentials, and no virtual environments or installed pa
 about the two talk decks (60 and 54 MB); they are under its 100 MB limit and were pushed as they are.
 
 ## The promoted figures at main-figure size, 28 December 2026
+
+> Superseded: the split was withdrawn on 28 December 2026 (see *One paper again* below).
+> The files this section names are no longer in the repository; they remain in history at `de7a26a`.
 `paper/scripts/figs_promoted.py` re-exports the two supplementary figures that paper 2 promotes, at
 main-figure size and in the paper's ink: Figure 2 (old S17) goes from 123 to 155 mm wide and its
 labels from 4.9 to 7.0 pt, Figure 3 (old S7) from 170 to 178 mm and 6.4 to 7.0 pt. Scaling type in

@@ -2,7 +2,7 @@
 """manifest.yaml: every input and generated file with size, SHA-256 and the script that made it. Inputs are compared with the last manifest; a change stops the script."""
 import hashlib, sys, yaml; from pathlib import Path
 R = Path(__file__).resolve().parents[1]; M = R/"manifest.yaml"; old = yaml.safe_load(open(M)) if M.exists() else {}
-MAKER = {"analysis/validation": "scripts/01-05", "parameters": "scripts/ff.py, 09_protonation_box.py", "structures": "scripts/10_prepare_structures.py, 11_solvate.py", "simulations": "scripts/11_solvate.py, 12_run.py", "figures/pocket": "scripts/20-23", "paper/figures": "paper/scripts", "paper/manuscript": "paper/scripts/build_*.py", "paper/split": "paper/scripts/build_split.py", "paper/data": "paper/scripts/refit.py", "reports": "written report", "talk": "talk/build_talk.py", "variants": "scripts/70-79"}
+MAKER = {"analysis/validation": "scripts/01-05", "parameters": "scripts/ff.py, 09_protonation_box.py", "structures": "scripts/10_prepare_structures.py, 11_solvate.py", "simulations": "scripts/11_solvate.py, 12_run.py", "figures/pocket": "scripts/20-23", "paper/figures": "paper/scripts", "paper/manuscript": "paper/scripts/build_*.py", "paper/data": "paper/scripts/refit.py", "reports": "written report", "talk": "talk/build_talk.py", "variants": "scripts/70-79"}
 def sha(p):
     h = hashlib.sha256()
     with open(p, "rb") as f:
