@@ -1,0 +1,17 @@
+# Solvated starting systems: build output of scripts/40_build_systems.py and the
+# variant builders. Each is ~64 MB and every one of them is rebuilt from
+# structures/ plus parameters/ in a few minutes. system.json and
+# static_check.json beside each one are kept, so the provenance of every build
+# stays in the repository.
+simulations/*/system.cif
+
+# The packaged bundle: 274 of its 275 files are byte-identical copies of files
+# that are already in paper/, figures/ and analysis/. Rebuild it with
+#   python paper/scripts/95_package.py --force
+deliverables/*
+!deliverables/README.md
+
+# Python and pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/

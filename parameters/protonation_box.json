@@ -1,0 +1,164 @@
+{
+ "pH": 7.5,
+ "unusual_pKa": {
+  "HIS67": 6.54,
+  "CYS113": 8.0,
+  "LYS421": 8.07,
+  "LYS561": 7.86,
+  "LYS607": 5.67
+ },
+ "histidines": {
+  "67": {
+   "state": "HSD",
+   "vote": 6,
+   "pka": 6.54,
+   "near": [
+    "ND1-TYR63.O"
+   ]
+  },
+  "75": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": 5.2,
+   "near": []
+  },
+  "110": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": 6.02,
+   "near": []
+  },
+  "245": {
+   "state": "HSE",
+   "vote": -4,
+   "pka": 4.79,
+   "near": [
+    "NE2-SER242.O"
+   ]
+  },
+  "364": {
+   "state": "HSE",
+   "vote": -6,
+   "pka": 4.93,
+   "near": [
+    "ND1-SER366.N"
+   ]
+  },
+  "405": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": -0.89,
+   "near": [
+    "NE2-HIS552.ND1",
+    "NE2-TYR428.OH"
+   ]
+  },
+  "473": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": 6.08,
+   "near": []
+  },
+  "489": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": 4.65,
+   "near": [
+    "NE2-THR547.OG1"
+   ]
+  },
+  "503": {
+   "state": "HSD",
+   "vote": 4,
+   "pka": 3.5,
+   "near": [
+    "ND1-PRO361.O",
+    "NE2-PRO361.O"
+   ]
+  },
+  "512": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": 1.89,
+   "near": [
+    "NE2-THR554.OG1"
+   ]
+  },
+  "524": {
+   "state": "HSD",
+   "vote": 6,
+   "pka": 4.49,
+   "near": [
+    "NE2-ARG531.NE"
+   ]
+  },
+  "552": {
+   "state": "HSD",
+   "vote": 6,
+   "pka": 4.61,
+   "near": [
+    "ND1-ARG406.O",
+    "ND1-HIS405.NE2",
+    "NE2-THR411.OG1"
+   ]
+  },
+  "558": {
+   "state": "HSE",
+   "vote": 0,
+   "pka": 0.55,
+   "near": [
+    "ND1-LYS421.NZ",
+    "NE2-ASN517.ND2"
+   ]
+  }
+ },
+ "orientation": [
+  [
+   0.48675229136451403,
+   -0.21774987096251358,
+   -0.8459652478365784
+  ],
+  [
+   0.8277539589308338,
+   0.4243908993502219,
+   0.36703643963922855
+  ],
+  [
+   0.2790978149784166,
+   -0.8789069110232997,
+   0.38681656043886625
+  ]
+ ],
+ "box": {
+  "175": {
+   "image_all": 10.5,
+   "image_core": 18.0,
+   "est_atoms": 374400
+  },
+  "185": {
+   "image_all": 17.6,
+   "image_core": 27.5,
+   "est_atoms": 442320
+  },
+  "195": {
+   "image_all": 26.2,
+   "image_core": 37.2,
+   "est_atoms": 517995
+  },
+  "205": {
+   "image_all": 35.5,
+   "image_core": 47.0,
+   "est_atoms": 601843
+  },
+  "215": {
+   "image_all": 45.1,
+   "image_core": 56.8,
+   "est_atoms": 694284
+  },
+  "225": {
+   "image_all": 54.8,
+   "image_core": 66.5,
+   "est_atoms": 795737
+  }
+ }
+}

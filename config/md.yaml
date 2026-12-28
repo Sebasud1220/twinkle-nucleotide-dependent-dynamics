@@ -1,0 +1,26 @@
+# Simulation parameters: single source for every script.
+start_model: inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_model_3.cif
+conditions: [Apo, ATP, UTP, CTP, dGTP]
+replicas: [1, 2, 3]
+box: {shape: rhombic_dodecahedron, image_distance_A: 195}
+ions: {cation: K+, anion: Cl-, ionic_strength_M: 0.050}     # stands in for 50 mM K-glutamate; bulk 10 mM Mg2+ omitted (DECISIONS D9)
+pH: 7.5
+his_states: {67: HID, 75: HIE, 110: HIE, 245: HIE, 364: HIE, 405: HID, 473: HIE, 489: HIE, 503: HID, 512: HIE, 524: HID, 552: HID, 558: HIE}
+temperature_K: 310.15
+pressure_bar: 1.0
+friction_per_ps: 1.0
+nonbonded: {cutoff_nm: 1.2, switch_nm: 1.0, ewald_tolerance: 0.0005}
+constraints: HBonds
+hydrogen_mass_Da: 3.024
+timestep_fs: {equilibration: 2, production: 4}
+base_seed: 20261225
+equilibration:                 # force constants in kJ/mol/nm^2: backbone / side chain / nucleotide+Mg+first-shell water
+  - {name: nvt_heat, ensemble: NVT, ns: 0.25, k: [1000, 400, 1000], T_start: 50}
+  - {name: npt_1,    ensemble: NPT, ns: 0.50, k: [1000, 400, 1000]}
+  - {name: npt_2,    ensemble: NPT, ns: 0.50, k: [500, 100, 500]}
+  - {name: npt_3,    ensemble: NPT, ns: 0.50, k: [200, 20, 100]}
+  - {name: npt_4,    ensemble: NPT, ns: 0.50, k: [50, 0, 0]}
+  - {name: npt_5,    ensemble: NPT, ns: 1.00, k: [0, 0, 0]}
+pilot_ns: 5
+production_ns: 100
+output: {traj_ps: 100, energy_ps: 20, checkpoint_ps: 1000, segment_ns: 1}

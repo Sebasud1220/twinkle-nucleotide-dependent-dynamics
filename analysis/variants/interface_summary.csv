@@ -1,0 +1,12 @@
+role,region,mean,std,pct_of_interface
+cis,RPD,0.0,0.0,0.0
+cis,ZBD,165.9,44.9,5.8
+cis,cap,70.3,2.0,2.5
+cis,helicase,2586.7,33.0,90.7
+cis,linker,0.0,0.0,0.0
+cis,tail,29.3,7.8,1.0
+trans,RPD,424.8,50.9,15.3
+trans,ZBD,6.1,7.0,0.2
+trans,helicase,1054.2,27.8,38.0
+trans,linker,1133.5,3.2,40.8
+trans,tail,158.5,9.0,5.7

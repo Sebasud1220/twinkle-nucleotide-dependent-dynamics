@@ -1,0 +1,17 @@
+condition,construct,pocket_residues_total,pocket_residues_removed,residues
+ATP,ΔZBD,25,0,
+ATP,Δcap,25,3,623;626;628
+ATP,Δtail,25,0,
+ATP,ΔCTT,25,3,623;626;628
+UTP,ΔZBD,23,0,
+UTP,Δcap,23,3,623;626;628
+UTP,Δtail,23,0,
+UTP,ΔCTT,23,3,623;626;628
+CTP,ΔZBD,23,0,
+CTP,Δcap,23,3,623;626;628
+CTP,Δtail,23,0,
+CTP,ΔCTT,23,3,623;626;628
+dGTP,ΔZBD,24,0,
+dGTP,Δcap,24,2,623;628
+dGTP,Δtail,24,0,
+dGTP,ΔCTT,24,2,623;628

@@ -1,0 +1,184 @@
+<ForceField>
+  <Residues>
+    <Residue name="ATP">
+      <Atom charge="0.16" name="C4'" type="GTP-C4'" />
+      <Atom charge="0.09" name="H4'" type="GTP-H4'" />
+      <Atom charge="-0.5" name="O4'" type="GTP-O4'" />
+      <Atom charge="0.16" name="C1'" type="GTP-C1'" />
+      <Atom charge="0.09" name="H1'" type="GTP-H1'" />
+      <Atom charge="0.14" name="C2'" type="GTP-C2'" />
+      <Atom charge="0.09" name="H2''" type="GTP-H2''" />
+      <Atom charge="-0.66" name="O2'" type="GTP-O2'" />
+      <Atom charge="0.43" name="H2'" type="GTP-H2'" />
+      <Atom charge="0.14" name="C3'" type="GTP-C3'" />
+      <Atom charge="0.09" name="H3'" type="GTP-H3'" />
+      <Atom charge="-0.66" name="O3'" type="GTP-O3'" />
+      <Atom charge="0.43" name="H3T" type="GTP-H3T" />
+      <Atom charge="-0.08" name="C5'" type="GTP-C5'" />
+      <Atom charge="0.09" name="H5'" type="GTP-H5'" />
+      <Atom charge="0.09" name="H5''" type="GTP-H5''" />
+      <Atom charge="-0.62" name="O5'" type="GTP-O5'" />
+      <Atom charge="1.5" name="PA" type="GTP-PA" />
+      <Atom charge="-0.82" name="O1A" type="GTP-O1A" />
+      <Atom charge="-0.82" name="O2A" type="GTP-O2A" />
+      <Atom charge="-0.74" name="O3A" type="GTP-O3A" />
+      <Atom charge="1.5" name="PB" type="GTP-PB" />
+      <Atom charge="-0.82" name="O1B" type="GTP-O1B" />
+      <Atom charge="-0.82" name="O2B" type="GTP-O2B" />
+      <Atom charge="-0.86" name="O3B" type="GTP-O3B" />
+      <Atom charge="1.1" name="PG" type="GTP-PG" />
+      <Atom charge="-0.9" name="O1G" type="GTP-O1G" />
+      <Atom charge="-0.9" name="O2G" type="GTP-O2G" />
+      <Atom charge="-0.9" name="O3G" type="GTP-O3G" />
+      <Atom charge="-0.05" name="N9" type="ADE-N9" />
+      <Atom charge="0.28" name="C5" type="ADE-C5" />
+      <Atom charge="-0.71" name="N7" type="ADE-N7" />
+      <Atom charge="0.34" name="C8" type="ADE-C8" />
+      <Atom charge="0.12" name="H8" type="ADE-H8" />
+      <Atom charge="-0.74" name="N1" type="ADE-N1" />
+      <Atom charge="0.5" name="C2" type="ADE-C2" />
+      <Atom charge="0.13" name="H2" type="ADE-H2" />
+      <Atom charge="-0.75" name="N3" type="ADE-N3" />
+      <Atom charge="0.43" name="C4" type="ADE-C4" />
+      <Atom charge="0.46" name="C6" type="ADE-C6" />
+      <Atom charge="-0.77" name="N6" type="ADE-N6" />
+      <Atom charge="0.38" name="H61" type="ADE-H61" />
+      <Atom charge="0.38" name="H62" type="ADE-H62" />
+      <Bond atomName1="C1'" atomName2="C2'" />
+      <Bond atomName1="O5'" atomName2="C5'" />
+      <Bond atomName1="O5'" atomName2="PA" />
+      <Bond atomName1="PA" atomName2="O1A" />
+      <Bond atomName1="PA" atomName2="O2A" />
+      <Bond atomName1="PA" atomName2="O3A" />
+      <Bond atomName1="O3A" atomName2="PB" />
+      <Bond atomName1="PB" atomName2="O1B" />
+      <Bond atomName1="PB" atomName2="O2B" />
+      <Bond atomName1="PB" atomName2="O3B" />
+      <Bond atomName1="O3B" atomName2="PG" />
+      <Bond atomName1="PG" atomName2="O1G" />
+      <Bond atomName1="PG" atomName2="O2G" />
+      <Bond atomName1="PG" atomName2="O3G" />
+      <Bond atomName1="C5'" atomName2="C4'" />
+      <Bond atomName1="C4'" atomName2="O4'" />
+      <Bond atomName1="C4'" atomName2="C3'" />
+      <Bond atomName1="O4'" atomName2="C1'" />
+      <Bond atomName1="C2'" atomName2="C3'" />
+      <Bond atomName1="C2'" atomName2="O2'" />
+      <Bond atomName1="O2'" atomName2="H2'" />
+      <Bond atomName1="C3'" atomName2="O3'" />
+      <Bond atomName1="O3'" atomName2="H3T" />
+      <Bond atomName1="C1'" atomName2="H1'" />
+      <Bond atomName1="C2'" atomName2="H2''" />
+      <Bond atomName1="C3'" atomName2="H3'" />
+      <Bond atomName1="C4'" atomName2="H4'" />
+      <Bond atomName1="C5'" atomName2="H5'" />
+      <Bond atomName1="C5'" atomName2="H5''" />
+      <Bond atomName1="N9" atomName2="C4" />
+      <Bond atomName1="N9" atomName2="C8" />
+      <Bond atomName1="C4" atomName2="N3" />
+      <Bond atomName1="C2" atomName2="N1" />
+      <Bond atomName1="C6" atomName2="N6" />
+      <Bond atomName1="N6" atomName2="H61" />
+      <Bond atomName1="N6" atomName2="H62" />
+      <Bond atomName1="C6" atomName2="C5" />
+      <Bond atomName1="C5" atomName2="N7" />
+      <Bond atomName1="C8" atomName2="H8" />
+      <Bond atomName1="C2" atomName2="H2" />
+      <Bond atomName1="N1" atomName2="C6" />
+      <Bond atomName1="C2" atomName2="N3" />
+      <Bond atomName1="C4" atomName2="C5" />
+      <Bond atomName1="N7" atomName2="C8" />
+      <Bond atomName1="C1'" atomName2="N9" />
+    </Residue>
+    <Residue name="DGT">
+      <Atom charge="0.16" name="C4'" type="DEOX-C4'" />
+      <Atom charge="0.09" name="H4'" type="DEOX-H4'" />
+      <Atom charge="-0.5" name="O4'" type="DEOX-O4'" />
+      <Atom charge="0.16" name="C1'" type="DEOX-C1'" />
+      <Atom charge="0.09" name="H1'" type="DEOX-H1'" />
+      <Atom charge="-0.02" name="N9" type="GTP-N9" />
+      <Atom charge="0.26" name="C4" type="GTP-C4" />
+      <Atom charge="-0.68" name="N2" type="GTP-N2" />
+      <Atom charge="0.32" name="H21" type="GTP-H21" />
+      <Atom charge="0.35" name="H22" type="GTP-H22" />
+      <Atom charge="-0.74" name="N3" type="GTP-N3" />
+      <Atom charge="0.75" name="C2" type="GTP-C2" />
+      <Atom charge="-0.34" name="N1" type="GTP-N1" />
+      <Atom charge="0.26" name="H1" type="GTP-H1" />
+      <Atom charge="0.54" name="C6" type="GTP-C6" />
+      <Atom charge="-0.51" name="O6" type="GTP-O6" />
+      <Atom charge="0.0" name="C5" type="GTP-C5" />
+      <Atom charge="-0.6" name="N7" type="GTP-N7" />
+      <Atom charge="0.25" name="C8" type="GTP-C8" />
+      <Atom charge="0.16" name="H8" type="GTP-H8" />
+      <Atom charge="-0.18" name="C2'" type="DEOX-C2'" />
+      <Atom charge="0.09" name="H2''" type="DEOX-H2''" />
+      <Atom charge="0.09" name="H2'" type="DEOX-H2'" />
+      <Atom charge="0.14" name="C3'" type="GTP-C3'" />
+      <Atom charge="0.09" name="H3'" type="GTP-H3'" />
+      <Atom charge="-0.66" name="O3'" type="GTP-O3'" />
+      <Atom charge="0.43" name="H3T" type="GTP-H3T" />
+      <Atom charge="-0.08" name="C5'" type="GTP-C5'" />
+      <Atom charge="0.09" name="H5'" type="GTP-H5'" />
+      <Atom charge="0.09" name="H5''" type="GTP-H5''" />
+      <Atom charge="-0.62" name="O5'" type="GTP-O5'" />
+      <Atom charge="1.5" name="PA" type="GTP-PA" />
+      <Atom charge="-0.82" name="O1A" type="GTP-O1A" />
+      <Atom charge="-0.82" name="O2A" type="GTP-O2A" />
+      <Atom charge="-0.74" name="O3A" type="GTP-O3A" />
+      <Atom charge="1.5" name="PB" type="GTP-PB" />
+      <Atom charge="-0.82" name="O1B" type="GTP-O1B" />
+      <Atom charge="-0.82" name="O2B" type="GTP-O2B" />
+      <Atom charge="-0.86" name="O3B" type="GTP-O3B" />
+      <Atom charge="1.1" name="PG" type="GTP-PG" />
+      <Atom charge="-0.9" name="O1G" type="GTP-O1G" />
+      <Atom charge="-0.9" name="O2G" type="GTP-O2G" />
+      <Atom charge="-0.9" name="O3G" type="GTP-O3G" />
+      <Bond atomName1="N9" atomName2="C4" />
+      <Bond atomName1="N9" atomName2="C8" />
+      <Bond atomName1="C4" atomName2="N3" />
+      <Bond atomName1="N3" atomName2="C2" />
+      <Bond atomName1="C2" atomName2="N1" />
+      <Bond atomName1="N1" atomName2="C6" />
+      <Bond atomName1="C6" atomName2="C5" />
+      <Bond atomName1="C5" atomName2="N7" />
+      <Bond atomName1="C4" atomName2="C5" />
+      <Bond atomName1="N7" atomName2="C8" />
+      <Bond atomName1="C6" atomName2="O6" />
+      <Bond atomName1="C8" atomName2="H8" />
+      <Bond atomName1="C2" atomName2="N2" />
+      <Bond atomName1="N2" atomName2="H21" />
+      <Bond atomName1="N2" atomName2="H22" />
+      <Bond atomName1="N1" atomName2="H1" />
+      <Bond atomName1="C1'" atomName2="N9" />
+      <Bond atomName1="C1'" atomName2="C2'" />
+      <Bond atomName1="O5'" atomName2="C5'" />
+      <Bond atomName1="O5'" atomName2="PA" />
+      <Bond atomName1="PA" atomName2="O1A" />
+      <Bond atomName1="PA" atomName2="O2A" />
+      <Bond atomName1="PA" atomName2="O3A" />
+      <Bond atomName1="O3A" atomName2="PB" />
+      <Bond atomName1="PB" atomName2="O1B" />
+      <Bond atomName1="PB" atomName2="O2B" />
+      <Bond atomName1="PB" atomName2="O3B" />
+      <Bond atomName1="O3B" atomName2="PG" />
+      <Bond atomName1="PG" atomName2="O1G" />
+      <Bond atomName1="PG" atomName2="O2G" />
+      <Bond atomName1="PG" atomName2="O3G" />
+      <Bond atomName1="C5'" atomName2="C4'" />
+      <Bond atomName1="C4'" atomName2="O4'" />
+      <Bond atomName1="C4'" atomName2="C3'" />
+      <Bond atomName1="O4'" atomName2="C1'" />
+      <Bond atomName1="C2'" atomName2="C3'" />
+      <Bond atomName1="C3'" atomName2="O3'" />
+      <Bond atomName1="O3'" atomName2="H3T" />
+      <Bond atomName1="C1'" atomName2="H1'" />
+      <Bond atomName1="C2'" atomName2="H2''" />
+      <Bond atomName1="C3'" atomName2="H3'" />
+      <Bond atomName1="C4'" atomName2="H4'" />
+      <Bond atomName1="C5'" atomName2="H5'" />
+      <Bond atomName1="C5'" atomName2="H5''" />
+      <Bond atomName1="C2'" atomName2="H2'" />
+    </Residue>
+  </Residues>
+</ForceField>

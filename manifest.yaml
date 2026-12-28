@@ -1,0 +1,1943 @@
+inputs:
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_job_request.json:
+    bytes: 1003
+    sha256: 64fb09dc4fdd923fc6c9f1c17666a4e88d3780df9274d51bfaa6790b9cdc9d6b
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_model_0.cif:
+    bytes: 2734549
+    sha256: f9b4f6433bc70b6578241f7fe068d468045aef2936bd56206c05df4ca884f290
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_model_1.cif:
+    bytes: 2734549
+    sha256: 622ff26a39d30f87b5659397ce0ac73f9cc5dbd516f57cafc691bf27a11182a6
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_model_2.cif:
+    bytes: 2734549
+    sha256: 43676102e972467078f40ed54be7fbf4e455b4eadc9269415642c50451c6d5c8
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_model_3.cif:
+    bytes: 2734549
+    sha256: 4cc0fb8085f3ecc1f544bf9d6a36fc65c4abfdd6a0b7b461035a48760349653f
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_model_4.cif:
+    bytes: 2734549
+    sha256: 4ee170b4cf5e3a7468400c852514a3b5cfae2251f7c1302bb463e2c7178df72b
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_summary_confidences_0.json:
+    bytes: 35054
+    sha256: 741295cde7925bfa5fbf816569051b579bf74fbf1f0a3439826824da5924fab8
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_summary_confidences_1.json:
+    bytes: 35065
+    sha256: 96025d66023cc55c76a50b8bcdd6f22bcc737c454eb67bcebed61a06bf8b006e
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_summary_confidences_2.json:
+    bytes: 35057
+    sha256: f6914b72000768d9bcd911d5cc6fd6253bc534831a7ca98d5373c05166397e79
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_summary_confidences_3.json:
+    bytes: 35076
+    sha256: 157e77b577841e7e4fd16d478616e0885d3d972cfe48bce32471b96aec00e4d8
+  inputs/af3/dcap_6gtp_6mg/fold_diff_6gtp_6mg_1_summary_confidences_4.json:
+    bytes: 35049
+    sha256: 4dbc8c27fe2a5f1b9fdabd731382baf1909cbc8c6de98b045ffb95d5728f96a3
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_job_request.json:
+    bytes: 994
+    sha256: 1bc7badd31ffbb9f2962b53da55d7ab094729e7262e28a18fc7533f8e604ab6b
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_model_0.cif:
+    bytes: 2732945
+    sha256: 472f107d96248410067568603e1ea29dd25df2aac4569a25404f2aabb878e0c0
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_model_1.cif:
+    bytes: 2732945
+    sha256: 29b96fc445f805a0a2794e0aad6c9fd4c1c338f9654b6efa5d1672d1462c5ba7
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_model_2.cif:
+    bytes: 2732945
+    sha256: d8f3f7aa17da6f045b8e4149b7ff1603df5f1a8aea091128c65baeafd88d4b7c
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_model_3.cif:
+    bytes: 2732945
+    sha256: 3088ce6270bafb94b2885bb114a9504122443735ceb0cc60ed0cd18c4337309f
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_model_4.cif:
+    bytes: 2732945
+    sha256: 72319ab875eccf293ccc1db964aff2c42bc4ce544612ee1c4a01543c466ff292
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_summary_confidences_0.json:
+    bytes: 34918
+    sha256: 0df047b156e6d63c9573c227bf1d6aa9fce292f3f093007d19232464f41340f0
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_summary_confidences_1.json:
+    bytes: 34911
+    sha256: 798683cc87f3171f1e5024970c1992cee3fbbd8576edb08a3e307e09917cc802
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_summary_confidences_2.json:
+    bytes: 34910
+    sha256: 2eaf163e962451d909a55f29612455b535eb13045d3ace1e5ae0a8d4acae2fb5
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_summary_confidences_3.json:
+    bytes: 34938
+    sha256: bf6a5f4918366610dda5e9bec13f0c0214be7af236369aa208bd663cbc354fcc
+  inputs/af3/dcap_6utp_6mg/fold_diff_6utp_6mg_summary_confidences_4.json:
+    bytes: 34925
+    sha256: b0915c48320d238f5a7f02d8ab1c259bceb0c48ec3850ae377ae8d694336c583
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_job_request.json:
+    bytes: 1003
+    sha256: 68ca18d7fd5587bcb8ecb88314acc2e190b33684b92efb22b53e85119ea28321
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_model_0.cif:
+    bytes: 2778157
+    sha256: 8211caee0498bd6603f9afac7b8d019cd1eafeec5df97885bd8f712d388e3deb
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_model_1.cif:
+    bytes: 2778157
+    sha256: 2308a7074d045054f273b2b9f6da1c6b6fa56207c6bb433abeaa2bbf5b1275d5
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_model_2.cif:
+    bytes: 2778157
+    sha256: f31f7a47b615ebffc7c1e7836e639ae8e68223dca7f504ff404e7705d1f05570
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_model_3.cif:
+    bytes: 2809423
+    sha256: 800ef68232c639c064043d44217bbf99d54bf0ce4e11bf26e003c07d4589abb9
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_model_4.cif:
+    bytes: 2778157
+    sha256: 6ac0d8fc6e0982fece8a51e26d9fc090d6f73dc2bb23365fb4ac24e995117751
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_summary_confidences_0.json:
+    bytes: 35399
+    sha256: be470a662cf882d332b6a1f7add4989e6a4ec7d6da93888b7d2ab4fdc508c27d
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_summary_confidences_1.json:
+    bytes: 35398
+    sha256: ad2fef0b2efd270da474b20f5ac216b90dfaa2fd7eb9149fd1a42800c0b10c41
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_summary_confidences_2.json:
+    bytes: 35395
+    sha256: b0e4a7f38cf52bd4da98be5b8323905b28e75c3daffa39c94bb83b02beccbeb0
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_summary_confidences_3.json:
+    bytes: 35404
+    sha256: 47b6d057e64dccd0312c905d2d47912e4001ac1c501f76d06a5b8ef16bc3f5f2
+  inputs/af3/wt_6ctp_6mg/fold_wt_6ctp_6mg_summary_confidences_4.json:
+    bytes: 35401
+    sha256: 1ee3791447b0b9c85288332e8f8670f71df5152ebe8ea94d7eee06c79ee94e37
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_job_request.json:
+    bytes: 1003
+    sha256: 4f5072da1237f20f274cfe3acf347aa714a278c903cda7d916ad582b7324deb3
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_model_0.cif:
+    bytes: 2779783
+    sha256: 6f238c4e1e1d4ed8beb3e350dd9859a5f4ce3c2288ca449ef616aa74c500d0b1
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_model_1.cif:
+    bytes: 2779783
+    sha256: 5bd2a664d45af1564e4301c04d21864bfc587d4b8bf43cec4a1c659dd0ea9052
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_model_2.cif:
+    bytes: 2779783
+    sha256: f28cd602b698e1faa5b7badaa1ec83a88e4558ccd34d2bcfee7ac57c4ed6eb78
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_model_3.cif:
+    bytes: 2811067
+    sha256: a8a3d77c61638bea2ea6d7043701b1299df5fc91b492d918c5667720d701a2af
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_model_4.cif:
+    bytes: 2779783
+    sha256: 43ad0c1c9fbdcef121f906d5c6adf230060b1078de66537d8216c1dddaf59882
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_summary_confidences_0.json:
+    bytes: 35545
+    sha256: 8f91dbe88edb447d4b13f7fd71fbf153e78f337a657ae8defece3b3ac86a9c89
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_summary_confidences_1.json:
+    bytes: 35522
+    sha256: 5f3f4a67b836598858165dafa106a010e9181af2a306631ed03b781154609369
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_summary_confidences_2.json:
+    bytes: 35526
+    sha256: 6196ab07e022636c4d76df7082809f00b5c826fbc2f678fb4b127f6a061aea9e
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_summary_confidences_3.json:
+    bytes: 35532
+    sha256: 36129fef04364f71ffb3f53ec6828574e80bb2dff764d69d973fb0307cc568e0
+  inputs/af3/wt_6gtp_6mg/fold_wt_6gtp_6mg_summary_confidences_4.json:
+    bytes: 35531
+    sha256: f0c57793ef1358b767f3c87ba0edc7b0f72b25fc93a6c96aa36863758b987a39
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_job_request.json:
+    bytes: 1256
+    sha256: 992eb7a4dc57583d6d2b91c48e5656251a8cad53b870d9aec4f7310d64a11f0b
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_model_0.cif:
+    bytes: 3045343
+    sha256: ecce0f2add5cc9b6f5a43ff04efd5c2803a89f9490f82d0a00dd4cae4ab4a782
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_model_1.cif:
+    bytes: 2978327
+    sha256: bb763fe86775a566584bd4bea96faa3a23a2360042f0d9ba302ad2efcc6f0878
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_model_2.cif:
+    bytes: 2978327
+    sha256: ceef3d0df219e52c5d9641b9a9ba6ceb6b474ce884448646054ddbb1654ad6ac
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_model_3.cif:
+    bytes: 3045343
+    sha256: 3d090f2ab1a47f1ce072a5235f62414c23d21555b11af107c799a2cb6b680cf5
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_model_4.cif:
+    bytes: 3045343
+    sha256: 7650dd7103367985e101ca5bd9da3f586af101ab38e75ac0cf547e72934cb94e
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_summary_confidences_0.json:
+    bytes: 37593
+    sha256: 3105894c01afac627e519db0432c4d3603689eea43d0b1f2bc0cea25ff89cabe
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_summary_confidences_1.json:
+    bytes: 37606
+    sha256: a3d3c181fd261168550ff32702cea54c0e763e76c77f19a86c0df2a12519d454
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_summary_confidences_2.json:
+    bytes: 37615
+    sha256: 2d702e903c9c0971a8d00a0ab3f5169bcd699af6ea4f8c99052f489e910a9511
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_summary_confidences_3.json:
+    bytes: 37626
+    sha256: 09c056b7cf1665edc576e6ab5df59fbfa95467e2c5935989d3e124d993f0b04a
+  inputs/af3/wt_6utp_6mg_fork/fold_wt_6utp_6mg_fork_summary_confidences_4.json:
+    bytes: 37639
+    sha256: 6f72d8718c97f6f004788cd7f89424584554943d5263dce094334b2950f8d374
+  inputs/lab/chemical_inventory_2026-12-25.csv:
+    bytes: 63803
+    sha256: a1d87e5d5e64ec5535f31f165cd62bc56e33e46c250088d861a792c715754341
+  inputs/manuscript/Twinkle_NAR_typeset.drive_text.md:
+    bytes: 100140
+    sha256: 60d0024159e87a25b39113c8f68e8d3f9cb99f1ec2dc2e9427ac5c6951718619
+  inputs/manuscript/Twinkle_NAR_typeset.pdf:
+    bytes: 4667681
+    sha256: f2b0922641064a2d8120980969cca54bfd1ff7c3e14ac3cd4b004a350422ce5a
+  inputs/paper_archive/Archive/ConstructFits.csv:
+    bytes: 966
+    sha256: 379d4d2e6a159228c13584c98d9b6458bd15fd4a07fd4d1c29489461ea50af1c
+  inputs/paper_archive/Archive/Paired.csv:
+    bytes: 11083
+    sha256: 9a29ec7cebe6e663fcf04e1e361898fd59e8bc111bb984c4a36d77d6e7ce2c29
+  inputs/paper_archive/Archive/Unwinding_bars.csv:
+    bytes: 3274
+    sha256: 722f89fbc7e3590333ce0ab32d9ae863be18ed48182b37e0c58821630e096cfe
+  inputs/paper_archive/Archive/variants.csv:
+    bytes: 3769
+    sha256: f3b03e0a0fe012edeaf5f2a1dfe87b950fc17fad111c15a1e4319a35c6c038b2
+  inputs/paper_archive/CMYK/Fig05.pdf:
+    bytes: 556907
+    sha256: 404ef7200efbcd610dc1df45c7cc7a2ef08ae92b731137357c2b753d86f80f85
+  inputs/paper_archive/CMYK/Fig06.pdf:
+    bytes: 564426
+    sha256: 6255473f43d2ec80a0d4bb8a10015e61cf68ffe2da70e9c4e84f00591eeeef2c
+  inputs/paper_archive/CMYK/Fig10_ATPase.pdf:
+    bytes: 533409
+    sha256: 4212d55f6abbd3eaf02a189ae2a3cc4397c295fa9bda495bf4023def0cda2965
+  inputs/paper_archive/CMYK/Fig2_endpoints.pdf:
+    bytes: 559653
+    sha256: 3bfa2bcd42c55fbe15c2066a848f8b7b97fb82888e8668788bb1e645cf4fc16f
+  inputs/paper_archive/CMYK/Fig3_rates.pdf:
+    bytes: 558745
+    sha256: a0969da756109212e11960f688d3dcdb075f1ed3fe5d883bb249efedf3f4b4a3
+  inputs/paper_archive/CMYK/Fig4_variants.pdf:
+    bytes: 561677
+    sha256: 533883ccc854da9d1ed057b4a3bb7773abd65c25af35aea7636a387e9d2e3a89
+  inputs/paper_archive/CMYK/Fig7_MP.pdf:
+    bytes: 573139
+    sha256: 44c927f9d45b113841c102025f5a9c4add7f49168ad1e5db8f3c6934d8c782e1
+  inputs/paper_archive/CMYK/Fig8_contacts.pdf:
+    bytes: 1130428
+    sha256: fdc8c6eb9790d0c2a01d1d18e6477e833d5800656d7310a5f5a99a68a0748866
+  inputs/paper_archive/CMYK/FigS02.pdf:
+    bytes: 545785
+    sha256: 17259a5e9a9feea50662e99a826052c273072145a87cabba33f60c1d7f1fe637
+  inputs/paper_archive/CMYK/FigS03.pdf:
+    bytes: 578901
+    sha256: 9f96f4b1a89a6a4b0ec982ff65fdcdc87b70c8ad536d96a9c444cb0123d0f35d
+  inputs/paper_archive/CMYK/FigS04.pdf:
+    bytes: 540076
+    sha256: 54777c6a119a37a962679b0d264affdb090c7b9c3ca72e4eae595c2c404637f5
+  inputs/paper_archive/CMYK/FigS05.pdf:
+    bytes: 526618
+    sha256: 32d7f236c6185ee74571460ef967ec8bf5108a92308261b2eed28cdbb2e3d074
+  inputs/paper_archive/CMYK/FigS07.pdf:
+    bytes: 550584
+    sha256: ee935153a6e8919a774a9b53753fb7f0dc0349515eb857c236a6d45cf4655f15
+  inputs/paper_archive/CMYK/FigS08.pdf:
+    bytes: 545494
+    sha256: 3a3f36d0258b6677598654cfdb55e16487e485c267b01b79a21789ac00d32ec4
+  inputs/paper_archive/CMYK/FigS10.pdf:
+    bytes: 598983
+    sha256: 6ec98af087f047b939679764078ab04826a11daacd9c39728c03cab352f0152c
+  inputs/paper_archive/CMYK/FigS11.pdf:
+    bytes: 611017
+    sha256: b61a9d69e1be78161ab6bcca7214047dec2e4c40de05171f3520ccde332dce77
+  inputs/paper_archive/CMYK/FigS19.pdf:
+    bytes: 514984
+    sha256: 310ebc5e1cb2bd947f2f7b639b5e9f0c496e91a556b8f1bb44b362f367b8641f
+  inputs/paper_archive/CMYK/FigS21.pdf:
+    bytes: 546562
+    sha256: c3a2ef16b0623c501033826e915eff7ff96ea57db573d178e9339d8c2d1b5d9a
+  inputs/paper_archive/CMYK/FigS22.pdf:
+    bytes: 529233
+    sha256: a7ecd0a9847807b8882cb48b2bb7cb0aebe46ef243a2bf2d5169b5d09cff0bee
+  inputs/paper_archive/CMYK/S20_ligands.pdf:
+    bytes: 629514
+    sha256: 0a5c742bb2b1535c35c08af7d444611c97829ce44cce95e9aace8993a3cb000a
+  inputs/paper_archive/CMYK/Supp_Apo_100.pdf:
+    bytes: 570844
+    sha256: a533eed40703f9c6322d6b50b6c85b979c2c48b52dd544be4a6adad79b91bbaa
+  inputs/paper_archive/CMYK/Supp_Apo_200.pdf:
+    bytes: 575319
+    sha256: bd20a945e5e218fd4a0060f2e5e743a42d70d0b87b1d10b9c9c226cbb60d7d45
+  inputs/paper_archive/CMYK/Supp_Apo_25.pdf:
+    bytes: 546157
+    sha256: 68d6d416a367a14b40cba2aa7063392e8b2089128a8da74542303abb7ee5eee7
+  inputs/paper_archive/CMYK/Supp_Apo_50.pdf:
+    bytes: 564676
+    sha256: 64d0b3c48ffba36c3d17eebb5bc0a5b8287bd21d1d5ac519d97c122ead45a918
+  inputs/paper_archive/CMYK/Supp_Ligand_100.pdf:
+    bytes: 539450
+    sha256: f456540b1c99100ef79875a261235e447638588e957365b6efe445f58326820c
+  inputs/paper_archive/CMYK/Supp_Ligand_50.pdf:
+    bytes: 583497
+    sha256: 62f6c0d70ff517b0621113a257ee9c0bfa7d2ad31782271b2de020a0e5222140
+  inputs/paper_archive/CMYK/Supp_assembly.pdf:
+    bytes: 524110
+    sha256: 5186376a0fba8fed9b4e60f3d5b9cbc6cbb6eed50831330c80f7f9e5c0af2bfd
+  inputs/paper_archive/CMYK/Supp_maximum.pdf:
+    bytes: 527016
+    sha256: 2916b1cb1fc1c1cf3ded2000f99908d2e3e239044b05320eb8327bc2055d365d
+  inputs/paper_archive/CMYK/Supp_relative_unwinding.pdf:
+    bytes: 534395
+    sha256: 13f10574d393fc0aca824b567dcfdd2d735acc0bd728587beb83a64c9307c123
+  inputs/paper_archive/Code/comparison.py:
+    bytes: 2334
+    sha256: a39156a3b779a896e03f6ce858819926bee6759a0a3f5c13e062957f9b59b32c
+  inputs/paper_archive/Code/draw.py:
+    bytes: 6346
+    sha256: 1c7fe6abe9f7b81a7da19170a5ed035fcd0c8f8f03690430ce11c57619e52aef
+  inputs/paper_archive/Code/extra.py:
+    bytes: 3000
+    sha256: a69ebbd755697895e9d316d49e3e69a694b00391c1010333984dd3b2de7b73ac
+  inputs/paper_archive/Code/flat.py:
+    bytes: 2329
+    sha256: 3f6d19a5b83c3d2850dd2d4333a6baa7971ec114f8cd3e5e4736635c26146497
+  inputs/paper_archive/Code/legacy.py:
+    bytes: 3899
+    sha256: d98aef8d22d9c13f0fdf2232f840e13b92de4919470a63db94706e832478f6ad
+  inputs/paper_archive/Code/ligands.py:
+    bytes: 1517
+    sha256: 56fe4efa9c60589a76d614d0fbc2031772ecd5791f6a4247ef9781b17b660e6d
+  inputs/paper_archive/Code/one_reference.py:
+    bytes: 798
+    sha256: 2babc0f326e64781749a71896fee3f4bd5269ab6a560e9ff21f56619552e47d0
+  inputs/paper_archive/Code/overlays.py:
+    bytes: 3227
+    sha256: 777b5c8e6f464a2aead295836ee6d2a67cd748b5ede5c474cb207a13ad85300b
+  inputs/paper_archive/Code/recalculate.py:
+    bytes: 2080
+    sha256: bae953af34f8bf0cd68e1bea90e24039b138f2b2331cb3de0c0b09a82097f77a
+  inputs/paper_archive/Code/structure.py:
+    bytes: 3263
+    sha256: 2c733f67690e80519ad04dedaf23b3c7d262953dc02710fe0040899ef2941985
+  inputs/paper_archive/Code/style.py:
+    bytes: 4872
+    sha256: 58754fa992540ae23ca7262d608c33f6f3bdbdf90f001bc1459374d862038e5a
+  inputs/paper_archive/Code/summary.py:
+    bytes: 2068
+    sha256: e0d9d482cd27d6923c59c150553507eced22c29fbb655ae24e843cd31dc558ff
+  inputs/paper_archive/Code/unwinding.py:
+    bytes: 8914
+    sha256: e6754cc47825b812aa7c326733a0a98e07ac9d66d42fab264429f14ecd477cc0
+  inputs/paper_archive/Data/ATPase.csv:
+    bytes: 2106
+    sha256: 198338e625083a253d3b50bb9653b7a3f5325d97a41b0b818f9fa7cf2445be37
+  inputs/paper_archive/Data/ATPase_audit.csv:
+    bytes: 6019
+    sha256: 7fd92d223b198deaf02f75800457d730a40e06cb19b9dfb1f8caf7135d306a6c
+  inputs/paper_archive/Data/Apo50.csv:
+    bytes: 2856
+    sha256: ba4e32b60e8661f7f2184e403c30a5772a458b5573962ff3d0a999b002c887f8
+  inputs/paper_archive/Data/Apo50_bins.csv:
+    bytes: 486195
+    sha256: ae6a9c57929e45178f58c2904eb7250ad4069040c802740408e28b3d5fda0c46
+  inputs/paper_archive/Data/Bar_values.csv:
+    bytes: 7281
+    sha256: 9a9736a1c95f65a9a3049a37dae079d69ea7a751f6b89cd8d0315a5b3a06fa00
+  inputs/paper_archive/Data/ConstructFits.csv:
+    bytes: 888
+    sha256: 76cd37a29efdf90a23365a1f21ae7bb87a842661b18433fc8a01ef4dfa6c50b4
+  inputs/paper_archive/Data/Duplicates.csv:
+    bytes: 364
+    sha256: 2add65e279a8fd5009fab6bcbecdb3a1d31ebe88f6cae9876dbfc8e2c9ef1297
+  inputs/paper_archive/Data/Fig8_contacts.csv:
+    bytes: 1422
+    sha256: c57d8723cb01869763c81773ad2b528328426d9ec2e39eeae12d45c5d408169f
+  inputs/paper_archive/Data/Fits.csv:
+    bytes: 724
+    sha256: 54c5469423e3d16d866d25e27c299f049b833cf95924c48805ea522ac2a8a05e
+  inputs/paper_archive/Data/Ligand_bins.csv:
+    bytes: 730274
+    sha256: daf07893a75bdfe60121ddc347ea86efbfb7237736f9e35ac9d6eb2fb117854a
+  inputs/paper_archive/Data/Ligands.csv:
+    bytes: 7672
+    sha256: d8fca009bce07be92880f56e1c59d27b36f101b5178cc1755589023d88924f9c
+  inputs/paper_archive/Data/Maximum.csv:
+    bytes: 1747
+    sha256: 502708e04a669906577df891b8b987f320a49c0bf3a3beae925e6f099d8367bb
+  inputs/paper_archive/Data/NucleotideFits.csv:
+    bytes: 1124
+    sha256: 7133b315ed534b5074eda0fc981c13e15fe22dbfe5c75ea87842c70917c496bc
+  inputs/paper_archive/Data/Nucleotides.csv:
+    bytes: 7818
+    sha256: a7a22d19aaf32fa45a1c3f34bca37611d7e0b70ae54c8b570af4560043325ffa
+  inputs/paper_archive/Data/Peaks.csv:
+    bytes: 710
+    sha256: 4b072c941635dee5140bcd36cacabc6c0340b1f26326dbd22fe5f50d6bcd14ca
+  inputs/paper_archive/Data/Pi.csv:
+    bytes: 19911
+    sha256: f376a5e0c138230efb45f10208c0ff460e74b75a654df899cc0278860b2b92aa
+  inputs/paper_archive/Data/Primase_wells.csv:
+    bytes: 1967
+    sha256: 5c778f7c639584a2dc7fe79064062e7378b85362e07647ec2df3d25655756b80
+  inputs/paper_archive/Data/S6_original.csv:
+    bytes: 1143
+    sha256: fa2d3a9edd3060ec1b530debcdb679e76c27a74b1fa6fc7d1e1c155822dbccb9
+  inputs/paper_archive/Data/Trace_key.csv:
+    bytes: 2764
+    sha256: 90dd69981e600834bd9b738b175df1c9a489c3f91215fb3ed940fec9704f718d
+  inputs/paper_archive/Data/Updated_fits.csv:
+    bytes: 1207
+    sha256: ef01609db23cf1c67d350470a61ce8a8439e950e87f8b0361c7a4e0bf747ef2b
+  inputs/paper_archive/Data/Variant_errors.csv:
+    bytes: 428
+    sha256: 2f7fd2742bc9f2f80c2d57d2c7ad8e6b013d31f8b9067bdece8a989783efc907
+  inputs/paper_archive/Data/WT_rates.csv:
+    bytes: 675
+    sha256: d6d03d7266b84df9f0c678aa344fa7a2dca0693acfaf52b23b1727775f4e05a6
+  inputs/paper_archive/Data/assembly_unwinding.csv:
+    bytes: 627
+    sha256: 8f1bb7dd73384b18f8896ac1d573a4d2ad8e3d3dc1b5ebaf2bb7069c4ffc9622
+  inputs/paper_archive/Data/legacy.csv:
+    bytes: 786708
+    sha256: 43b3a42a8219b04c799f0db0efe6273c1b3c5de2abbf51c98dbe7802ed47eee4
+  inputs/paper_archive/Data/ntp.csv:
+    bytes: 10692
+    sha256: 80aa3e8e21747f07d821b1aff16864f758d84b05c103cf07159e968ca7347a6b
+  inputs/paper_archive/Data/observations.csv:
+    bytes: 1375
+    sha256: 1c0086fa22ec004d6a5a7aa9c1da4018b0ab57f898a9ca4fb6c047b3f11c3cc8
+  inputs/paper_archive/Data/pocket_3D_render.png:
+    bytes: 786891
+    sha256: 5aa2aeb910534d45dc0263683da032490a3c72abcfe09ce479acc1b804663867
+  inputs/paper_archive/Data/pocket_contacts.csv:
+    bytes: 18524
+    sha256: 21c24659fc30975a4b4a4efb502dba8e871799dc5228503ec1c577e6f9bccb04
+  inputs/paper_archive/Data/profiles.csv:
+    bytes: 123101
+    sha256: 3ef0b07cb005bb6119afeb49d76f98ad14ba0af2a696e114800fbfa175b00b1c
+  inputs/paper_archive/Data/recordings.csv:
+    bytes: 4908
+    sha256: d5df467daf1d65387d071df13b539c8049886892c85eb317b295b6e655f09f47
+  inputs/paper_archive/Data/ring_geometry.csv:
+    bytes: 5085
+    sha256: 26f4d0ec9ba9659e7a7b6be4e318925a9c3f5358aedb76034765efa2ac0f31d8
+  inputs/paper_archive/Data/variants.csv:
+    bytes: 4534
+    sha256: 39770d65ded0d38730e4562cfe0fa755e02ae54c8cb596a44ff88f6d7f68a998
+  inputs/paper_archive/Legacy/Figure_05.svg:
+    bytes: 101473
+    sha256: 680fe648c77e02aa5e43fceb756531cb1dc475267eda9b1bda81ef7cf1ddbc0f
+  inputs/paper_archive/Legacy/Figure_06.svg:
+    bytes: 300864
+    sha256: e98dde0f1de9cd298aa1548e7e29811d232ce807872202b5086bd82df954a677
+  inputs/paper_archive/Legacy/Figure_S02.svg:
+    bytes: 107302
+    sha256: 84f309e470a3a87763a6ca46144713f17ba63d637b2324de5aecb92450269b32
+  inputs/paper_archive/Legacy/Figure_S03.svg:
+    bytes: 1177190
+    sha256: ecc919ca8cf5f3a8da2907891d1b979c2eb8f0407086d6248cfb11d955f03020
+  inputs/paper_archive/Legacy/Figure_S04.svg:
+    bytes: 21999
+    sha256: 12d91a7c6b6d08a83ffbc1c6861df9514b9c18ed83213b3923fd42ad66e77f63
+  inputs/paper_archive/Legacy/Figure_S05.svg:
+    bytes: 50517
+    sha256: d40c61748dba20f550cc505819b7d6b3de2b66412b9368b63756064c2980cdb0
+  inputs/paper_archive/Legacy/Figure_S07.svg:
+    bytes: 28280
+    sha256: 2f0c645bfae36d74fb1a8bcf12236a64b772f4c2dae2b6bd31508268bc07637e
+  inputs/paper_archive/Legacy/Figure_S08.svg:
+    bytes: 59955
+    sha256: 81dc4568cdd77e258758feddacb455b60b6cc6464c74bbaff04cde6ee8715d56
+  inputs/paper_archive/Legacy/Figure_S10.svg:
+    bytes: 201957
+    sha256: e8792bae4390d69008948b332366e682972d1bd18ec3df5339d42f9678cbaff1
+  inputs/paper_archive/Legacy/Figure_S11.svg:
+    bytes: 259703
+    sha256: d91e8058ea61c502c77adfea56ec14722782ec2446d838481e095fcdc4dd9c64
+  inputs/paper_archive/Legacy/Figure_S19.svg:
+    bytes: 20464
+    sha256: 6d3a1928bff9ade8724dcdd94a331817b1dc050a0aaa208866f45efce64e9d94
+  inputs/paper_archive/Legacy/Figure_S21.svg:
+    bytes: 60019
+    sha256: 58e3edeaae05ebc57784f9b039182fb05ff4826568c8c35bc7bc760082e2104c
+  inputs/paper_archive/Preview/Fig05.png:
+    bytes: 110355
+    sha256: 25647e640d8777dc13a94a4aa2c1f50592d0bab552203a3165922e3a824f5f4b
+  inputs/paper_archive/Preview/Fig06.png:
+    bytes: 136018
+    sha256: 58c519217b494908bc59f943b1cd334c084e1d5e86cb982f1fd3ca30f51828b3
+  inputs/paper_archive/Preview/Fig10_ATPase.png:
+    bytes: 220373
+    sha256: db600b7ad667f5baeab097f32d9d519f2d45c269e52d540493d33357daac651d
+  inputs/paper_archive/Preview/Fig2_endpoints.png:
+    bytes: 259607
+    sha256: 20733fe506d56bee7a11d887518b1d231766b80e0c8619d7d570659fab92568f
+  inputs/paper_archive/Preview/Fig3_rates.png:
+    bytes: 255731
+    sha256: 41cf59f80054dba96faa123d0387394a93b21ddefc08175d3da0c210db7d584f
+  inputs/paper_archive/Preview/Fig4_variants.png:
+    bytes: 357987
+    sha256: 6a31db525f7f6c90393736074e672a18cfc1f775dec6a40d3cfb293434466fb1
+  inputs/paper_archive/Preview/Fig7_MP.png:
+    bytes: 547737
+    sha256: 70bc25387baf2d653e8dcc2a48e4c6f174f901f9df7601e024f31deb187ed24f
+  inputs/paper_archive/Preview/Fig8_contacts.png:
+    bytes: 465113
+    sha256: 91be7d53892426d9bd7c397b8e485f088f5d22d47a3a0adf02ce618c8def4182
+  inputs/paper_archive/Preview/FigS02.png:
+    bytes: 133626
+    sha256: 4ab336afde3ae092f3e129abaefc9843ab87d4c33ab9822e767b13df939bf4f1
+  inputs/paper_archive/Preview/FigS03.png:
+    bytes: 247644
+    sha256: 04a3e2d4a240bab99a6999971bf6d103cd91c376f2168290db1f965ab8ac34df
+  inputs/paper_archive/Preview/FigS04.png:
+    bytes: 61693
+    sha256: 05995c3804fbfd4cd28ee72ce0333d1552defe7aea3471638e2fb19cfa6ee38d
+  inputs/paper_archive/Preview/FigS05.png:
+    bytes: 153151
+    sha256: 5195e16ed646236eb3c2cd3900ae56fb4e8944cb4ac89707345471558ee96adb
+  inputs/paper_archive/Preview/FigS07.png:
+    bytes: 191385
+    sha256: 5db55bfa185df7239731dd95590451d6c15cb706cd5e44ddfb4353899eba7bfd
+  inputs/paper_archive/Preview/FigS08.png:
+    bytes: 65721
+    sha256: fa7383b3709246f3a725a0cb5b0703f2d361e58385ba0c007425b2011566a77d
+  inputs/paper_archive/Preview/FigS10.png:
+    bytes: 359923
+    sha256: 0183146cb2946e582a7edcc837d7b33f02d0090237b74c3c02f850d6886a8f97
+  inputs/paper_archive/Preview/FigS11.png:
+    bytes: 550292
+    sha256: c59f1ac28574f8500782f46943247e9329e3164c27082c0a9dc6133f1dd2e1f8
+  inputs/paper_archive/Preview/FigS19.png:
+    bytes: 99199
+    sha256: 1ee447150bbf134419ceea9309f02108b41ae1e11a4a94a2fc6be24aac8e4da1
+  inputs/paper_archive/Preview/FigS21.png:
+    bytes: 67215
+    sha256: 85e8ecd4dc6dd9090a66142e79e73f789d2906a4bacb8493900f27a5d4689ddf
+  inputs/paper_archive/Preview/FigS22.png:
+    bytes: 94829
+    sha256: d5a0081d224b97352dd15552088f878d9bc70bcb3b1d19aa339914e63f733a6b
+  inputs/paper_archive/Preview/S20_ligands.png:
+    bytes: 315775
+    sha256: 3d74d08323e4ccad0ceb39e321dd15250a11f96fd6fc5deb4e9fee01f8299b6c
+  inputs/paper_archive/Preview/Supp_Apo_100.png:
+    bytes: 391472
+    sha256: 311986d33d1a77dc557f721521f9d4db637c5785f4b73258a1519bfff52d9fe8
+  inputs/paper_archive/Preview/Supp_Apo_200.png:
+    bytes: 412003
+    sha256: b81e0f82a69dba4813671c9a74a5e45a7361b2d7f3590df36950a02b40552cc3
+  inputs/paper_archive/Preview/Supp_Apo_25.png:
+    bytes: 280792
+    sha256: 19eb6f707c578ddd125ed39c3bf176b7fb9943d76ce8327363c492bacd0afe71
+  inputs/paper_archive/Preview/Supp_Apo_50.png:
+    bytes: 337245
+    sha256: bb12f2267080a6e0dd0d69f9ac7415d8f9a2bbdcee9620bdfd2df6571f181ff3
+  inputs/paper_archive/Preview/Supp_Ligand_100.png:
+    bytes: 212423
+    sha256: 23032010fc3b1f9820cfff10f15e9a3fa5c76f559de048bb4ebd5c5b0800ce10
+  inputs/paper_archive/Preview/Supp_Ligand_50.png:
+    bytes: 441470
+    sha256: c06460ff5d86311781ce8b82daea851b0fb556e97ca08cb83eba1bc7a9d405b9
+  inputs/paper_archive/Preview/Supp_assembly.png:
+    bytes: 92704
+    sha256: d73b8e0058c828c85de3385917ae034d05a36ba4e31d23c9f442d8695596a1ce
+  inputs/paper_archive/Preview/Supp_maximum.png:
+    bytes: 132399
+    sha256: c596c4621023d2cf33f18053162b237b6499ec12504f80a4a2408454540ea524
+  inputs/paper_archive/Preview/Supp_relative_unwinding.png:
+    bytes: 230982
+    sha256: e121265b895a9994bb3fd3249185c4ab496e83275d991662e6dbfb06f7269d05
+  inputs/paper_archive/README.txt:
+    bytes: 4485
+    sha256: 6dcd8379d840a7f7471534955fbe1bb7be100fd5b95fb29fe49713fd13001210
+  inputs/paper_archive/SVG/Fig05.svg:
+    bytes: 127308
+    sha256: 3e34c9332e64c9a67c7f253bce5837d34818b22cdfa12b5571e7af11ce3b4b97
+  inputs/paper_archive/SVG/Fig06.svg:
+    bytes: 325863
+    sha256: c0cf526d49d163225f4942a3974b97f67cf8b2a7c351ee67c7e6490304a83072
+  inputs/paper_archive/SVG/Fig10_ATPase.svg:
+    bytes: 92505
+    sha256: 8e3cd413e1295dace4c9da4095e7d30669ab9b7a78eba3cbd498e11e8df81f50
+  inputs/paper_archive/SVG/Fig2_endpoints.svg:
+    bytes: 424261
+    sha256: 2a0247931fe6cdbdf3c943fc20528f9f8107e22356d52dccc22030a2ce8011df
+  inputs/paper_archive/SVG/Fig3_rates.svg:
+    bytes: 424986
+    sha256: c530f4a6928f2f0c84d44b30f95098552eb4730eddba8deab5624a44fedb14ce
+  inputs/paper_archive/SVG/Fig4_variants.svg:
+    bytes: 388922
+    sha256: ea554191080b13743bfa9f6fb470bb06c21fe5f8038bc45fcc03a5ff3c45807e
+  inputs/paper_archive/SVG/Fig7_MP.svg:
+    bytes: 219861
+    sha256: 0c008002309b2f78cb5a83a24af4d429903b4ea7781501a21febd83458b9a561
+  inputs/paper_archive/SVG/Fig8_contacts.svg:
+    bytes: 797756
+    sha256: 79cf3fa30c3b8556e4f04dd47e39ad015a446066825ae8013fe2801a5d06f517
+  inputs/paper_archive/SVG/FigS02.svg:
+    bytes: 115744
+    sha256: 1bb0ed81939fef461f6cfd72cb60f287edb94ecd04078cee0837ee8d8163dc64
+  inputs/paper_archive/SVG/FigS03.svg:
+    bytes: 1256864
+    sha256: 12ca260efdc4f83776204933147b30ef6bb5ba5bf2f77270a62de960c5b2e100
+  inputs/paper_archive/SVG/FigS04.svg:
+    bytes: 23935
+    sha256: c9a29de713cfd69d325c94114813f4ef8beb6476f52e44d4ffc5d7ca2712b92b
+  inputs/paper_archive/SVG/FigS05.svg:
+    bytes: 59303
+    sha256: 41f65b917a862186febf9a0af3d8d8f2362a09f7ab4bcda13ecbf0d65494ed6f
+  inputs/paper_archive/SVG/FigS07.svg:
+    bytes: 30681
+    sha256: fac64a99123499a7381d01b7c6857e4d3b24335b72cbae8d24520f0c9c6f1422
+  inputs/paper_archive/SVG/FigS08.svg:
+    bytes: 64776
+    sha256: a90a7ea08a14fb8f41d3c7c5977789a7e323ac5062a13fc69e268a19d7a9d55a
+  inputs/paper_archive/SVG/FigS10.svg:
+    bytes: 205598
+    sha256: bf06dd6a57475e1133a4e725926ab926713dad7a356e2a8e796f510361d32a1c
+  inputs/paper_archive/SVG/FigS11.svg:
+    bytes: 264696
+    sha256: c111d480aa850543093eeaffd20170e94cb79070b304992e2655d6903dc0f41c
+  inputs/paper_archive/SVG/FigS19.svg:
+    bytes: 17863
+    sha256: 81471bb4f0adbf138eae1614d732936321773be4ca19e213295e4315642cdd38
+  inputs/paper_archive/SVG/FigS21.svg:
+    bytes: 64825
+    sha256: 909102f77811e1d9f23374e33628180d2df25755df972a14c93e21fe064903ae
+  inputs/paper_archive/SVG/FigS22.svg:
+    bytes: 131614
+    sha256: a53ad0d48b8bb962c2301bd7474a05b74df38c5b20dd48ee32c9017350c3076f
+  inputs/paper_archive/SVG/S20_ligands.svg:
+    bytes: 390459
+    sha256: a417171abade1c6eb015921de80825d133456ee289e55242967a358fa1243c17
+  inputs/paper_archive/SVG/Supp_Apo_100.svg:
+    bytes: 209704
+    sha256: d4d05401e20a3b2d6326501c8dbb47fae3e49abbc31d500d7f95ea24f8de3159
+  inputs/paper_archive/SVG/Supp_Apo_200.svg:
+    bytes: 222370
+    sha256: c0d9b9b561aa0483abeebac8987b0037af3c09e6f48e58c8a27ab35cb6fbbfd7
+  inputs/paper_archive/SVG/Supp_Apo_25.svg:
+    bytes: 100597
+    sha256: 020dba313a75b8ce68ea9d0f55863d7d41144616dd1577eb60ad95231ff6dd36
+  inputs/paper_archive/SVG/Supp_Apo_50.svg:
+    bytes: 185070
+    sha256: 1a9c082967657bf54a02478948902eecf4697bef56bcc75986a57330a7aa6cb8
+  inputs/paper_archive/SVG/Supp_Ligand_100.svg:
+    bytes: 93868
+    sha256: 68fc20aac89f693a93f364b659b7c581321f62b69511505b044637fdf476280e
+  inputs/paper_archive/SVG/Supp_Ligand_50.svg:
+    bytes: 259554
+    sha256: d8a378431bc7d3d9236342c59f641e8078bf3d4a7302cc3f5d005736a81a3703
+  inputs/paper_archive/SVG/Supp_assembly.svg:
+    bytes: 32965
+    sha256: cf84e72c68d12db7a04e2dd90289113f739d6a3d85d4c80992cc8b287adb7853
+  inputs/paper_archive/SVG/Supp_maximum.svg:
+    bytes: 70221
+    sha256: 2389c9be4533c079f1122a0861125301dc3c5ff823188ca4e1a9945ee81172b1
+  inputs/paper_archive/SVG/Supp_relative_unwinding.svg:
+    bytes: 141111
+    sha256: a8189ec0c9bb3fc9d3fdeba747ab59efbb4a358ef96706c2697da6bfd7cc9e0a
+  inputs/paper_archive/TWINKLE_manuscript.docx:
+    bytes: 5733263
+    sha256: acec9920c3d99a83fe883ff4b0e93151ba7daaa980d30a083ce4a532526a5609
+  inputs/paper_archive/TWINKLE_manuscript.pdf:
+    bytes: 2575542
+    sha256: 108b64009612ca0a4d9b679b446f579b77a57797cf665755ddff3bcca675b767
+  inputs/paper_archive/TWINKLE_supplement.docx:
+    bytes: 14790951
+    sha256: 7fa1815fc9eac5605a34a33510bc08dc54e74a2c45064aa79fa7448814fa523b
+  inputs/paper_archive/TWINKLE_supplement.pdf:
+    bytes: 6111011
+    sha256: c88c006cb773c4b007845a236439d49fe1d3b8402a736fb652acbcd341cc5f51
+  inputs/pdb/7t8b.cif:
+    bytes: 3296984
+    sha256: 9519b6e0d1943bf77d5b3dae14ff77509244d2e745e42272ce16060af6cd9d80
+  inputs/pdb/7t8b.cif.gz:
+    bytes: 733916
+    sha256: 2933fb219f886df0555e168a1be6930aa007d9c610764de0635f46f5b4f26d4a
+  inputs/pdb/7t8c.cif:
+    bytes: 2900576
+    sha256: 8133cf8e40729bb40caa20aa18eab0ffef323959463844ea00dd5de1cb181a5d
+  inputs/pdb/7t8c.cif.gz:
+    bytes: 646516
+    sha256: ab9681e9138b7845aab317b906bb9eb2d685a7422edcf9f11fffe1aa72c27b28
+  inputs/pdb/8e2l.cif:
+    bytes: 1980363
+    sha256: 991c4cf56f29b90fdac8a0fe28798361551af99a4694943209995b4721f4eb9a
+  inputs/pdb/8e2l.cif.gz:
+    bytes: 414332
+    sha256: 2d9dd57112349e4a2e57a2253a0eb83d407a88e39446d6a1e2cfb5a74752184a
+  inputs/provenance_drive.json:
+    bytes: 8528
+    sha256: b4ca1670198cd549c96abe4092326a7e572c18e3f77f15489bf66e5df171d4b4
+outputs:
+  analysis/validation:
+    made_by: scripts/01-05
+    files:
+      analysis/validation/af3_confidence.csv:
+        bytes: 1015
+        sha256: 5dfe81dd0dbcae425a8ef55ec950b9b69650eb73bafce2ab3fbe0b8fa27fcbd3
+      analysis/validation/af3_plddt.csv:
+        bytes: 949
+        sha256: bff20da6ece00014428cfe04deb711b1dddbfb4b48d7fe18df656c064009c690
+      analysis/validation/cap_conformers.csv:
+        bytes: 12045
+        sha256: fdfc028178114e3f22eb337eb8b6441ca26e52a7928ce545af4c087e3ebd6c85
+      analysis/validation/cap_roles.csv:
+        bytes: 36113
+        sha256: 2d4b36eb5e96b29d65fefab3c081a9b740425ec79ad2cfc6cfde0df3414d6e87
+      analysis/validation/cap_roles_contacts.csv:
+        bytes: 100418
+        sha256: 7093d9254ddaeb186141a236ebd946c25ee08b1a14c08edef1dd82ed79626041
+      analysis/validation/geometry.json:
+        bytes: 21557
+        sha256: 1cb525972868d8b862ac16b54565617198c98b973e06e38bf68a6ba7c200d939
+      analysis/validation/pockets.csv:
+        bytes: 11800
+        sha256: e9fd454ce6956e27495fecc990e2a2f61854158bfd55ca046dd51e2b10c3edb1
+      analysis/validation/proline_contacts.csv:
+        bytes: 8371
+        sha256: 7327039f037f8d7b816522ab1372de03fd593bb767d35e9ed63383d37454e514
+      analysis/validation/proline_sites.csv:
+        bytes: 10964
+        sha256: 9461a08061f4d00d52ce7b7cc82c056f5e33c51a8baea909f3494c744c4efd6e
+      analysis/validation/rmsd_vs_GTP_m0.csv:
+        bytes: 694
+        sha256: 3aa2d0cd1dad168048f01a0f02122cfa024c6a4088d8f622323354f8c480be4b
+  parameters:
+    made_by: scripts/ff.py, 09_protonation_box.py
+    files:
+      parameters/atp_dgtp_residues.xml:
+        bytes: 8989
+        sha256: b2b23ba8cde037e8100a03fdf550d91bd3303c4ec938e3f65b34d4bd70bbeea6
+      parameters/previous_pilot_oct2026/TWINKLE_MD_Experiment1_Cloud.ipynb:
+        bytes: 17461
+        sha256: 2e93a3410f69036f6ae027e33e625c5b8e51e00d4f7fa25db89871e121a9d1f5
+      parameters/previous_pilot_oct2026/pocket_analysis.py:
+        bytes: 13354
+        sha256: 476392e9b6d42399ba818622d54933876ba6ee89da861edf01d7a156d5b1c863
+      parameters/previous_pilot_oct2026/run_pocket_md.py:
+        bytes: 10663
+        sha256: ba00d1d17f015a08a00ace20070c96bb78fe9fcce07b519b15db0368de1bebb1
+      parameters/protonation_box.json:
+        bytes: 2289
+        sha256: 4c6d1ccb91c85e76df1cb555f2536cecef4bd3473fcbd86019dec95e71787a99
+      parameters/provenance.json:
+        bytes: 564
+        sha256: ca9f8dc2a4f62a769518327a77766cb0716d11e21f694ae072b45f4a809f547b
+  structures:
+    made_by: scripts/10_prepare_structures.py, 11_solvate.py
+    files:
+      structures/ATP_dry.cif:
+        bytes: 7878444
+        sha256: f59607a7ff4a048ae4827b178abe5546da17bcded9f585ef168487c4d90852f9
+      structures/ATP_prep.json:
+        bytes: 202
+        sha256: 6dce229b3da2ab19b7f1047af2d8acb7e244180b3d8d788ef8dc3484af4a52f8
+      structures/Apo_dry.cif:
+        bytes: 7823766
+        sha256: 4513f1fa567eec924fde4799bee0f788435f0954a8c8b79029ad73d9b9ac409f
+      structures/Apo_prep.json:
+        bytes: 163
+        sha256: c1d2ec7b6d03b32e16bb7f2e2c2653043faa7f58c81f74c2463f94556f4a81c5
+      structures/CTP_dry.cif:
+        bytes: 7875990
+        sha256: 39d5861601b75385bf6be63b7cef7458398767cef08970d85a50ed7cbe17d60a
+      structures/CTP_prep.json:
+        bytes: 204
+        sha256: 69d2594729b20bae9cab71a40a23c7ae79739788cbb1feb7a1736893375ddfa8
+      structures/GTP_relaxed.cif:
+        bytes: 7879518
+        sha256: 5d7746e337a3b624f70499c48f8dfbcbdb2a094e26aeef591914a4e868e67051
+      structures/UTP_dry.cif:
+        bytes: 7874916
+        sha256: 414a4126f34904f1f3b906fbc06cc285b49d47ed7a7b87069dd91fe9bd5862ad
+      structures/UTP_prep.json:
+        bytes: 203
+        sha256: d75d8aa57c394a13687ea831b1d929a7aafbf0f3ac17769e6a47984a9530edaa
+      structures/dGTP_dry.cif:
+        bytes: 7878444
+        sha256: 8908a7d7759d8e7f95dcb51c1266f83917e1dbb59fdcb7220747870b871494a5
+      structures/dGTP_prep.json:
+        bytes: 203
+        sha256: 8d8797b8b6543623301a3358df3c1d57b596df789e42d3dcbd5704751eb13efc
+      structures/relax_report.json:
+        bytes: 766
+        sha256: d9d9738799e140016c94906401dffec6648ff9e1e4bbd57388065d9ad9ecb914
+      structures/shared_water.npz:
+        bytes: 1552424
+        sha256: 60e89b59b6b84acbcf7caf37a242ef7468692dd2fcf326d6b034ff0244156767
+      structures/variants/build_report.json:
+        bytes: 2388
+        sha256: 5d939da45491ebba131d99af66b0f89cc211dea623f22f3335ce7a5d3be5b12a
+      "structures/variants/\u0394CTT_Apo_dry.cif":
+        bytes: 7107078
+        sha256: fe361d919fe8aec597334e0b4b820e68709bdd484c90ab2ea618adda409a7a79
+      "structures/variants/\u0394CTT_UTP_dry.cif":
+        bytes: 7158228
+        sha256: 39ba1e701a1df0c5f191c2b8ca0372d369e322201c81f06ef7cbbb4fb0f3935a
+      "structures/variants/\u0394ZBD_Apo_dry.cif":
+        bytes: 6186270
+        sha256: e0331cd04dd6e5f65650a7fa00dbc683c963bc339b31cb77cabcccca23f6916f
+      "structures/variants/\u0394ZBD_UTP_dry.cif":
+        bytes: 6237420
+        sha256: 3dec53a17c0c2c94343e6718b4db22dc77ee0983ff216d702c8fbfc51fd91a13
+      "structures/variants/\u0394cap_Apo_dry.cif":
+        bytes: 7693734
+        sha256: 8851ffad85c4a556ed41fb205748f5dfb835808e19f4bdcf94cf13d7df8e6265
+      "structures/variants/\u0394cap_UTP_dry.cif":
+        bytes: 7744884
+        sha256: d3c186f7ae9fb03900bcd9e5bb7dd1062eba292f18ac849a5588488deb016181
+      "structures/variants/\u0394tail_Apo_dry.cif":
+        bytes: 7226526
+        sha256: 48c967ce2ed20e744ed258664e4047129a574327a877ff5fa3205988df4b428d
+      "structures/variants/\u0394tail_UTP_dry.cif":
+        bytes: 7277676
+        sha256: 5365f270dab0d4ce1159ea5dc09e4d212816ebef04af52e7a223e2234a149a9d
+      "structures/water_\u0394CTT_Apo.npz":
+        bytes: 1564220
+        sha256: ef5fba3fc8ef131cac414d916f2ad021bf7f0c7b200c45fcbe8709a8d35d4b81
+      "structures/water_\u0394ZBD_Apo.npz":
+        bytes: 1577299
+        sha256: 9a3b70090678df663ef392f029700ba7866919b37730722c0f08b3e3e3a30f77
+      "structures/water_\u0394cap_Apo.npz":
+        bytes: 1544831
+        sha256: 64484d85bc14398293c3893ced191e67d2d6783f580906ee199d23d727f17721
+      "structures/water_\u0394tail_Apo.npz":
+        bytes: 1562416
+        sha256: 6d1544a4b941afe21f7af6219738e948fbfa1d66e1b54855c1c5fb48450cfb24
+  simulations:
+    made_by: scripts/11_solvate.py, 12_run.py
+    files:
+      simulations/ATP/static_check.json:
+        bytes: 806
+        sha256: 3e250c7ec52a4ca7e2c310b12e83806101566f62f963642bbd0d587f43343048
+      simulations/ATP/system.cif:
+        bytes: 67471865
+        sha256: 264c3eb3bdc4693b70af6b972a6b72a51e561d9d96a953b932d23e0cf664dd32
+      simulations/ATP/system.json:
+        bytes: 178
+        sha256: a52304b92fbfc3831ce9bfbaf19d9525cf410edf5c286696c56b1d8dd18480ee
+      simulations/Apo/static_check.json:
+        bytes: 804
+        sha256: dbad3c22217e2a0de163a5f4e2f4f8d97a70f4fdd7e69f6845768bb1d362a73e
+      simulations/Apo/system.cif:
+        bytes: 67454180
+        sha256: 4b035d66cb8ea82652e2846850a01b0b7a6f45ce8256ddd94c01ed20ee165165
+      simulations/Apo/system.json:
+        bytes: 178
+        sha256: dec272bcfd2043a456382cb92848887454beecbd0b88d8ae2b1573c9170eb650
+      simulations/CTP/static_check.json:
+        bytes: 806
+        sha256: 6887ed4f9f85aa4aa55f57d759d210f575d68efc6d28921edba116ebfa686c3f
+      simulations/CTP/system.cif:
+        bytes: 67472150
+        sha256: efa1eead081db56c019baa56472f5d69ba3904df5ecee9ac2b9de15589858526
+      simulations/CTP/system.json:
+        bytes: 178
+        sha256: 989919d8ecc4691bc7b8f4f1d89beda0c15bfcf5ca88817bc8f887d72228942a
+      simulations/UTP/static_check.json:
+        bytes: 806
+        sha256: b92aa3911b8466984121fad472ddc427fd9be663a804adcfaf2c3a8fee7a4b46
+      simulations/UTP/system.cif:
+        bytes: 67471463
+        sha256: 4cc3337ab738f6aaa834f03c0aa6a7ec2a10b56a8ed87de88a9e0515368a6239
+      simulations/UTP/system.json:
+        bytes: 178
+        sha256: 0c0811781f907d30ddfdb00dfb211be32ce35f804049601496106a06233e73e5
+      simulations/dGTP/static_check.json:
+        bytes: 805
+        sha256: 9ac49bb09938eff9bb801f2f6d52335488e28eee3e7e7fdd5399066611d9a5e4
+      simulations/dGTP/system.cif:
+        bytes: 67473044
+        sha256: 3f3573bd7151fc104fdb5252acacfa4dce6ae219012abbc46a6b2dcb74eed876
+      simulations/dGTP/system.json:
+        bytes: 179
+        sha256: 64bdbb7ba861a30951ec70e60eea9bc4e3d1e199c8552b3f618834256a59dde8
+      "simulations/\u0394CTT_Apo/static_check.json":
+        bytes: 818
+        sha256: 263cfa8835ec979efac9d0356931405240222bb5b951f26ea0066166d170302a
+      "simulations/\u0394CTT_Apo/system.cif":
+        bytes: 67456814
+        sha256: 5425aa10ccee8db75fff5a8c19caf031c2b07e56978fa69994838bab4268d014
+      "simulations/\u0394CTT_Apo/system.json":
+        bytes: 189
+        sha256: ea6281d5629d4b5f8aebf832a95546924a6ba6ae2fac644cd0a0e587233b423a
+      "simulations/\u0394CTT_UTP/static_check.json":
+        bytes: 811
+        sha256: b18465bd95e27e027b7a65a49a20671ddc331ac41160f21f76441f4dd53edbfd
+      "simulations/\u0394CTT_UTP/system.cif":
+        bytes: 67464617
+        sha256: dab118dafe61ab79c8c0be2d4c329e54b17883bf45ac20c8987af98e64117510
+      "simulations/\u0394CTT_UTP/system.json":
+        bytes: 189
+        sha256: 7a7c03ff424bde48a2642b75b6e8b77d09e5114723cba19e1dfb0d5c0252ceea
+      "simulations/\u0394ZBD_Apo/static_check.json":
+        bytes: 818
+        sha256: 9b242b5eaa2ef89e5ab1eb55e7ac38902c55e57283ce07c73582d0dd8e28cde3
+      "simulations/\u0394ZBD_Apo/system.cif":
+        bytes: 67397255
+        sha256: 7ba177f604e5efd3c6f14522cb0f75fe150cbcbce3fa3d9a4619fe27c6c9601d
+      "simulations/\u0394ZBD_Apo/system.json":
+        bytes: 188
+        sha256: 75c5faadf6bcd724b2fea36aad211d6a69765439878c823111a3ad8d3b8e1676
+      "simulations/\u0394ZBD_UTP/static_check.json":
+        bytes: 817
+        sha256: dd76d2bdcd4f61ec5acd6da645db2bdfa97b305d3ad9203b5a59c55c8e0219e3
+      "simulations/\u0394ZBD_UTP/system.cif":
+        bytes: 67415717
+        sha256: be8782e061458c6f208d8f56b01a973af1438a5509d08d81fb34ea6887da7125
+      "simulations/\u0394ZBD_UTP/system.json":
+        bytes: 188
+        sha256: c15b5e627f9e42a1dd98c559b85a99d8dfaeffeadbd826d23666f57c14818a53
+      "simulations/\u0394cap_Apo/static_check.json":
+        bytes: 815
+        sha256: 6a77d1a90b27c9b36a90c28a2b95fc14f7438a3507554af437185f6ef82d4b3c
+      "simulations/\u0394cap_Apo/system.cif":
+        bytes: 67413125
+        sha256: 8e2eba3804dc59d9a02d94f511e6713724b351460b1a96ce24b7bb41ccb3647f
+      "simulations/\u0394cap_Apo/system.json":
+        bytes: 188
+        sha256: 97170cac40bf393b93ee8c0735593c843c802ad476389c918bdf64f19ec606da
+      "simulations/\u0394cap_UTP/static_check.json":
+        bytes: 816
+        sha256: bd6514ebc1167a60cc24568ec0aa4054295b5201f07fbdd8e7fc60d6cf4ddb94
+      "simulations/\u0394cap_UTP/system.cif":
+        bytes: 67433945
+        sha256: bc54f1a6fb18047a80957d81dfaf99809fc85802158f4aaf069e1e7b26f823f1
+      "simulations/\u0394cap_UTP/system.json":
+        bytes: 188
+        sha256: 85b855e255fdc40d9b7df286862b4d4e4eae6ad2894ce0999dc56eee2623f9c3
+      "simulations/\u0394tail_Apo/static_check.json":
+        bytes: 815
+        sha256: e9e6f83f633eb23448f07448eb7dcac42f0109771124b9e79f7626bde4746a5c
+      "simulations/\u0394tail_Apo/system.cif":
+        bytes: 67466396
+        sha256: f9286f1d311d2e819482cfae9ac137f55b40cceae4e736eda9b21f62bdaccf77
+      "simulations/\u0394tail_Apo/system.json":
+        bytes: 189
+        sha256: eb17f9e029cb35112ae1500e9c94f7c8edac1303cfcb51982baa6809cc2eb93a
+      "simulations/\u0394tail_UTP/static_check.json":
+        bytes: 813
+        sha256: 818560fe8f6a8f26db503f31c7bd9e01d6c15478d0bc50a34efe28a997e8b843
+      "simulations/\u0394tail_UTP/system.cif":
+        bytes: 67476950
+        sha256: 3182875f897037b8e52bc2edcab75467c3577c235ab8087728094660442366e4
+      "simulations/\u0394tail_UTP/system.json":
+        bytes: 190
+        sha256: d9daad7ddb08ed4124aed7ae0ea2b4fc57fe5b9ead7a0eb314ed7df6537b7669
+  figures/pocket:
+    made_by: scripts/20-23
+    files:
+      figures/pocket/Fig_cap_residue_roles.pdf:
+        bytes: 63131
+        sha256: 04d3f46c0e7438519bb83b165549b71600ff3e235df1c2dbe2aa2de6e3fba3ed
+      figures/pocket/Fig_cap_residue_roles.png:
+        bytes: 418588
+        sha256: ce514bbe8b68a78d89b9626359094c5dd3168e6095d3550c374bfa5fca074dd5
+      figures/pocket/Fig_cap_residue_roles.svg:
+        bytes: 238748
+        sha256: 0b80ef5813d915d79f8a8fcc1053c4b0a32a47b1ba8706ccf0d4c7f4e53d3465
+      figures/pocket/Fig_pocket_main.pdf:
+        bytes: 3546430
+        sha256: 16a5a15d305496ddaffcc2b73fe81fbc075c2de814001f41f1ee26e3c6aae85b
+      figures/pocket/Fig_pocket_main.png:
+        bytes: 4589152
+        sha256: 6ce2d52218358a9fb9b5b11ca52d2058e21df9edddf79c2593fb96cad4287262
+      figures/pocket/Fig_pocket_main.svg:
+        bytes: 5310473
+        sha256: c2a3b1be74260bc4e19349a1b86993b9aac2f68fc361565664765a192bb87045
+      figures/pocket/Fig_pocket_nucleotides.pdf:
+        bytes: 3810903
+        sha256: d804bc8ea3b1e3ee1cddd7d3d87143a74b08b54b4e40a0e698e1eb40c1222aca
+      figures/pocket/Fig_pocket_nucleotides.png:
+        bytes: 4813713
+        sha256: d6443aa9b306d9c58c4228f1abbf179a319d0bb1a5ada441b123c1a17e237af8
+      figures/pocket/Fig_pocket_nucleotides.svg:
+        bytes: 5750246
+        sha256: eaa29e216125a1afb5041597f3bc8c812bb9ae5b41e432ad5c3f081bc53a6d3e
+      figures/pocket/Fig_pocket_prolines.pdf:
+        bytes: 1351398
+        sha256: ca19bb326d8f9bb40de19a21000527f7bebfe2f921e8d275a5ca874399425dd9
+      figures/pocket/Fig_pocket_prolines.png:
+        bytes: 1726701
+        sha256: 99dc17761a736df6173398803cf9247e1066c1740890d63a4c30035eea2cf750
+      figures/pocket/Fig_pocket_prolines.svg:
+        bytes: 1987795
+        sha256: c1842f2ed9826928039f3208cef51363d067d49496c3dbc1d7f7ee02a353fe12
+      figures/pocket/LEGENDS.md:
+        bytes: 6316
+        sha256: b2e0fdf98866ba55ec4e682356e1e1150eef28d72ce237e101a6d38adbf01088
+      figures/pocket/panels/cap_ATP.json:
+        bytes: 1813
+        sha256: 04061d274932ebc8c12de50d0bbf07459ca40233b2490916723fd0fea9f35082
+      figures/pocket/panels/cap_ATP.png:
+        bytes: 992632
+        sha256: a4de39e9287fdb29230dfff3c0fccf8a41a8b1b5c4f04c21f268312a989a4dc6
+      figures/pocket/panels/cap_CTP.json:
+        bytes: 1837
+        sha256: 301ff2e0e368890ce541711de56c9b0085e1453cb79c479f326c8b67191290cf
+      figures/pocket/panels/cap_CTP.png:
+        bytes: 978043
+        sha256: 58a5f9ecb9bd339b37bb473fb79b0252727cd1a70beee292ae3b3642c35903b2
+      figures/pocket/panels/cap_GTP.json:
+        bytes: 1805
+        sha256: 9675f43bf2effe67b18b97232f6037f36565c4fc852351907bfd50d610db4e47
+      figures/pocket/panels/cap_GTP.png:
+        bytes: 987431
+        sha256: 7465e19410723e8ca56ebc85fadbecdfe53e3fe9de21b4a37fb489813bfef2a9
+      figures/pocket/panels/cap_UTP.json:
+        bytes: 1843
+        sha256: 8f779474504f6ff2f9ec7edf7c920b7c48a952d6156308f29251135f789af955
+      figures/pocket/panels/cap_UTP.png:
+        bytes: 962660
+        sha256: 32d55f1e018409c806f42a8ed2ede73efcb382cdc573c4929dab553ef2b4a5c8
+      figures/pocket/panels/cap_dGTP.json:
+        bytes: 1837
+        sha256: 93706236790b1fe44c10cdec6152d8508c003185e248b55f1f588eadf43c80d2
+      figures/pocket/panels/cap_dGTP.png:
+        bytes: 983783
+        sha256: 1fb51c3ec6efd677e0d8f97f25014a5437d71ddcefa48491cc0320b17df49cea
+      figures/pocket/panels/hexamer.json:
+        bytes: 129
+        sha256: 476bf3462a825b286396a3de95fc1f33bac7cec634510c7d03a0dd833775f659
+      figures/pocket/panels/hexamer.png:
+        bytes: 2876372
+        sha256: d8b52679a28567c6e1e24f5df2af97857a7a755c34653f1ab3d3f7e208f1fd32
+      figures/pocket/panels/phos_ATP.json:
+        bytes: 1710
+        sha256: ec2588baf6550068fa6ea321684651bbc7e9895077dc417323aa8e889d1264e9
+      figures/pocket/panels/phos_ATP.png:
+        bytes: 1021712
+        sha256: bb6fcdae1fc20666944b1b989edca8df4afe6882dac5528a106d7ee8f3a1e6aa
+      figures/pocket/panels/phos_GTP.json:
+        bytes: 1705
+        sha256: 4c717fd709e35f24a1875be55747c3a7e8b81e9733b891675f5300de41879281
+      figures/pocket/panels/phos_GTP.png:
+        bytes: 967655
+        sha256: 727ee92c04fdd92e7fedb922166b4debb9132afd29abd2aba61fec55c0dfab24
+      figures/pocket/panels/pp_ATP.json:
+        bytes: 1571
+        sha256: 3b4e1da52be7d00e5d50fa2199d769b9d289481714eee146eeb159f43e9c36e2
+      figures/pocket/panels/pp_ATP.png:
+        bytes: 798937
+        sha256: db81402b9032c30ee34d02b5294661a7f04cc1fa2edcc8f24c4122401835b3db
+      figures/pocket/panels/pp_GTP.json:
+        bytes: 1624
+        sha256: 765aec40f02f21286ec7ebe7f59c47361ef6c0a0cbd7fef3f06cf4d6e35d189f
+      figures/pocket/panels/pp_GTP.png:
+        bytes: 825991
+        sha256: 26ad843ddf7e361f7d1f4683cce555bcb7893b0877183ed4a28c6f31433cd4fc
+      figures/pocket/panels/pp_GTPalt.json:
+        bytes: 1531
+        sha256: 923721977494ce41d27b6726fe8e75894daa8261fb142ad3bfb389d3d99d8d31
+      figures/pocket/panels/pp_GTPalt.png:
+        bytes: 809664
+        sha256: 097f84226b90ed740aea65a9a600add8d7f6658025361a744226b472288d326a
+      figures/pocket/sessions/cap_ATP.pse:
+        bytes: 14034688
+        sha256: 50eb547b50a11f19c8e99ca2176b98bc47041e73fa83b8955edd328fcdf1921f
+      figures/pocket/sessions/cap_CTP.pse:
+        bytes: 13995538
+        sha256: e9a777af3bb66e1a995bac3cf5e9b6fa58cf9cd95aac1e1541afe68331c85513
+      figures/pocket/sessions/cap_GTP.pse:
+        bytes: 13952749
+        sha256: 76487cad983fa0bfc8999077b102c308c1ccb4cdc4416e255701c4bb4d3a0b48
+      figures/pocket/sessions/cap_UTP.pse:
+        bytes: 14016911
+        sha256: 584c47531b691ffe13646dcb5effac506d1714ab45ad3d70a5313f2905a5aa93
+      figures/pocket/sessions/cap_dGTP.pse:
+        bytes: 13974165
+        sha256: ecf78dd9d0df7e6193fbf0f75918303ca9eea881873b18f0d0735eb46bb9ecaa
+      figures/pocket/sessions/hexamer.pse:
+        bytes: 8229544
+        sha256: ce72003a54ffea44add8ac3d05093c10de8e427c5179faa8350475aa4320cfd9
+      figures/pocket/sessions/phos_ATP.pse:
+        bytes: 4921216
+        sha256: 70d768d3eb544fa52c8cb2795b47d8709a4c6d966e666eac75ad6707869d276e
+      figures/pocket/sessions/phos_GTP.pse:
+        bytes: 4905331
+        sha256: 71e2dc91c8a36f121328a17cf9cd58740de4cc94cd90acf6e41e65ac78b1311d
+      figures/pocket/sessions/pp_ATP.pse:
+        bytes: 7950601
+        sha256: 3e3bb6a0ec4c6ba5220606fe4f2c0290a4176ff88796ce32e850881defdb0393
+      figures/pocket/sessions/pp_GTP.pse:
+        bytes: 7920683
+        sha256: 4e5fa8545bbab4d6a0bd693b508d86fb001727adcecbc7253438cb1e763ef90d
+      figures/pocket/sessions/pp_GTPalt.pse:
+        bytes: 7936476
+        sha256: 278f15a4ec214016497bbcc480c7836c9d96bca8894d2857334decec28c6fa46
+  paper/figures:
+    made_by: paper/scripts
+    files:
+      paper/figures/Fig1_constructs_assays.pdf:
+        bytes: 142147
+        sha256: 9b1d1ac8266c7d75533e5131280840aa81416d92db957a7c40d9b6c8529fdf7f
+      paper/figures/Fig1_constructs_assays.png:
+        bytes: 963632
+        sha256: ba3454ffee4168fe9bdb768da89b908e005675addc55030f5675e061d2223734
+      paper/figures/Fig1_constructs_assays.svg:
+        bytes: 373022
+        sha256: 587d4f41230159919b2f3f093032601db0a2fe9eafdd62e6b969394a3ecd262a
+      paper/figures/Fig2_nucleotide_extent_speed.pdf:
+        bytes: 78332
+        sha256: 89debe6482b9c5ace087bd1829fbb3a6f9bb56d209b257aeca0bcc237ce45356
+      paper/figures/Fig2_nucleotide_extent_speed.png:
+        bytes: 663138
+        sha256: bed6b1b6a21391ed5150428da7e276b0b54c26b5bdce895ab77d5a9179c87d83
+      paper/figures/Fig2_nucleotide_extent_speed.svg:
+        bytes: 250697
+        sha256: 479e8e23dd405fe2494fd789b1fb60a882ee4058d236ad15348c48ada6bebf05
+      paper/figures/Fig3_hydrolysis_vs_unwinding.pdf:
+        bytes: 64916
+        sha256: 45d3d0cc576929104c1fd3396b4e382e8fa176070f96c0629a9a9ab86b0fe11b
+      paper/figures/Fig3_hydrolysis_vs_unwinding.png:
+        bytes: 514000
+        sha256: 7a33e634a15e16f639857459b9ae33d94272e8ebdd45ccfb1773b49fea574fb5
+      paper/figures/Fig3_hydrolysis_vs_unwinding.svg:
+        bytes: 167186
+        sha256: c6878d753c4567cd03d78428dc7da741103cfe5599d6e6fd9a2565d87f3397e4
+      paper/figures/Fig4_constructs_unwinding.pdf:
+        bytes: 88166
+        sha256: 8668722841a3b02404a7cf49aa0c1487953a5d2e0c2a38dda13b42749664af5e
+      paper/figures/Fig4_constructs_unwinding.png:
+        bytes: 1045237
+        sha256: ae9d31da6154caf6b6b01590e86f133c92770684645bbcc957dbdc6da5896801
+      paper/figures/Fig4_constructs_unwinding.svg:
+        bytes: 231830
+        sha256: 4d8284f2fc5c225e1c5554b3750178e210c4345a1367926ee22cb50a6bc2fc9b
+      paper/figures/Fig5_constructs_hydrolysis.pdf:
+        bytes: 41142
+        sha256: 8e21b525983c4d1105b4e684184cf5f6374879e16376aee53ec332a78b5cd152
+      paper/figures/Fig5_constructs_hydrolysis.png:
+        bytes: 348465
+        sha256: 26b79401a80262e26213ec82234acaef0242031199a52fd8a79c09afbd0ee25d
+      paper/figures/Fig5_constructs_hydrolysis.svg:
+        bytes: 73287
+        sha256: 49b9d76e81a52ac4812d309b28bceefa46ab694d2282f03a92c5f5c5694f7ee3
+      paper/figures/Fig6_assembly_binding.pdf:
+        bytes: 107807
+        sha256: 37dac6523eae89366caf33560ba3fec1163740470677498c0df4938d73f90822
+      paper/figures/Fig6_assembly_binding.png:
+        bytes: 821423
+        sha256: e50d7abf055d7f2a8b34288b5aabde8ce0335a14c21be9b9298419520723b3d1
+      paper/figures/Fig6_assembly_binding.svg:
+        bytes: 419503
+        sha256: 663e8aaff2d3f66d754e6f6107466385aa17b4fcc739c5531e944837f3e323f4
+      paper/figures/Fig7_pocket.pdf:
+        bytes: 4866758
+        sha256: 7027909151329df094d2edeaab6ce7c9ff566de0717a9531a4377d9bb9275e0a
+      paper/figures/Fig7_pocket.png:
+        bytes: 6311218
+        sha256: f44ceb59c33c47fa0fbbf8ea3bdca4a44405bfc27d6e2835eaafc03103337f16
+      paper/figures/Fig7_pocket.svg:
+        bytes: 7295878
+        sha256: cc93ceae8e361023df16614082cb001f9350a882b67896f74de418e9024de361
+      paper/figures/Fig8_model.pdf:
+        bytes: 314982
+        sha256: 3a17ab0efc04152d8fa568754ca313f4f9987bf10aa8ff923a26cb3eea519bdc
+      paper/figures/Fig8_model.png:
+        bytes: 1448213
+        sha256: b97e7d0e2045a1fd879e23ef5f9b5ba12d083f582f165cfb58bbfa4ac23e0b67
+      paper/figures/Fig8_model.svg:
+        bytes: 940402
+        sha256: 5611483d77326cde7f15fab1365269156968a8f3a7849d76e6767565b2d5755b
+      paper/figures/supp/FigS02_trap.pdf:
+        bytes: 23958
+        sha256: 39b5e4d29583c20134ec67f5775dc8c580f3ffab4798992a613842e1bb8dbd3d
+      paper/figures/supp/FigS02_trap.png:
+        bytes: 374788
+        sha256: 65fd99626a119069d0aece41838dd41192fc5236b5e6b1b1db3e5350754baa86
+      paper/figures/supp/FigS02_trap.svg:
+        bytes: 115612
+        sha256: f77c0a80cdcb8e43c24edc426f5c2a5e9aa3b0a687f538b34f49825ce593f787
+      paper/figures/supp/FigS03.pdf:
+        bytes: 68306
+        sha256: 7253b2ff7949cde32b031eb578b216be7c8d9f0187588f5a3a1212239b00c06b
+      paper/figures/supp/FigS03.png:
+        bytes: 727592
+        sha256: 8bb89735696672ebc59381f27fcb9fb7166e2f9af03e90ec922a2dfe75637c64
+      paper/figures/supp/FigS03.svg:
+        bytes: 1256903
+        sha256: f3858ad4acd22f3cea5b24a7657f111fa57f05e95daf3840e03d903eb1a86059
+      paper/figures/supp/FigS04.pdf:
+        bytes: 16449
+        sha256: b436a6873c0fd95649b7853005ffc8ee4a49461fa7edb55a406dbf0a99bb0738
+      paper/figures/supp/FigS04.png:
+        bytes: 175127
+        sha256: 52340eb66e7e218b5808de30534d5b9b475d7201fafb6902bb440441b29cd133
+      paper/figures/supp/FigS04.svg:
+        bytes: 23974
+        sha256: 257063fbda43b2c92a0170d96c931cb943c7e7e4769b7d6ba4635b6bd4a1bfaf
+      paper/figures/supp/FigS05.pdf:
+        bytes: 25495
+        sha256: 00985506bc6b8d72d952a5722f5929abda14504aaffb8a9d097fe699b3f8be09
+      paper/figures/supp/FigS05.png:
+        bytes: 205090
+        sha256: f6ca38cf2f8b956c3fbd5f32b2cd96a38ac87316bcea05628d3f6702fcbbbab8
+      paper/figures/supp/FigS05.svg:
+        bytes: 59342
+        sha256: 06fc706471858fe9220661fbe48e3db2f8cce8b36e767f594271f4925e188bed
+      paper/figures/supp/FigS06_binding_assay.pdf:
+        bytes: 165162
+        sha256: 4c394f23d077b5d7ec434002e6ddf146629682a87cc3dbcf2c2b97381b8b9525
+      paper/figures/supp/FigS06_binding_assay.png:
+        bytes: 580738
+        sha256: 67da08d97e493c7e7729c6a7f6dfda6a4de7e6a41bc3811be4a5aa47efc4596f
+      paper/figures/supp/FigS06_binding_assay.svg:
+        bytes: 456009
+        sha256: a1c667c9d2369002d5ce9223ccd3c5446f3f6f21a4d9970ceb86e51932af5262
+      paper/figures/supp/FigS07.pdf:
+        bytes: 24384
+        sha256: 511c28f1951c053f708916cba5a64cbdfdf1a55a12dae300b3559023666d957b
+      paper/figures/supp/FigS07.png:
+        bytes: 564754
+        sha256: 5839332503021c0f49ddfec74141c153bef58b72502414638ec2da3fae9d5691
+      paper/figures/supp/FigS07.svg:
+        bytes: 30717
+        sha256: be6cf64f80b05687fd034950b5c087c240f02b67d30d7ab4dbc05dbdc36bd352
+      paper/figures/supp/FigS08.pdf:
+        bytes: 24191
+        sha256: 24d216f19013d69859e13742a9cff269503bd72d2d7f5ce8288ada758203a626
+      paper/figures/supp/FigS08.png:
+        bytes: 170830
+        sha256: b764cb2e4e587c2388ca7fb1830ae86012891b8de5dcda1b9814728efc043f4c
+      paper/figures/supp/FigS08.svg:
+        bytes: 63711
+        sha256: 2c65f65ac649afcfb4efdca44f5f94b304995cc364fc1ccca08922fe2debc773
+      paper/figures/supp/FigS09_mass_photometry_assay.pdf:
+        bytes: 229528
+        sha256: 2a4569f7e2927665c85a8ac7c7a62174b0932f6aed5eb49edcea5943337608fc
+      paper/figures/supp/FigS09_mass_photometry_assay.png:
+        bytes: 657246
+        sha256: 027e3f081c6a7baf46c94f906c9f1d43b0573945ca2ff327fab730beaa0fe9fd
+      paper/figures/supp/FigS09_mass_photometry_assay.svg:
+        bytes: 694209
+        sha256: 784046ee7260a66c389dd4d35e7fc77cd0127ba5dc5e7d0ef10220eaa0cee30b
+      paper/figures/supp/FigS10.pdf:
+        bytes: 89114
+        sha256: fc4dadf96db2f3249ef41ddd90acfeda35cde9b4dfc3e7a44e581ff3b98d4a03
+      paper/figures/supp/FigS10.png:
+        bytes: 899403
+        sha256: c077e761d9dbcae607d82560b46acc1af04a1c9c092c4e68a9256ef5a1b69144
+      paper/figures/supp/FigS10.svg:
+        bytes: 205637
+        sha256: 7c08c708ce062ff837553bee709f7c1d3a1edf565885ec896481cf47715624db
+      paper/figures/supp/FigS11.pdf:
+        bytes: 99268
+        sha256: ce047f9f9509056c706ea1885c8ed8c44129cfe9d74ecb9ffad799c87f106f29
+      paper/figures/supp/FigS11.png:
+        bytes: 1375634
+        sha256: 85380c54b2b36786486c51954f0e6db9f8033292fef84c17fbccbcab91f66aea
+      paper/figures/supp/FigS11.svg:
+        bytes: 262284
+        sha256: 9a5913898892a477d4b7e78324630ce463ffece9a817d79bb1c63bce3bfc5bc4
+      paper/figures/supp/FigS12_equilibrium.pdf:
+        bytes: 167310
+        sha256: 45da364c18e8fc418d683d9bf02373efa34fe37b6eb2d00ff94cee1d5366194e
+      paper/figures/supp/FigS12_equilibrium.png:
+        bytes: 317879
+        sha256: 0087006d11263169929cba4baaaf60a72363b3e7c7cdb256f9b17ec9abe5bb9e
+      paper/figures/supp/FigS12_equilibrium.svg:
+        bytes: 246038
+        sha256: d817517cc66fd65699dfc8542930773dd1e5fb99b197f798135bab3d53843b83
+      paper/figures/supp/FigS13_quotients.pdf:
+        bytes: 169962
+        sha256: 27cfbcd034d05cee4f1739e47c0b042a593bf45133cc24d1dc4438a69b9b9b01
+      paper/figures/supp/FigS13_quotients.png:
+        bytes: 282705
+        sha256: 7ece71652d972a625679777b40df34b583149ca02d88f6a6cc63be9adb0d5497
+      paper/figures/supp/FigS13_quotients.svg:
+        bytes: 244824
+        sha256: 56d51a4fca86dd18814390c4f422bf62560274f0504180845d284b17db780881
+      paper/figures/supp/FigS14_ligands.pdf:
+        bytes: 174723
+        sha256: e40df4ddf15794a39c4b0df7dae884229a8d3ed5d0df461440a9f0b56941e2a6
+      paper/figures/supp/FigS14_ligands.png:
+        bytes: 329329
+        sha256: 5c6fcc5cff72dc82a43feec16c7e430ee4e9774f78b477e09634a7530507dabc
+      paper/figures/supp/FigS14_ligands.svg:
+        bytes: 256991
+        sha256: 35c04c8c83776773c2694f86ab1e1e6bbe314d23c69ddbe9b11c562f9692d64d
+      paper/figures/supp/FigS15_alanine.pdf:
+        bytes: 130540
+        sha256: fda9b4ebcde9c04b6557ba37990f386245c81d0e3264227ca23a8b6da53df3c1
+      paper/figures/supp/FigS15_alanine.png:
+        bytes: 277316
+        sha256: ea1856cdea33331a09df1f525134e940ebc4ca004468235e823b11f2b06531bd
+      paper/figures/supp/FigS15_alanine.svg:
+        bytes: 189793
+        sha256: 641e7c169e98533be31fc758c506a6780bfa6b5603b6d2883053efd4dc5f1060
+      paper/figures/supp/FigS16_profile.pdf:
+        bytes: 341902
+        sha256: 75cc4c580caf168566eab0e3312bf5b57937cadcfb9bab72519d8d16bb68c95e
+      paper/figures/supp/FigS16_profile.png:
+        bytes: 621273
+        sha256: ba26eb38cd9782e1f1ff0ba6466d2f4f5487a2accb3e5250aa0aba257d087662
+      paper/figures/supp/FigS16_profile.svg:
+        bytes: 507305
+        sha256: 3496e28025f71e58c52e5a4b0b9c7e04ae6ea181c91a554d5f7a62374ad9564b
+      paper/figures/supp/FigS17_conservation.pdf:
+        bytes: 349977
+        sha256: d9c1b66a7cc925eff4f97f40922c91d4df23e3d420bcbf3282a9cd4ccc1ee924
+      paper/figures/supp/FigS17_conservation.png:
+        bytes: 477070
+        sha256: 12f414d0a61f43b81e4dedfb915a6e9cfcf3a681bcde08b096fa4eb5796f08c2
+      paper/figures/supp/FigS17_conservation.svg:
+        bytes: 471333
+        sha256: da7fed670d199f107da6e5d5b7a508f4046679ca745240b6826ff9609dbd594f
+      paper/figures/supp/FigS17_distance.pdf:
+        bytes: 60610
+        sha256: aeeaf28589073630af1be85ae64babb6922f386e8e42f4c1c88d08618231f927
+      paper/figures/supp/FigS17_distance.png:
+        bytes: 129485
+        sha256: 4e25622106545e1b40c6a89525ae4ac9cccc08c7d869a7f8882453459c94ed11
+      paper/figures/supp/FigS17_distance.svg:
+        bytes: 86152
+        sha256: 1f103d9c74b700469f8fd2e59ec062f229dd5898e45d3590b102e2665b9785c9
+      paper/figures/supp/FigS18_pocket_map.pdf:
+        bytes: 498307
+        sha256: 1739ed2402ad80d65a6215fdf209a8ac732fda5bed8493f377cef5c32db03078
+      paper/figures/supp/FigS18_pocket_map.png:
+        bytes: 430716
+        sha256: 96dae3c6ef26c4aaf045586092c847356c3c4187641f068263b26af9901f3685
+      paper/figures/supp/FigS18_pocket_map.svg:
+        bytes: 715208
+        sha256: 3d85e7cbeace4e6177be189a251f6e6cc6a16b83dd5bca66e9d2e55585501ad9
+      paper/figures/supp/FigS19.pdf:
+        bytes: 17791
+        sha256: 84bc5cdd90a04f1e18151190d326c8cad55c68436b5e9be57cc41067d866c92c
+      paper/figures/supp/FigS19.png:
+        bytes: 154163
+        sha256: 92d5b8385287cc2e020a0311adcec7eaf4059ff4dfd7369571c6bf84cdc0e8be
+      paper/figures/supp/FigS19.svg:
+        bytes: 17902
+        sha256: 452b949ebd6ca2fba8c7033d9745365f807adf4a501ab2a7a98e6c16bc0919a8
+      paper/figures/supp/FigS20_ligands.pdf:
+        bytes: 124506
+        sha256: a29cd3c6bb7ebc738b462d61d4217e523a060cc78577a239e65e54e887b25ff9
+      paper/figures/supp/FigS20_ligands.png:
+        bytes: 424359
+        sha256: 4f07e16733cd1b0f704835cf5aeb018e6b18885f40df1f64f97883118ea54c31
+      paper/figures/supp/FigS20_ligands.svg:
+        bytes: 390498
+        sha256: 2c112954d84753b810c57a28ca2a7a16cf043d38219e9275d9a98b33005c74ea
+      paper/figures/supp/FigS21.pdf:
+        bytes: 24750
+        sha256: 64c8a74564b14b8347e28134f53f738203598f4135967a428eb33aff5eb32649
+      paper/figures/supp/FigS21.png:
+        bytes: 180376
+        sha256: 3f5ff2c6f1bc4a2fbcae3b0437056dd4da0216cb2055bb5d2c6626e8eb052659
+      paper/figures/supp/FigS21.svg:
+        bytes: 63760
+        sha256: acc38225c5a6b663757f013a6917b46beefa06e41febf794b797cc063ff73b8c
+      paper/figures/supp/FigS22.pdf:
+        bytes: 32467
+        sha256: e6f3950127343764b0a1fd57d19970f1691de02763ef9fe515f76af8d4b9deec
+      paper/figures/supp/FigS22.png:
+        bytes: 135290
+        sha256: cdb15e1396d945bfeb32813c8d10cbd029d376b1e82eb0e56fd4971eb328fe21
+      paper/figures/supp/FigS22.svg:
+        bytes: 131653
+        sha256: 4085b8aa877e11ac60c211b5c8e257c49b5601fb33ceb3424420120aafc699dd
+      paper/figures/supp/Fig_cap_residue_roles.pdf:
+        bytes: 63131
+        sha256: 04d3f46c0e7438519bb83b165549b71600ff3e235df1c2dbe2aa2de6e3fba3ed
+      paper/figures/supp/Fig_cap_residue_roles.png:
+        bytes: 418588
+        sha256: ce514bbe8b68a78d89b9626359094c5dd3168e6095d3550c374bfa5fca074dd5
+      paper/figures/supp/Fig_cap_residue_roles.svg:
+        bytes: 238748
+        sha256: 0b80ef5813d915d79f8a8fcc1053c4b0a32a47b1ba8706ccf0d4c7f4e53d3465
+      paper/figures/supp/Fig_pocket_nucleotides.pdf:
+        bytes: 3810903
+        sha256: d804bc8ea3b1e3ee1cddd7d3d87143a74b08b54b4e40a0e698e1eb40c1222aca
+      paper/figures/supp/Fig_pocket_nucleotides.png:
+        bytes: 4813713
+        sha256: d6443aa9b306d9c58c4228f1abbf179a319d0bb1a5ada441b123c1a17e237af8
+      paper/figures/supp/Fig_pocket_nucleotides.svg:
+        bytes: 5750246
+        sha256: eaa29e216125a1afb5041597f3bc8c812bb9ae5b41e432ad5c3f081bc53a6d3e
+      paper/figures/supp/Supp_Apo_100.pdf:
+        bytes: 67229
+        sha256: 6d85c06c542b7704e5a575623801767e2d9764d867080169deb6404459609009
+      paper/figures/supp/Supp_Apo_100.png:
+        bytes: 484486
+        sha256: 99b363be4d4de89668f92ca28e881fbcb7498c030a505f1f687705498442aeae
+      paper/figures/supp/Supp_Apo_100.svg:
+        bytes: 209743
+        sha256: 159db7c1030cd0af25bdf55b17c767302d8e84c8cdbc207ec462d06ac9d6cd44
+      paper/figures/supp/Supp_Apo_200.pdf:
+        bytes: 71171
+        sha256: 43a502f792c60d2778d46468894cbb37161d66a5e5e4aea74b319c84a70cb789
+      paper/figures/supp/Supp_Apo_200.png:
+        bytes: 500788
+        sha256: cf89d5f842395eff6a134e6800451b2110d1f3d1f036b855e5753e068ca75880
+      paper/figures/supp/Supp_Apo_200.svg:
+        bytes: 222409
+        sha256: 8f1888abcff858628d64fdf3c55a07c9386afa59198dd71a297cbfa6438d04e8
+      paper/figures/supp/Supp_Apo_25.pdf:
+        bytes: 43391
+        sha256: 130dc3af4d1eed7f088d9e4695dc13ab24eda008c7e750fa1db1d4c4b59d485a
+      paper/figures/supp/Supp_Apo_25.png:
+        bytes: 363345
+        sha256: a8b826ba0edf758a33dfc529be5c5772513d7d134f450e0aaec1a9afc8097ba3
+      paper/figures/supp/Supp_Apo_25.svg:
+        bytes: 100636
+        sha256: 58cc6392d680304e175114f01eab9dd31e9dafba7795af5133d912f4900393c3
+      paper/figures/supp/Supp_Apo_50.pdf:
+        bytes: 62708
+        sha256: d161c06f0049fd3e17e5d4ef7ac4ee4693b85d9ff6635351e53eb484fd22956f
+      paper/figures/supp/Supp_Apo_50.png:
+        bytes: 456283
+        sha256: c95d4fc00aaad9163b026d6355de01ddd5604c25bd414ab9584d0df75bbcd406
+      paper/figures/supp/Supp_Apo_50.svg:
+        bytes: 185109
+        sha256: cd2f2b828cf1c833a1dffcc7385e2983d0250fc808c1aaa3835ea5f7f360210a
+      paper/figures/supp/Supp_Ligand_100.pdf:
+        bytes: 40430
+        sha256: 17dfc140c8a91b30e4a40cd037dc7ea55aea4059a8f18f43ec25e3b08c2c12bb
+      paper/figures/supp/Supp_Ligand_100.png:
+        bytes: 290211
+        sha256: 557f659ae59df746c3218a82c33863ff9b7c62ac691c49c481140d8a4e05235c
+      paper/figures/supp/Supp_Ligand_100.svg:
+        bytes: 93907
+        sha256: 4c470e4328fc3e5153a4fd3c9e9a688ed2dda6a30868bfb815bf485ad7992b4f
+      paper/figures/supp/Supp_Ligand_50.pdf:
+        bytes: 79766
+        sha256: c8ca6787e4e487b3eaec7f6df65d088841d49ce69431277ee085a9131bd98ea8
+      paper/figures/supp/Supp_Ligand_50.png:
+        bytes: 564136
+        sha256: 30f1317bcd5fb950c00adda6a66015ea42df8a62c9e01a4b11037ed87873da49
+      paper/figures/supp/Supp_Ligand_50.svg:
+        bytes: 259593
+        sha256: 7a8c8e00d971756725990eb1b8b1b545f41b64fea2fe30e4ee645c8cd08a25ab
+      paper/figures/supp/Supp_assembly.pdf:
+        bytes: 32045
+        sha256: 286d7bd47b292ee87ae808719599b5e796f4e383271c60176d13e7d1958b96ba
+      paper/figures/supp/Supp_assembly.png:
+        bytes: 189889
+        sha256: a35bd3efde77020fba94e56dca6347ddf50b990a0cc641596e6f41c7f31fc051
+      paper/figures/supp/Supp_assembly.svg:
+        bytes: 45444
+        sha256: fbfe6bf87806f0f6d86bc9dd7b66710fbbdc50183e23a79c0dfdccdef5a8d6d0
+      paper/figures/supp/Supp_fit_comparison.pdf:
+        bytes: 42530
+        sha256: 9b871a132c18b3128a027477028209fc707430de002611f0b6856325f9d69da9
+      paper/figures/supp/Supp_fit_comparison.png:
+        bytes: 289240
+        sha256: 81458e1133a7b0f7fd81a970a2adb553b0b88d91a3774c9b171b0e57b42d6ed7
+      paper/figures/supp/Supp_fit_comparison.svg:
+        bytes: 59570
+        sha256: 35b4ce3e252533b992a54e73a61ed86d46c3d0a082ef1efa76702879891b2c10
+      paper/figures/supp/Supp_maximum.pdf:
+        bytes: 37019
+        sha256: 0f1d7a7c2798d60193a2e62f9089fea8f3ecf36afc179743ab09367bbacb4da1
+      paper/figures/supp/Supp_maximum.png:
+        bytes: 230124
+        sha256: 2f72b1d2154686845efa7a9b23816a52e40b1eae7c871c312d2637eb90f238c7
+      paper/figures/supp/Supp_maximum.svg:
+        bytes: 50904
+        sha256: 0a587d4fc01dcac7fbf228df1526c61326af7a3a992d5850b58b853a97713c2d
+      paper/figures/supp/Supp_pocket_contacts.pdf:
+        bytes: 37866
+        sha256: b6ece2d724835a9d943b25675c8e2a2909d76adf593b060cd43482248488cb51
+      paper/figures/supp/Supp_pocket_contacts.png:
+        bytes: 504911
+        sha256: ef5dc5222328efe43f6a3ef09c2c8e4d72bc159bd14fa148b4414ec2f6f69d2a
+      paper/figures/supp/Supp_pocket_contacts.svg:
+        bytes: 53920
+        sha256: 811dcbd498d1680b8b441f7bac7b7f89c2d879774bdb12d27e814fab47ccae7e
+      paper/figures/supp/Supp_relative_unwinding.pdf:
+        bytes: 44717
+        sha256: 8db2db324246e36499313e23feb2c8f9801454660b09f489f8e0c90d20a3cda5
+      paper/figures/supp/Supp_relative_unwinding.png:
+        bytes: 378687
+        sha256: d4512478c6dbc0b473623d142b8131c5062267392ab37e81d1a85ab4ef4b4681
+      paper/figures/supp/Supp_relative_unwinding.svg:
+        bytes: 95339
+        sha256: cb1848dcab35c1a84596b93fbdeff810d7763334db48bb6b2010ff1a057cf34a
+      paper/figures/supp/btext/FigS02_trap.pdf:
+        bytes: 23953
+        sha256: 42ed6e50802f2938feb274999d090ab50620aea1b3afc004aa5972b16c8c6635
+      paper/figures/supp/btext/FigS02_trap.png:
+        bytes: 369531
+        sha256: c526a4dc984bfb39a9ff0771fbed2be3c753d4424329336024cc6a005199e153
+      paper/figures/supp/btext/FigS02_trap.svg:
+        bytes: 115612
+        sha256: cce85950f813945d80663de08e715f6f641933101ed6ac34dba47bb5faf5a4a2
+      paper/figures/supp/btext/FigS03.pdf:
+        bytes: 68250
+        sha256: 08b274c6752fa59905ad6c3799360047ad72ec095a7db144e43331347ead2086
+      paper/figures/supp/btext/FigS03.png:
+        bytes: 720727
+        sha256: 3d876da3208f4285c9343ab7f5d232da9eb6ace4d893bbccc42980350000db51
+      paper/figures/supp/btext/FigS03.svg:
+        bytes: 1256903
+        sha256: 7a363f9d815b49453a74cca72784612740fb99c893a4eb4d35f09fcf4722c696
+      paper/figures/supp/btext/FigS04.pdf:
+        bytes: 16453
+        sha256: 0e50d03167881696dfaa3e2369e067b2e3ea387b8ad5d3e8554e3aaacacb8fb0
+      paper/figures/supp/btext/FigS04.png:
+        bytes: 172997
+        sha256: 939051316fb3bc623dfadbbacdd0f46772d441abb0a957be2d2218f1bad955de
+      paper/figures/supp/btext/FigS04.svg:
+        bytes: 23974
+        sha256: 07f7346a597f0c7bb8e97b93bf6cc9efb4bb20d0448db6665a19f6175ef43753
+      paper/figures/supp/btext/FigS05.pdf:
+        bytes: 25499
+        sha256: fa3682827b58ee862f6cc366f579b61f224efe057f20cd6fa01859a58c6386fb
+      paper/figures/supp/btext/FigS05.png:
+        bytes: 200104
+        sha256: 234cef2f4abb140d515c013a499776579873848b465b6014ce3d43dcd717ea44
+      paper/figures/supp/btext/FigS05.svg:
+        bytes: 59342
+        sha256: 3f659a9eee1af931f7c9a3e3d84c1c66f3900d45667b4a5e20ee754beb2d2eae
+      paper/figures/supp/btext/FigS06_binding_assay.pdf:
+        bytes: 204086
+        sha256: 7885b754e22be1606c713a9156b59edb7771af9e13a1b7cb141e5d1f383404b5
+      paper/figures/supp/btext/FigS06_binding_assay.png:
+        bytes: 279748
+        sha256: fa2035541ffab35bf224a034c88d8e432a6440ac81704f612705d6400a00a76a
+      paper/figures/supp/btext/FigS06_binding_assay.svg:
+        bytes: 455990
+        sha256: 11aec9b8058c8a49e9ec334f2c1d2b93b674e3fddbe564d719ef1e34ffa71bd5
+      paper/figures/supp/btext/FigS07.pdf:
+        bytes: 24311
+        sha256: b2af35a61ac324241ce056f04992ff1135d1a9c13b347a758cfe1b8ad5148ec5
+      paper/figures/supp/btext/FigS07.png:
+        bytes: 545521
+        sha256: 7cfa44b555dff8e33f5482116d28e64fde6235969b06ebbf5a23484fc73cb7e7
+      paper/figures/supp/btext/FigS07.svg:
+        bytes: 30717
+        sha256: 18ef63bdf6658107a51a9773e4092c3dca3df51f29d4b0a7cbed108e129b85d7
+      paper/figures/supp/btext/FigS08.pdf:
+        bytes: 24162
+        sha256: 5ed461b0c3c137c35fe48cecaa2fbe1b060a5888d125d0778b90e755cab9ba4f
+      paper/figures/supp/btext/FigS08.png:
+        bytes: 169513
+        sha256: 7db674f712368de8d4ae1c6116487001138c680c495f5e38e526057f56b485c6
+      paper/figures/supp/btext/FigS08.svg:
+        bytes: 63711
+        sha256: 81846021fa76d01f29144419f28f52c8e8b6633925483d66d013655317a7b1b1
+      paper/figures/supp/btext/FigS09_mass_photometry_assay.pdf:
+        bytes: 303995
+        sha256: bb3ec72fe6cb68bcbf4e1663a6071ada0b97ed6213d2abb4a4bc0d7d970b0404
+      paper/figures/supp/btext/FigS09_mass_photometry_assay.png:
+        bytes: 289552
+        sha256: 5271b71c7ea071c8e3c4dc3b0bf1b69d9c39985cfb91fc3100f047e93da9f25c
+      paper/figures/supp/btext/FigS09_mass_photometry_assay.svg:
+        bytes: 694190
+        sha256: 61a39c60393264ce7d1f746a34b9f3fb738e06b333a090b6cdcd354a764ad7e6
+      paper/figures/supp/btext/FigS10.pdf:
+        bytes: 89065
+        sha256: 26c005fa1e69e18112898ffc3470affab47ed8c22226bbfb94279ecae77c928f
+      paper/figures/supp/btext/FigS10.png:
+        bytes: 892500
+        sha256: e6f354214165313888fb102243df89c42684d3132a6543906544a9e312f8d343
+      paper/figures/supp/btext/FigS10.svg:
+        bytes: 205637
+        sha256: a6810b16595b7b45b176177bee07f1d892cb6e3dde7eebf97eaf4450b8171de4
+      paper/figures/supp/btext/FigS11.pdf:
+        bytes: 99213
+        sha256: a3cd277e2517f0bfd5862f0767f0f199191d2092a70b77a4f4ff8f3ce9584cfe
+      paper/figures/supp/btext/FigS11.png:
+        bytes: 1366744
+        sha256: 805c4df3c39ec6d2eb3508a18fcb5c8cc653efdbc94b66cd113d62a12f3f9b54
+      paper/figures/supp/btext/FigS11.svg:
+        bytes: 262284
+        sha256: 9f9761e05757e4b07d73985a6c65bc107685e70ffe609e63e5340ca5a49b99c1
+      paper/figures/supp/btext/FigS12_equilibrium.pdf:
+        bytes: 167310
+        sha256: fe8dc04e46a2af32771eabd21960268ac861693a6371b4a40e8215e265d94c1e
+      paper/figures/supp/btext/FigS12_equilibrium.png:
+        bytes: 317879
+        sha256: 0087006d11263169929cba4baaaf60a72363b3e7c7cdb256f9b17ec9abe5bb9e
+      paper/figures/supp/btext/FigS12_equilibrium.svg:
+        bytes: 246036
+        sha256: 24e771f5d95a0e615ae53e45df412cef7f9fe38927279a876a518ce17f007a0d
+      paper/figures/supp/btext/FigS13_quotients.pdf:
+        bytes: 169962
+        sha256: 213865678db2bf06cc7963480dfbf9707902cde2fb253f6ae1bb0516795ade01
+      paper/figures/supp/btext/FigS13_quotients.png:
+        bytes: 282705
+        sha256: 7ece71652d972a625679777b40df34b583149ca02d88f6a6cc63be9adb0d5497
+      paper/figures/supp/btext/FigS13_quotients.svg:
+        bytes: 244822
+        sha256: 55a845b9c4ec7aba0f8d0a9f1abf4871b6ba0b78e577c1659b93e3bcdec291e1
+      paper/figures/supp/btext/FigS14_ligands.pdf:
+        bytes: 174723
+        sha256: 54344a6e63fd72473b2bfaaf57e13185e3ad6401bcaad6e2baa4ef6b92a73676
+      paper/figures/supp/btext/FigS14_ligands.png:
+        bytes: 329329
+        sha256: 5c6fcc5cff72dc82a43feec16c7e430ee4e9774f78b477e09634a7530507dabc
+      paper/figures/supp/btext/FigS14_ligands.svg:
+        bytes: 256989
+        sha256: e6955a8ead2151dbe8744695614e0f261abe4bac3e0387ac946c372ee0e0b0a6
+      paper/figures/supp/btext/FigS15_alanine.pdf:
+        bytes: 130540
+        sha256: d98ad54f80026343999ad1d0af2b1872b98989b4783360e64a48372e82ea185b
+      paper/figures/supp/btext/FigS15_alanine.png:
+        bytes: 277316
+        sha256: ea1856cdea33331a09df1f525134e940ebc4ca004468235e823b11f2b06531bd
+      paper/figures/supp/btext/FigS15_alanine.svg:
+        bytes: 189791
+        sha256: 7387ff28e1a23885366944dfafb34ae48c90b72359c30ea23de1cf5e9851384d
+      paper/figures/supp/btext/FigS16_profile.pdf:
+        bytes: 341902
+        sha256: 933eb86b78a631cce680d28bf6fd36e1fc3c51fbf7262e35ad8284e8f5206ce3
+      paper/figures/supp/btext/FigS16_profile.png:
+        bytes: 621273
+        sha256: ba26eb38cd9782e1f1ff0ba6466d2f4f5487a2accb3e5250aa0aba257d087662
+      paper/figures/supp/btext/FigS16_profile.svg:
+        bytes: 507303
+        sha256: 8df56397fd6f05aa5afebf1fa9b169a2531ae3bfc58773de5c0e29584647b5e5
+      paper/figures/supp/btext/FigS17_conservation.pdf:
+        bytes: 349977
+        sha256: e829193f323381b1bf1c16c8fd92e50b989eece3959a04c1116b02bd842c4772
+      paper/figures/supp/btext/FigS17_conservation.png:
+        bytes: 477070
+        sha256: 12f414d0a61f43b81e4dedfb915a6e9cfcf3a681bcde08b096fa4eb5796f08c2
+      paper/figures/supp/btext/FigS17_conservation.svg:
+        bytes: 471331
+        sha256: 3e9c3927e712256099646fb7ade48151e6ddde18fff7520fe86a6fd9fabdaeae
+      paper/figures/supp/btext/FigS17_distance.pdf:
+        bytes: 60610
+        sha256: 62938dc155852c5eb1821a1607b9db2ca5d0029258c76d088205d43cfc1ae60f
+      paper/figures/supp/btext/FigS17_distance.png:
+        bytes: 129485
+        sha256: 4e25622106545e1b40c6a89525ae4ac9cccc08c7d869a7f8882453459c94ed11
+      paper/figures/supp/btext/FigS17_distance.svg:
+        bytes: 86150
+        sha256: e87fcbdc3aff25e18f6c71def9d78119199615394aa1b9a5d8725c919bc8dfed
+      paper/figures/supp/btext/FigS18_pocket_map.pdf:
+        bytes: 498307
+        sha256: d53fafa7fa1cc9a78c6d1896f33198aecd0e226bd14f1e34bba6a3b0007ada9b
+      paper/figures/supp/btext/FigS18_pocket_map.png:
+        bytes: 430716
+        sha256: 96dae3c6ef26c4aaf045586092c847356c3c4187641f068263b26af9901f3685
+      paper/figures/supp/btext/FigS18_pocket_map.svg:
+        bytes: 715206
+        sha256: b5b074ad9fe26c3771fb3b5e04ceebaad21b89ee14de686ed3829d50a4e9ce30
+      paper/figures/supp/btext/FigS19.pdf:
+        bytes: 17773
+        sha256: 8191da712fcdb317d877abb2a201d8a6212a363894c2941cb6406b4674045c0b
+      paper/figures/supp/btext/FigS19.png:
+        bytes: 151214
+        sha256: 2a82fa3894e3c61fcb7d245d2a6ddb3bde42729da67dcca1b4e884ce3875803f
+      paper/figures/supp/btext/FigS19.svg:
+        bytes: 17902
+        sha256: 5b3bf72c2e18e815c0205b53f756adb021dcbc88a36a18290095bb07c14f17c6
+      paper/figures/supp/btext/FigS20_ligands.pdf:
+        bytes: 124511
+        sha256: 36635628226be7d9028de137eaa36bbfde0b027b39040b31b9dda8fc4b12bf0b
+      paper/figures/supp/btext/FigS20_ligands.png:
+        bytes: 419094
+        sha256: cb2c3dd61a266881dd0635afcd602419185f6f97abc9548497c4e29226a25fc7
+      paper/figures/supp/btext/FigS20_ligands.svg:
+        bytes: 390498
+        sha256: 4a38606de4009c285f1716d2691ffb1b283fdaf06595653ce64bd1f8ff94bb2c
+      paper/figures/supp/btext/FigS21.pdf:
+        bytes: 24714
+        sha256: 4d69f3d37f5b31ca994a9ebd31c16fdbb9b232c38a93304bf3c0f6f350ef8311
+      paper/figures/supp/btext/FigS21.png:
+        bytes: 178818
+        sha256: 25ad72ae942f6f6763dad2a69d700fc668bd18efc275b85e324b2abf21e1fe66
+      paper/figures/supp/btext/FigS21.svg:
+        bytes: 63760
+        sha256: 8157dc6ece6955503f88181e8d8d19981921d1771267701ab21c3034c8fc95b3
+      paper/figures/supp/btext/FigS22.pdf:
+        bytes: 32473
+        sha256: d022c552673584a63d377a96bbaf1ae7a6b2b0a773b717709e3a2aba7826898b
+      paper/figures/supp/btext/FigS22.png:
+        bytes: 132618
+        sha256: dafc85b2061af0a6c5cf9a8a5fe652417aabc8809eaed128189f0c11c3a72c23
+      paper/figures/supp/btext/FigS22.svg:
+        bytes: 131653
+        sha256: 458bd0a443671ce19a61ad5309326c7121b9ced0c80b38a174b1121e272c758f
+      paper/figures/supp/btext/Fig_cap_residue_roles.pdf:
+        bytes: 46661
+        sha256: c42b9e71d44ba22decdab2bde3dc593ff177dd90d138687134cc86ecf47a5e41
+      paper/figures/supp/btext/Fig_cap_residue_roles.png:
+        bytes: 215741
+        sha256: 09cf03935d5d81c60a5e8547f457b59f731fec2e4c4d2b6ae650a876a945042c
+      paper/figures/supp/btext/Fig_cap_residue_roles.svg:
+        bytes: 238729
+        sha256: 96046cc6e74a27a6dd3aaecddd7bf8308f58f4aeafeca67a575eb073b75e2673
+      paper/figures/supp/btext/Fig_pocket_nucleotides.pdf:
+        bytes: 4637196
+        sha256: 762cf6de118c32ba8f0bfe36484d47f73ace5e8647c04aec1c9cfd23e7559859
+      paper/figures/supp/btext/Fig_pocket_nucleotides.png:
+        bytes: 1559078
+        sha256: a862b2ebf230a14a507b9f26d0106a217c48b8b6d5a44b87d1503d2d3b4c8268
+      paper/figures/supp/btext/Fig_pocket_nucleotides.svg:
+        bytes: 5750227
+        sha256: 4e36e16031be3aa4f1a79c028b60d4a182138c814023d42c3b879b73f10e0760
+      paper/figures/supp/btext/Supp_Apo_100.pdf:
+        bytes: 67083
+        sha256: 152694cf736f70b6e1a224ba58d1a2f0deb6e643f4a7545cf70538a611c1150a
+      paper/figures/supp/btext/Supp_Apo_100.png:
+        bytes: 478067
+        sha256: dfd10fd8d132f4d2bb9fd44056d07b7428df61e65517d0e238ae362207047651
+      paper/figures/supp/btext/Supp_Apo_100.svg:
+        bytes: 209743
+        sha256: 62188b41fab4e44f53afb5726dec01542ac257d844e63c0ffc76a9d85c8c6386
+      paper/figures/supp/btext/Supp_Apo_200.pdf:
+        bytes: 70982
+        sha256: 1194bb3b99b4b4290a9d40b88be696c0a87acbaa4aa0a7dedb009bacd6fe6562
+      paper/figures/supp/btext/Supp_Apo_200.png:
+        bytes: 494177
+        sha256: 2d25ada5c0a1e0ba546243afd046b3e9e95238a5eb4e7975f73474f165f11907
+      paper/figures/supp/btext/Supp_Apo_200.svg:
+        bytes: 222409
+        sha256: 1de2ed572c590671f22b4465bdc3660bb4376337a63035276cfb6bf1ecf5fcb9
+      paper/figures/supp/btext/Supp_Apo_25.pdf:
+        bytes: 43267
+        sha256: d2d94629f62494d051b28452bb093e84d9467a1194b2ce248dcfdfdb3446c43e
+      paper/figures/supp/btext/Supp_Apo_25.png:
+        bytes: 357012
+        sha256: d803a60af00483aa83cc7232f8bc4f88725514d61500308efaf4ba3138747f2a
+      paper/figures/supp/btext/Supp_Apo_25.svg:
+        bytes: 100636
+        sha256: 6f0822e4e1fec171118a6ad479e0b8c6e572facb400efd36e53d933d84b51035
+      paper/figures/supp/btext/Supp_Apo_50.pdf:
+        bytes: 62556
+        sha256: fdcff332c2d97a2cb6cc2fef5bc1034cb45e24ff64bec94004f141c823909cde
+      paper/figures/supp/btext/Supp_Apo_50.png:
+        bytes: 448823
+        sha256: da8f531565b38a1577f15dd125af7960dc963a37c1803c5eb948396b9ee5e899
+      paper/figures/supp/btext/Supp_Apo_50.svg:
+        bytes: 185109
+        sha256: b60c8a74eb1de87113bcacc4dd13644e6fa90e5ff357f4177968b6050b05c1de
+      paper/figures/supp/btext/Supp_Ligand_100.pdf:
+        bytes: 40352
+        sha256: 4c9088d5a3d46d86691037d6afe8e4a32328ba88d1020ed6bf95203bfdac9c87
+      paper/figures/supp/btext/Supp_Ligand_100.png:
+        bytes: 285716
+        sha256: fd24e396599af4e9fc48a8b835195998d7d936f97f316ed3e1084f8f72d83acf
+      paper/figures/supp/btext/Supp_Ligand_100.svg:
+        bytes: 93907
+        sha256: f26a2c0fb526aab14cf3cc4be99e285d725a985bb8ba7dfc66fcda50d7d70538
+      paper/figures/supp/btext/Supp_Ligand_50.pdf:
+        bytes: 79756
+        sha256: 169d9759fd369a2870d67d526e33daf616a3f39650c7cf56080d32b07d7ee28b
+      paper/figures/supp/btext/Supp_Ligand_50.png:
+        bytes: 557579
+        sha256: 6dd1d44bf68e9d64c7ecaa228fe081d92c8a43e26fea431db25370c1bf78345c
+      paper/figures/supp/btext/Supp_Ligand_50.svg:
+        bytes: 259593
+        sha256: 452dfa760dc47552de5a4f1127550707b5af6a6d932809ebc8a8af854655da1c
+      paper/figures/supp/btext/Supp_assembly.pdf:
+        bytes: 24970
+        sha256: bea14de5226b53334e6f5f08903646efd78ca046cf8b6655654219eadc713896
+      paper/figures/supp/btext/Supp_assembly.png:
+        bytes: 91673
+        sha256: 98ada5eb78a0f2cd289d0510675e04444baa9ca427bf1322e99bcdd982a07a74
+      paper/figures/supp/btext/Supp_assembly.svg:
+        bytes: 45425
+        sha256: 27e05ddc421e94b1dea9c85fa387ace3a98680cf12586285d778b755f46c32e8
+      paper/figures/supp/btext/Supp_fit_comparison.pdf:
+        bytes: 31792
+        sha256: 51cffb91dea5ee6ecdd4c72b01ba5a6e7df33e6a4d299f5964579d5727035bab
+      paper/figures/supp/btext/Supp_fit_comparison.png:
+        bytes: 138389
+        sha256: 82ca848a0199fee04f23bee088373315cb4db786452363eb183a1c600f2b2538
+      paper/figures/supp/btext/Supp_fit_comparison.svg:
+        bytes: 59551
+        sha256: ad47e487b734e96803f957df98110c055c5ff7fdb32489a39f592377d3905268
+      paper/figures/supp/btext/Supp_maximum.pdf:
+        bytes: 26018
+        sha256: 94b34e0b4c20e3a814b7a0e58107d92a4b78e86f53ba0b6effdf76b0f2e92a57
+      paper/figures/supp/btext/Supp_maximum.png:
+        bytes: 109145
+        sha256: de1257d8b1e390f531216dfe25395218ed7a89c40d49e945766233396f3892db
+      paper/figures/supp/btext/Supp_maximum.svg:
+        bytes: 50885
+        sha256: fc1b21115b663da1c8aad914f870024cb0316594b14f09702fa110874eadcac9
+      paper/figures/supp/btext/Supp_pocket_contacts.pdf:
+        bytes: 27371
+        sha256: 6899ea3613d01c1ff2c43f5b3010ca66bb2c044c0da345347292055007295a91
+      paper/figures/supp/btext/Supp_pocket_contacts.png:
+        bytes: 239415
+        sha256: f726008be7b3c5b06173916b5721cc78b8c1e09fd72a4a60d0a99d32f7f3f40e
+      paper/figures/supp/btext/Supp_pocket_contacts.svg:
+        bytes: 53901
+        sha256: c34fd63490763144f874b810005ac914ca86bfc3e82e737db1fc4eb1f6a7eeaf
+      paper/figures/supp/btext/Supp_relative_unwinding.pdf:
+        bytes: 30206
+        sha256: 39f050b2997860716a9426c29f873b4a5ffd2ae06f2ca632ae19cf6112fd85a1
+      paper/figures/supp/btext/Supp_relative_unwinding.png:
+        bytes: 184838
+        sha256: 2a8e0017287f2487192101a17ee147d280786ab24ee36a9cdbbedc97bfd343b7
+      paper/figures/supp/btext/Supp_relative_unwinding.svg:
+        bytes: 95320
+        sha256: 2272dfa9db0c2278940499e1b68c259859401708710bf5f9127388922c6adb39
+  paper/manuscript:
+    made_by: paper/scripts/build_*.py
+    files:
+      paper/manuscript/CHANGES_AND_QUESTIONS.md:
+        bytes: 12075
+        sha256: 1e9d335d16e52c55edb465b7bb8038e7f96ffd240136fb3ba14d4fb83531ece5
+      paper/manuscript/TWINKLE_manuscript_NAR_mock.pdf:
+        bytes: 16438451
+        sha256: f2d6e91f6d67dc1799f5d86c0b5af417a4fcc5149535efdc025d9609a64f32c3
+      paper/manuscript/TWINKLE_manuscript_reorganized.docx:
+        bytes: 13175365
+        sha256: c555d8b1b42cb094173360802e3462b2b3e66ff25c2c841e5df4e6c61008aeb3
+      paper/manuscript/TWINKLE_manuscript_reorganized_clean.docx:
+        bytes: 7480546
+        sha256: cafdcc23a71a58a2df9a8faef1b77f98a9af2f126cc0933bc0c7a6e7bac0c9a8
+      paper/manuscript/TWINKLE_manuscript_reorganized_clean.pdf:
+        bytes: 3501642
+        sha256: 436a2e334e88b5e62b9da3ae7f8cab0e9abbbbaf330e420ae69ea98dd952bba8
+      paper/manuscript/TWINKLE_supplement_matched.docx:
+        bytes: 25157485
+        sha256: 38d443495ca12f99429b9d76327772a41a2c92165dfdf625674105e0d4094c88
+      paper/manuscript/TWINKLE_supplement_matched_clean.docx:
+        bytes: 13430499
+        sha256: f56a40281079046aa97faf625f25f0cd413372fbd112325cb4aa095b7718787c
+      paper/manuscript/TWINKLE_supplement_matched_clean.pdf:
+        bytes: 6171632
+        sha256: 3596e881b63e6a56c2665127debc7aeb8a71c37f9736cf9524d6cf0f55311b2e
+  paper/split:
+    made_by: paper/scripts/build_split.py
+    files:
+      paper/split/README.md:
+        bytes: 3360
+        sha256: d9ad870ae4f2313be6e2e226c8fa5c1edb7e6ff6bdbd01b00bcb3657ac8f51a1
+      paper/split/paper1/TWINKLE_paper1.docx:
+        bytes: 7467421
+        sha256: 59d6efd4801d106b5bc51471cf35e7b8e502911c7e230835e07d1d92c248e5e4
+      paper/split/paper1/TWINKLE_paper1.pdf:
+        bytes: 2546202
+        sha256: ea4b52a043c86a7c3a2939a5119cc477d740d6c7610b3e0bd74a4e2c79961e4b
+      paper/split/paper1/TWINKLE_paper1_supplement.docx:
+        bytes: 13413390
+        sha256: bbd66fc4a571c39a8af3bf9ecd6a43070e9e14b41f4a069104fe0d29f4644f09
+      paper/split/paper1/TWINKLE_paper1_supplement.pdf:
+        bytes: 3309728
+        sha256: fbb4d270393f3d2046628c129c2bbc33a32e41a52388c5521915a057215dbbc7
+      paper/split/paper2/TWINKLE_paper2.docx:
+        bytes: 8260072
+        sha256: ed7ea178e3052df3bcb5028faf249384f43e4197e0b29981a737808a2ac37c7d
+      paper/split/paper2/TWINKLE_paper2.pdf:
+        bytes: 1436831
+        sha256: 8e77f86369cfbfeaba8f8caacb8994c40c1c187a2cb5f28790355cd20edb724b
+      paper/split/paper2/TWINKLE_paper2_supplement.docx:
+        bytes: 13410822
+        sha256: f36b13485ce0d0e929b5217561a223446343fe3ee0daff86746eb481e0a46990
+      paper/split/paper2/TWINKLE_paper2_supplement.pdf:
+        bytes: 3134422
+        sha256: 221155fe62fa04a806a178aae2e918da1567df69d9b66b0e02e064d75e8d86a7
+  paper/data:
+    made_by: paper/scripts/refit.py
+    files:
+      paper/data/binding_curves.csv:
+        bytes: 28286
+        sha256: d51bd447194b637d7e31610f4d4764c20001cf6f65526b43b29de5e75e6d60e0
+      paper/data/binding_points.csv:
+        bytes: 9065
+        sha256: e34c5ef4cd0ceaa053a2134703b7ea91790057a1b838a9076f6e9b2caf4522af
+      paper/data/reagents.csv:
+        bytes: 922
+        sha256: 0fb2c73d379585b9f0f99030c12309b259a7bf2a7a6d10d646ca0795f04645c4
+      paper/data/refit_comparison.csv:
+        bytes: 8768
+        sha256: 0af179ed3b6eb1a380873379acf54ea6aae2356aa3ee162bd17b47e3433e69dd
+      paper/data/refits.csv:
+        bytes: 1695
+        sha256: dd6052542c469da412eb148ba79c83e4aba608e7e5b433fc384c80d10e21b43a
+  reports:
+    made_by: written report
+    files:
+      reports/DCAP_AF3.md:
+        bytes: 7192
+        sha256: c6626b52e046209f17bc34dfd722bfdbb083b9d80773faa384aab27625a70bae
+      reports/RESOURCES.md:
+        bytes: 1686
+        sha256: d38768f0a1195966184a06bb5c946b72e65222766ae722d2a065ed3cda0925c1
+      reports/STRUCTURE_VALIDATION.md:
+        bytes: 2593
+        sha256: c513a0644d0ae588812bc0900a877edd1c7103fe4d45ab0981922a967b764ff3
+      reports/VARIANTS.md:
+        bytes: 8132
+        sha256: 729b230fb33cea9a4a3e685b1f79365791a326861d23f38e581adb2437b6db2f
+      reports/resources.csv:
+        bytes: 331
+        sha256: 3f5f6149494e9aec179ae5f68b1f9e315de2fb10e6f145b17c2f667e4cf70186
+  talk:
+    made_by: talk/build_talk.py
+    files:
+      talk/README.md:
+        bytes: 1539
+        sha256: 530d4e7d27d0d7b2a8343ea59ff17a2eadbcb3047bea08ec5cf4d728832a64b1
+      talk/anim.py:
+        bytes: 5493
+        sha256: b25d475c9f46d1ee598ef092a98af692e0a8a9cd908ae5551924c3753736b683
+      talk/build_talk.py:
+        bytes: 16187
+        sha256: 8fa0eb7073fd335a9cc658c71b8a99d90e4f888cc11cacb89538ad29cf8f1bae
+      talk/figs_talk.py:
+        bytes: 11092
+        sha256: 0fb13e8c5cd9c27d981df21871b442420296696545aef115d238bca4d1ec7328
+      talk/figures/Fig7_pocket.png:
+        bytes: 6311218
+        sha256: f44ceb59c33c47fa0fbbf8ea3bdca4a44405bfc27d6e2835eaafc03103337f16
+      talk/figures/Fig8_model.png:
+        bytes: 1448206
+        sha256: 4218869327d7d9c2a9144f98f95933e70e521a3e54ee842244708144c95ff2bf
+      talk/figures/Fig_pocket_main.png:
+        bytes: 4589152
+        sha256: 6ce2d52218358a9fb9b5b11ca52d2058e21df9edddf79c2593fb96cad4287262
+      talk/figures/T1_nucleotides.pdf:
+        bytes: 47465
+        sha256: 73fc6383bfefb72ba24c971782e9978b3ce823159ad8be7cd188091d9243990b
+      talk/figures/T1_nucleotides.png:
+        bytes: 203014
+        sha256: 2a4b669b8ed5eea6ab062ac2af6cfb2b9323b16bb73ba579b90ab563a57db025
+      talk/figures/T1_nucleotides_A.png:
+        bytes: 141503
+        sha256: 981b3ae6ada1053cf38fc281d20dea990f0bb8ec3d6daf9da227dbd91acab02e
+      talk/figures/T1_nucleotides_B.png:
+        bytes: 77162
+        sha256: 5801f5bf9610f9afc426f452d87ebab2e963ae127ddd72d0184892134e76d4aa
+      talk/figures/T2_hydrolysis.pdf:
+        bytes: 42364
+        sha256: 27e884f95866e0528f782d86e02bc87105725a8ccf0f49525d3df29cc679d05c
+      talk/figures/T2_hydrolysis.png:
+        bytes: 170768
+        sha256: 6a2ee170a79edb084df010cf40c63601d079ad5212d85c2e888f53b7f92458cc
+      talk/figures/T2_hydrolysis_A.png:
+        bytes: 85229
+        sha256: 6792cbb1215e2ead24ee9d3d82a93ef9d66af86aa89b267c7747e51457531371
+      talk/figures/T2_hydrolysis_B.png:
+        bytes: 92108
+        sha256: f67487e31e073950276f6cc49065afea484dde07ceb1f643b9446a635d35488c
+      talk/figures/T3_constructs.pdf:
+        bytes: 55774
+        sha256: a9778c518909e6c34ad683a1d2dbf28c2c0ed6a8dbdbbbe17dc8b2dd10b4cc17
+      talk/figures/T3_constructs.png:
+        bytes: 169803
+        sha256: d91198843ad6790f5e72fd96bd5bdbe4f8703d366c5ebb140db71820973f1b93
+      talk/figures/T3_constructs_A.png:
+        bytes: 107539
+        sha256: fba4245602e00f5450977df10897553bc0e4b1d2dcdebff477ddf6387ef96315
+      talk/figures/T3_constructs_B.png:
+        bytes: 72445
+        sha256: a80f3c79f44d05d061525e2380c375d582ef721cc7596403d4fe50eb7ba5a389
+      talk/figures/T4_both_activities.pdf:
+        bytes: 39540
+        sha256: eb2b121783d79f35fcecfbedf35a99657a2f2173790e16ae6854560bdc593126
+      talk/figures/T4_both_activities.png:
+        bytes: 165466
+        sha256: fa8cecaf51d7f52f32d25aac5e5c23893c8deb758c2af57f76f93a18bc221766
+      talk/figures/T4_both_activities_A.png:
+        bytes: 80659
+        sha256: e3aa3e0ecf2a2c8627d01ad05c09a15ff29d6e0037aba7f39c129aa0c2dbc4f1
+      talk/figures/T4_both_activities_B.png:
+        bytes: 88299
+        sha256: e51ef982f1452ec8b8c350a0df8e6f7d5f655f31658afe10f836bf0112fab2ad
+      talk/figures/T5_assembly_binding.pdf:
+        bytes: 58916
+        sha256: 7c0ebb5853bc5753f768c5f0b43ba07737c4b3975ff067f85ceb399897edb0aa
+      talk/figures/T5_assembly_binding.png:
+        bytes: 186284
+        sha256: 81c6296b8aa59f3e9c47efdbc237803f4e6ad1a84f9cc9ffaf9d7b37966492f5
+      talk/figures/T5_assembly_binding_A.png:
+        bytes: 109479
+        sha256: 9ddee59f8e217cb50e11efecd6f8d015dc82b9bc8b39b60a182a39715afa2006
+      talk/figures/T5_assembly_binding_B.png:
+        bytes: 74946
+        sha256: c0b281f4059ecc2c656def786e2af0db7de517134984d95780f04150cc815c9f
+      talk/twinkle_talk_20min.pdf:
+        bytes: 4491265
+        sha256: 53765499f24a8d5a752c12a7a54c0348494f73badd137e14af33b2059a0634b1
+      talk/twinkle_talk_20min.pptx:
+        bytes: 63490367
+        sha256: c5d650bb4c402e5816d97337f432ad68dffb738df53fc15ab25e77c6ad1b5f71
+      talk/twinkle_talk_source.pptx:
+        bytes: 56825048
+        sha256: 7d74ae59b59ac600341adf3e80e7aab34a2543fad98f3dd02d74e9cd44694fb7

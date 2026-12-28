@@ -1,0 +1,143 @@
+# Status
+
+Updated 26 December 2026. Nothing has been run on a GPU; no production simulation exists.
+
+## Done
+| Part | State | Where |
+|---|---|---|
+| Manuscript context and inputs | complete, 195 input files hashed | `MANUSCRIPT_CONTEXT.md`, `manifest.yaml` |
+| Structure validation | complete | `reports/STRUCTURE_VALIDATION.md`, `analysis/validation/` |
+| Force field and nucleotide parameters | complete, 14 tests pass | `parameters/`, `tests/test_parameters.py` |
+| Five matched systems, solvated | complete: 522,000 atoms each, identical protein coordinates, net charge 0 | `structures/`, `simulations/{cond}/system.cif` |
+| Single-point check of every system | complete: energies finite, about 1,200 atoms above 10⁵ kJ/mol/nm, as expected before minimization | `simulations/{cond}/static_check.json` |
+| Pilot workflow, QC, Slurm scripts | written; the end-to-end test on a small system passes (7 tests, 11 min) | `scripts/12_run.py`, `13_qc.py`, `hpc/`, `tests/test_workflow.py` |
+| Analysis, figures, movies | written; figures and movies refuse to run without 15 finished production runs | `scripts/30_analyze.py`, `40_md_figures.py`, `50_md_movies.py` |
+| Resource estimate | complete, estimate only | `reports/RESOURCES.md` |
+| Paper: figures, reorganization, supplement | complete; second pass adds Figure 8 and its Results section, a new title, ABT openings, and a reference pass (verified against PubMed, renumbered in citation order, first three authors + et al.) | `paper/manuscript/`, `paper/figures/`, `figures/variants/` |
+| Paper: NAR-style typeset mock | complete, 19 pages, rebuilt from the tracked file | `paper/manuscript/TWINKLE_manuscript_NAR_mock.pdf`, `paper/scripts/build_nar.py` |
+| Talk: 20-minute version with animations | complete | `talk/twinkle_talk_20min.pptx` |
+| Deletion constructs: structure-based analysis | complete | `reports/VARIANTS.md`, `figures/variants/Fig_variants.*`, `analysis/variants/` |
+| Deletion constructs: models for MD | ΔZBD, ΔCTT, Δtail built (apo and UTP); Δcap needs a predicted structure | `structures/variants/` |
+| Deletion constructs: solvated systems | six built and statically checked: 521–522 k atoms, net charge 0, finite energies (−2.73 to −3.10 ×10⁶ kJ/mol), 31–34 Å between periodic images | `simulations/{ΔZBD,ΔCTT,Δtail}_{Apo,UTP}/` |
+| Deliverable package | main, supp, data, plots with .pdf/.svg/.png/.ai figures | `deliverables/` |
+| Δcap predictions (your two AlphaFold3 jobs, 26 Dec) | analysed: ring geometry, confidence, pocket contacts, interface and deviation from the matched WT prediction; new Figure 9 with two renders, Results section, Methods sentence, model figure renumbered to 10 | `reports/DCAP_AF3.md`, `analysis/variants/dcap_*.csv`, `figures/variants/Fig_dcap.*`, `scripts/73_dcap_af3.py`, `74_dcap_render.py`, `75_dcap_figure.py` |
+| Editable documents | tracked and clean (accepted) Word files for the main text and the supplement, beside their PDFs | `paper/manuscript/*_clean.docx`, `deliverables/main/`, `deliverables/supp/` |
+| Figure revision (your spoken notes) | linear concentration axes everywhere, fits drawn only over the measured range with a dotted leader to the origin, ΔZBD fitted (Hill through zero), new Figure 4K at 0–500 µM with the ΔPrimase fit, visible SE on both axes of Figure 5B, Figure 6B kept as the six-subunit window (now on a linear axis), recording counts moved from Figure 6A into its legend | `paper/figures/`, `paper/scripts/{style,figs_main,build_manuscript}.py` |
+
+## Not done
+- **Production MD.** Needs a GPU and your approval (`config/PRODUCTION_APPROVED`, which only you create).
+- **Variant MD.** The six systems are built and checked but not run. Δcap now has a predicted structure, so a seventh and eighth system can be built from those coordinates; neither is built yet. The prediction deletes 622–632 while the construct deletes 623–632; the user chose on 26 December to keep these models, so a system built from them carries that one extra deleted residue. Each construct has its
+  own water box, because reusing the wild-type box would leave a vacuum where the deleted residues were.
+- The DNA question in `DECISIONS.md` (D2) is still open and is the one decision that changes what the simulations can address.
+
+## How to pick this up on a cluster
+```
+# 1. edit hpc/site.sh   2. sbatch hpc/benchmark.sbatch   3. sbatch hpc/pilot.sbatch
+# 4. read simulations/*/rep*/qc_pilot.json, then, if you approve the cost:
+#    touch config/PRODUCTION_APPROVED && bash hpc/submit_production.sh
+```
+
+## R scripts for the figures, 26 December 2026
+`paper/R/` holds one annotated R script per plotted figure (2, 3, 4, 5, 6, 8, 9), a shared `00_theme_twinkle.R`
+(palette, theme, SE, Hill helpers, a bounded origin fit with minpack.lm) and `README.md` (which script makes which
+figure, how the fits were obtained, what is deliberately not reproduced). They read `deliverables/data/` and write
+PDF + 300-dpi PNG into `output/`. Every script was run under R 4.6.2 and its output inspected. `95_package.py` now
+copies the folder into `deliverables/R/`.
+
+Figures 1, 7 and 10, and the render panels of 8 and 9, have no R script: they are drawings and PyMOL images, with no
+table behind them.
+
+At the user's request of 26 December the R Figure 4 draws Δtail through the origin (floor fixed at 0, plateau capped
+at 100%): plateau at the cap, K1/2 1.87 ± 1.79 mM, nH 0.71 ± 0.20, R² 0.86, AICc worse by 15 than the fit the
+manuscript reports (floor 17.4 ± 2.2%, plateau 72.3 ± 3.7%, nH 2.6 ± 0.7, R² 0.94). The manuscript, Table 2 and
+Figure 5B still carry the AICc-best fit; whether to propagate the origin fit into the paper is the user's call.
+
+## Δcap simulation systems, 26 December 2026
+`scripts/76_dcap_system.py` builds the Δcap starting structures from `inputs/af3/dcap_6utp_6mg` (the deletion is
+internal, so the chain has to be re-routed and 71_variant_structures cannot cut it out of the wild type). The six
+chains are placed in the wild-type frame by a motor-core fit (3.26 Å CA RMSD, the frame of the written files used an
+all-residue fit at 31.6 Å, which is the same rigid geometry); the junction C621-N633 is 1.34-1.35 Å in all six
+chains; the apo state is the same protein with the nucleotides, pocket Mg and their waters deleted, so apo and UTP
+stay matched and share one water box.
+
+Solvated: Δcap_Apo 521,810 atoms and Δcap_UTP 521,876 atoms, 195 Å image distance, 29.5 Å minimum periodic solute
+distance. Static check: E = -2.47e6 and -2.53e6 kJ/mol, max force 1.2e7 kJ/mol/nm, 1179-1186 atoms above 1e5, which
+is the pre-minimisation state the other systems are in (-2.4 to -3.1e6, 1.8-6.9e6, 1100-1200 atoms).
+
+Eight variant systems now wait on a GPU: ΔZBD, ΔCTT, Δtail and Δcap, apo and UTP each. No production has been run
+and none will be without the user's approval.
+
+Caveat kept in `structures/variants/build_report.json`: the prediction deletes human 622-632, one residue more than
+the construct, which keeps N622.
+
+## Grids and replicate points, 26 December 2026
+Asked for on 26 December: no grid lines anywhere, and replicate points in shades of the series colour, never black.
+`paper/scripts/style.py` now sets `GRID = "none"`, so every `ax.grid(color=GRID)` draws nothing, and `RULE` is the
+colour for a deliberate separator or reference band (the three places that used GRID for something meaningful were
+moved to it). The R theme sets `panel.grid.major = element_blank()` and the bar panels draw their wells in a darker
+shade of the series colour. Rebuilt: main figures, supplementary figures, illustrations, Figures 8 and 9, the
+black-label supplementary set, both documents, the NAR mock, the talk figures and the deck.
+
+## One design for every table, 26 December 2026
+
+`paper/scripts/tablestyle.py` now restyles every table in both documents, from `redline.save()`, so the
+manuscript's four tables and the supplement's fourteen share one design: a 1.5 pt rule at the top and foot, a
+0.75 pt rule under the header and nothing else (no vertical or interior lines, no shading); black text in the
+document's own font at 9 pt, dropping to 8.5, 8 or 7.5 pt only where a wide table would otherwise break a word in
+half; a bold header row that repeats when a table runs over a page; columns sized to their content with a fixed
+layout, because Word and LibreOffice lay an autofit table out differently; captions above in one shape ("Table 3."
+bold, then the title in roman at 9.5 pt), notes below in italic at 8.5 pt. The change is formatting only — no text
+is added, removed or reworded — so none of it needs a tracked change, and `validate.py --original` still passes for
+both files. The supplement lost two pages (49 to 47) to the tighter tables.
+
+## The manuscript's prose, 26 December 2026
+
+The user sent back `Twinkle_NAR_typeset_copy.pdf` (LaTeX, 24 December 2026) saying the writing there reads better.
+That file is a rewrite of the same paper by another hand: same results, livelier verbs, the question stated before
+each measurement, and real transitions between sections — but it predates the refits (it still carries Δtail at
+82.4%), the figure clean-up (its Figure 7 is our Figure 6) and the reference check.
+
+`paper/scripts/prose.py` now carries 99 whole paragraphs — the abstract, the introduction, every Results section
+and the whole Discussion, headings included — written in that voice but with our numbers, figure calls,
+supplementary calls and citations, and with every caveat the earlier drafts had added. `build_manuscript.py`
+applies them with `R.retext` after the renumbering passes, and skips any `S()` edit for a paragraph prose.py
+covers. `Redline.retext` now drops our own earlier insertions whole instead of leaving them behind.
+
+Materials and methods keep their current wording: the typeset copy reads better there too, but those paragraphs
+carry the protocol numbers and the assay caveats, and merging them is a separate pass.
+
+## Two papers, 27 December 2026
+
+The one paper now also exists as two drafts, built by `paper/scripts/build_split.py` from the accepted
+manuscript and supplement; `paper/scripts/split.py` holds the allocation and the prose the split needs.
+The one-paper documents are untouched and remain the source, so a change there is re-split by one command.
+
+The cut is between coupling and assembly, not between nucleotides and constructs: the headline, that
+hydrolysis predicts neither the rate nor the extent of unwinding, is demonstrated twice in the one paper,
+once by changing the fuel and once by changing the protein, and splitting along that axis would leave each
+half with one demonstration.
+
+- **Paper 1, coupling** (31 pp, 7 figures, 4 tables, 28 references; supplement 28 pp, S1–S16, Tables S1–S9):
+  the eight-nucleotide series, the construct unwinding and hydrolysis, the nucleotide pocket, the cap-less
+  prediction and the conservation of the cap. Keeps the current title.
+- **Paper 2, assembly and gating** (18 pp, 5 figures, 25 references; supplement 22 pp, S1–S12, Tables S1–S8):
+  mass photometry, fork binding, what each deletion removes from the ring and the two-gate model. New title,
+  abstract, keywords, introduction, Results opening, discussion opening and conclusion; the rest is the one
+  paper's own text, renumbered.
+
+Each paper cites the other as a companion manuscript, a placeholder entry until the second has a journal.
+Figures, tables, supplementary items and references are renumbered within each paper and the builder fails
+loudly on a cross-reference that points outside its paper. `paper/split/README.md` carries the old-to-new
+mapping; the vector files are not re-exported per paper. Two of paper 2's supplementary figures, the
+ligand effects on the distributions and both fork binding series, were promoted into its main text with
+their images; the builder carries the images into the package, cuts them from the supplement and rewrites
+every reference to them in both documents.
+
+## The read-through, 27 December 2026
+Read both split drafts end to end. Nine sentences read oddly without their neighbours and are
+repaired in `paper/scripts/split.py`; `paper/split/README.md` lists each one. One of them was a bug
+in the single manuscript as well: the citation-renumbering pass had rewritten the model figure's
+step markers "(1)(2)(3)" as citations, so Figure 10 read "(3) One route … (1) The distal tail". The
+markers are now "Step 1." to "Step 3." in `paper/scripts/build_manuscript.py`, and the one paper was
+rebuilt through the full chain. Both drafts, the manuscript, the supplement, the NAR mock and
+`deliverables/` are rebuilt from these sources; 418 outputs hashed.

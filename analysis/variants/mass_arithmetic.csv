@@ -1,0 +1,6 @@
+construct,residues_removed,monomer_kDa,pct_of_WT
+WT,0,73.45,100.0
+ΔZBD,139,57.88,78.8
+Δcap,10,72.37,98.5
+Δtail,52,67.96,92.5
+ΔCTT,62,66.87,91.0

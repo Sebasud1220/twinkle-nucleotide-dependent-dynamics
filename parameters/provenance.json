@@ -1,0 +1,42 @@
+{
+ "main": "charmm36_2024.xml",
+ "water": "charmm36_2024/water.xml",
+ "net_charge_added_residues": {
+  "ATP": -4.0,
+  "DGT": -4.0
+ },
+ "source": [
+  [
+   "DateGenerated",
+   "2025-06-23"
+  ],
+  [
+   "Source",
+   "toppar/top_all36_prot.rtf"
+  ],
+  [
+   "Source",
+   "toppar/par_all36m_prot.prm"
+  ],
+  [
+   "Source",
+   "toppar/top_all36_na.rtf"
+  ],
+  [
+   "Source",
+   "toppar/par_all36_na.prm"
+  ],
+  [
+   "Source",
+   "toppar/top_all36_carb.rtf"
+  ],
+  [
+   "Source",
+   "toppar/par_all36_carb.prm"
+  ],
+  [
+   "Source",
+   "toppar/top_all36_lipid.rtf"
+  ]
+ ]
+}

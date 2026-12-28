@@ -1,0 +1,29 @@
+name: twinkle-md
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - openmm>=8.3
+  - pdbfixer
+  - openmmforcefields
+  - mdanalysis
+  - mdtraj
+  - prolif
+  - rdkit
+  - gemmi
+  - parmed
+  - propka
+  - pymol-open-source
+  - ffmpeg
+  - numpy
+  - scipy
+  - pandas
+  - pyarrow
+  - scikit-learn
+  - networkx
+  - matplotlib
+  - pyyaml
+  - pymbar-core
+  - pytest
+  - pip:
+      - vtracer==1.0.0        # tracing of supplementary panels that exist only as pixels
+      - python-docx==1.2.0    # tracked changes in the manuscript
