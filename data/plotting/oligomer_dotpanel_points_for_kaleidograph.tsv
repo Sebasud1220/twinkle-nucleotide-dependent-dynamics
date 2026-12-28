@@ -1,0 +1,15 @@
+Construct	Condition	State	x_state	y_plot	Fraction
+Helicase	with fork	Tri	3	1.12	0.99
+Hybrid	no fork	Ge7	7	1.88	0.99
+Hybrid	with fork	Di	2	2.12	0.99
+ΔCTT	no fork	Tri	3	2.88	0.86
+ΔCTT	no fork	Ge7	7	2.88	0.13
+ΔCTT	with fork	Di	2	3.12	0.92
+ΔCTT	with fork	Hexa	6	3.12	0.05
+ΔCTT	with fork	Ge7	7	3.12	0.03
+ΔZBD	no fork	Ge7	7	3.88	1.0
+ΔZBD	with fork	Di	2	4.12	0.21
+ΔZBD	with fork	Ge7	7	4.12	0.79
+WT	no fork	Penta	5	4.88	0.98
+WT	with fork	Di	2	5.12	0.88
+WT	with fork	Penta	5	5.12	0.11

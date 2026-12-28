@@ -1,0 +1,241 @@
+source_file,source_key,source_sheet,nucleotide,concentration_label,concentration_mM,time_min,fraction_unwound,percent_unwound,note
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,10.0,0.17595301191688867,17.59530119168887,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,20.0,0.18113334463312353,18.113334463312352,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,30.0,0.2565784031140061,25.65784031140061,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,40.0,0.25526422012659505,25.526422012659506,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,50.0,0.28221344600846815,28.221344600846816,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,50 µM,0.05,60.0,0.27919339730104403,27.919339730104404,extracted from final zero-corrected summary table
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,10.0,0.2941564301300723,29.41564301300723,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,20.0,0.520423494485252,52.04234944852521,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,30.0,0.6553010116136367,65.53010116136367,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,40.0,0.718187963594008,71.8187963594008,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,50.0,0.7726534972839253,77.26534972839254,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.144,0.144,60.0,0.7798472949467177,77.98472949467177,extracted from Consolidate sheet
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,10.0,0.13005218408356073,13.005218408356074,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,20.0,0.16782058144239526,16.782058144239524,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,30.0,0.2339331304006284,23.39331304006284,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,40.0,0.274389399205561,27.4389399205561,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,50.0,0.27680062142874357,27.680062142874355,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,144 µM,0.144,60.0,0.2950437466087899,29.50437466087899,extracted from final zero-corrected summary table
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,10.0,0.2821238333502579,28.21238333502579,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,20.0,0.5321715383317486,53.217153833174855,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,30.0,0.6734249880742313,67.34249880742314,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,40.0,0.7855390363584925,78.55390363584925,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,50.0,0.8148105583109767,81.48105583109768,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,0.416,0.416,60.0,0.8907982512221425,89.07982512221425,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,10.0,0.3375448602401802,33.75448602401802,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,20.0,0.5884102952106391,58.841029521063916,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,30.0,0.6964850222175498,69.64850222175498,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,40.0,0.7326709251501515,73.26709251501515,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,50.0,0.7476331930562581,74.76331930562581,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,1.2,1.2,60.0,0.7661947824542672,76.61947824542672,extracted from Consolidate sheet
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,10.0,0.29650346177683284,29.650346177683286,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,20.0,0.6433216927146138,64.33216927146138,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,30.0,0.7522621206794552,75.22621206794553,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,40.0,0.7710211342204664,77.10211342204664,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,50.0,0.7618139869997839,76.18139869997839,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,1.2 mM,1.2,60.0,0.7596868047771144,75.96868047771143,extracted from final zero-corrected summary table
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,10.0,0.206285502542277,20.6285502542277,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,20.0,0.47140057935307056,47.140057935307055,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,30.0,0.6241082927157912,62.41082927157912,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,40.0,0.7371609315663025,73.71609315663025,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,50.0,0.8064791133844842,80.64791133844842,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,CTP,3.47,3.47,60.0,0.8490986560040268,84.90986560040268,extracted from Consolidate sheet
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,10.0,-0.03976378110107971,-3.976378110107971,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,20.0,-0.007484640258545672,-0.7484640258545672,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,30.0,0.07875265342747056,7.875265342747056,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,40.0,0.07918795298559458,7.918795298559458,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,50.0,0.18096821037432145,18.096821037432147,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,CTP,10 mM,10.0,60.0,0.23806643885702714,23.806643885702712,extracted from final zero-corrected summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,0.0,0.0,0.0,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,10.0,0.33725145734998585,33.725145734998584,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,20.0,0.5523382438350186,55.23382438350186,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,30.0,0.7381529804165389,73.81529804165389,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,40.0,0.7662616940942676,76.62616940942677,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,50.0,0.8257060949403843,82.57060949403842,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,50 µM,0.05,60.0,0.8922911412413916,89.22911412413916,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,0.0,0.0,0.0,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,10.0,0.5026518039593781,50.26518039593781,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,20.0,0.6150551680769405,61.50551680769405,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,30.0,0.8024786025477866,80.24786025477866,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,40.0,0.8607774894736202,86.07774894736202,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,50.0,0.8921059793497053,89.21059793497052,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,144 µM,0.144,60.0,0.9125906669724075,91.25906669724075,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,0.0,0.0,0.0,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,10.0,0.26439878245135784,26.439878245135784,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,20.0,0.5681217711445375,56.81217711445375,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,30.0,0.7245576014365446,72.45576014365446,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,40.0,0.7601966462959594,76.01966462959594,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,50.0,0.8634086884300465,86.34086884300464,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,1.2 mM,1.2,60.0,0.6522616449331271,65.22616449331271,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,0.0,0.0,0.0,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,10.0,0.15957769054112225,15.957769054112225,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,20.0,0.09305392350998772,9.30539235099877,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,30.0,0.04617619318228668,4.617619318228669,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,40.0,0.027860584161124212,2.786058416112421,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,50.0,0.04056148122099391,4.0561481220993905,extracted from final Time summary table
+Quant_GTP_10_1_144_50.xlsx,GTP,Sheet 1,GTP,10 mM,10.0,60.0,0.08855184172829957,8.855184172829956,extracted from final Time summary table
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,0.0,0.0,0.0,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,10.0,0.5191308002364925,51.91308002364925,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,20.0,0.6807560291357373,68.07560291357373,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,30.0,0.7645513309433603,76.45513309433602,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,40.0,0.7571425325780667,75.71425325780667,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,50.0,0.7641696386546659,76.41696386546658,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.144,0.144,60.0,0.7657274985953931,76.57274985953931,extracted from in-sheet Consolidate UTP block
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,10.0,0.5191308002364925,51.91308002364925,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,20.0,0.6807560291357373,68.07560291357373,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,30.0,0.7645513309433603,76.45513309433602,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,40.0,0.7571425325780667,75.71425325780667,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,50.0,0.7641696386546659,76.41696386546658,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.144,0.144,60.0,0.7657274985953931,76.57274985953931,extracted from Consolidate sheet
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,0.0,0.0,0.0,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,10.0,0.38290721309260944,38.290721309260945,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,20.0,0.5532252437898987,55.32252437898987,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,30.0,0.6297071576524316,62.970715765243156,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,40.0,0.6750199833515709,67.50199833515708,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,50.0,0.7130439294661628,71.30439294661628,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,0.416,0.416,60.0,0.711080355644359,71.1080355644359,extracted from in-sheet Consolidate UTP block
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,10.0,0.38290721309260944,38.290721309260945,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,20.0,0.5532252437898987,55.32252437898987,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,30.0,0.6297071576524316,62.970715765243156,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,40.0,0.6750199833515709,67.50199833515708,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,50.0,0.7130439294661628,71.30439294661628,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,0.416,0.416,60.0,0.711080355644359,71.1080355644359,extracted from Consolidate sheet
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,0.0,0.0,0.0,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,10.0,0.5874056079696377,58.74056079696377,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,20.0,0.7013343536696742,70.13343536696742,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,30.0,0.7523702373908921,75.23702373908921,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,40.0,0.7831129820112229,78.3112982011223,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,50.0,0.7831994089040677,78.31994089040677,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,1.2,1.2,60.0,0.7802431400115191,78.02431400115191,extracted from in-sheet Consolidate UTP block
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,10.0,0.5874056079696377,58.74056079696377,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,20.0,0.7013343536696742,70.13343536696742,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,30.0,0.7523702373908921,75.23702373908921,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,40.0,0.7831129820112229,78.3112982011223,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,50.0,0.7831994089040677,78.31994089040677,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,1.2,1.2,60.0,0.7802431400115191,78.02431400115191,extracted from Consolidate sheet
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,0.0,0.0,0.0,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,10.0,0.5690483439625762,56.90483439625762,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,20.0,0.6920123912158449,69.20123912158449,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,30.0,0.7086100014599395,70.86100014599394,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,40.0,0.7157994086237754,71.57994086237754,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,50.0,0.7333287755414885,73.33287755414885,extracted from in-sheet Consolidate UTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,UTP,3.47,3.47,60.0,0.7346265098914802,73.46265098914802,extracted from in-sheet Consolidate UTP block
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,10.0,0.5690483439625762,56.90483439625762,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,20.0,0.6920123912158449,69.20123912158449,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,30.0,0.7086100014599395,70.86100014599394,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,40.0,0.7157994086237754,71.57994086237754,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,50.0,0.7333287755414885,73.33287755414885,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,UTP,3.47,3.47,60.0,0.7346265098914802,73.46265098914802,extracted from Consolidate sheet
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,144 µM,0.144,10.0,0.10433654308066403,10.433654308066403,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,144 µM,0.144,20.0,0.21631436925554565,21.631436925554564,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,144 µM,0.144,30.0,0.29847396837343615,29.847396837343616,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,144 µM,0.144,40.0,0.31799806817238535,31.799806817238537,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,144 µM,0.144,50.0,0.37415564768060977,37.415564768060975,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,144 µM,0.144,60.0,0.3661209232970288,36.612092329702875,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,1.2 mM,1.2,10.0,0.10671925411940475,10.671925411940475,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,1.2 mM,1.2,20.0,0.21004026461343522,21.00402646134352,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,1.2 mM,1.2,30.0,0.2562724509533019,25.627245095330192,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,1.2 mM,1.2,40.0,0.3141869114009484,31.41869114009484,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,1.2 mM,1.2,50.0,0.3672704776277494,36.72704776277494,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dATP_candidate,1.2 mM,1.2,60.0,0.3602146918618387,36.02146918618387,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,50 µM,0.05,10.0,0.10256691625172087,10.256691625172088,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,50 µM,0.05,20.0,0.20881269763734994,20.881269763734995,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,50 µM,0.05,30.0,0.23566060810019013,23.566060810019014,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,50 µM,0.05,40.0,0.2843133293261339,28.43133293261339,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,50 µM,0.05,50.0,0.3345014932424452,33.45014932424452,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,50 µM,0.05,60.0,0.3451925656778794,34.51925656778794,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,144 µM,0.144,10.0,0.05896558488873943,5.896558488873943,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,144 µM,0.144,20.0,0.17082525267026455,17.082525267026455,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,144 µM,0.144,30.0,0.2158289214189647,21.58289214189647,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,144 µM,0.144,40.0,0.2758343390526302,27.58343390526302,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,144 µM,0.144,50.0,0.3072516329768963,30.72516329768963,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,144 µM,0.144,60.0,0.3249289833403761,32.49289833403761,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,1.2 mM,1.2,10.0,0.05752130284364282,5.752130284364282,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,1.2 mM,1.2,20.0,0.10280187642225502,10.280187642225503,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,1.2 mM,1.2,30.0,0.1645968257670593,16.45968257670593,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,1.2 mM,1.2,40.0,0.19659554937049606,19.659554937049606,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,1.2 mM,1.2,50.0,0.23153799790176466,23.153799790176464,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dATP_dCTP.xlsx,dATP_dCTP,Sheet 1,dCTP_candidate,1.2 mM,1.2,60.0,0.27144702568237444,27.144702568237445,candidate extraction: sheet labels are ambiguous; verify against gel lane map
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,10.0,0.005623930863267457,0.5623930863267457,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,20.0,0.11668184078190158,11.668184078190158,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,30.0,0.18040242339876933,18.040242339876933,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,40.0,0.21825852007190427,21.825852007190427,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,50.0,0.23934293404070706,23.934293404070704,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,50 µM,0.05,60.0,0.23169263645368832,23.169263645368833,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,10.0,-0.07179926454589042,-7.179926454589042,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,20.0,0.0606524924786257,6.065249247862569,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,30.0,0.15144878996752398,15.144878996752398,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,40.0,0.23247930493005764,23.247930493005764,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,50.0,0.28475638829458916,28.475638829458916,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,144 µM,0.144,60.0,0.2870589247921128,28.705892479211283,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,10.0,-0.039958274977369534,-3.9958274977369532,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,20.0,0.07164326162984014,7.164326162984014,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,30.0,0.20235473210976562,20.23547321097656,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,40.0,0.2550437078984904,25.50437078984904,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,50.0,0.27801790703178697,27.801790703178696,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,1.2 mM,1.2,60.0,0.22400424936242624,22.400424936242626,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,0.0,0.0,0.0,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,10.0,-0.02882492337296566,-2.882492337296566,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,20.0,-0.07857569774212858,-7.857569774212858,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,30.0,-0.021302563098054728,-2.130256309805473,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,40.0,-0.1291690624909746,-12.91690624909746,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,50.0,-0.15819574445604606,-15.819574445604607,extracted from final zero-corrected summary table
+Quant_dGTP_CTP_UTP.xlsx,dGTP_CTP_UTP,Sheet 1,dGTP,10 mM,10.0,60.0,0.043654852553591084,4.365485255359109,extracted from final zero-corrected summary table
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,0.0,0.0,0.0,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,10.0,0.2166917413857971,21.66917413857971,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,20.0,0.3542731358661541,35.42731358661541,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,30.0,0.4347140386926343,43.47140386926343,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,40.0,0.4725757508435761,47.25757508435761,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,50.0,0.4999999823487586,49.99999823487586,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.144,0.144,60.0,0.5309784184010449,53.097841840104486,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,10.0,0.14395964966288732,14.395964966288732,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,20.0,0.25720713905875864,25.720713905875865,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,30.0,0.32833943088877326,32.83394308887733,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,40.0,0.3986599645048031,39.86599645048031,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,50.0,0.4421154162829677,44.21154162829677,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.144,0.144,60.0,0.4875688218689971,48.75688218689971,extracted from Consolidate sheet
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,0.0,0.0,0.0,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,10.0,0.14395964966288732,14.395964966288732,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,20.0,0.25720713905875864,25.720713905875865,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,30.0,0.32833943088877326,32.83394308887733,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,40.0,0.3986599645048031,39.86599645048031,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,50.0,0.4421154162829677,44.21154162829677,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_UTP and dTTP_TC_V1.xlsx,UTP_dTTP_V1,Sheet 1,dTTP,0.416,0.416,60.0,0.4875688218689971,48.75688218689971,partial V1 extracted from in-sheet Consolidate dTTP block
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,10.0,0.2166917413857971,21.66917413857971,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,20.0,0.3542731358661541,35.42731358661541,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,30.0,0.4347140386926343,43.47140386926343,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,40.0,0.4725757508435761,47.25757508435761,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,50.0,0.4999999823487586,49.99999823487586,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,0.416,0.416,60.0,0.5309784184010449,53.097841840104486,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,10.0,0.04701508536680438,4.7015085366804374,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,20.0,0.10453653123933077,10.453653123933076,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,30.0,0.17123408769448373,17.12340876944837,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,40.0,0.23023627362736276,23.023627362736278,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,50.0,0.27648322836514966,27.648322836514964,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,1.2,1.2,60.0,0.31247934163674335,31.247934163674334,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,0.0,0.0,0.0,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,10.0,0.26639295451151435,26.639295451151433,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,20.0,0.4298625671131283,42.98625671131283,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,30.0,0.5057307010870399,50.57307010870399,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,40.0,0.5448634877759619,54.48634877759619,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,50.0,0.5734314545237899,57.343145452378984,extracted from Consolidate sheet
+Helicase_dTTP and CTP_TC_V2.xlsx,dTTP_CTP_V2,Consolidate,dTTP,3.47,3.47,60.0,0.5840944303117851,58.40944303117851,extracted from Consolidate sheet

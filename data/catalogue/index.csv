@@ -1,0 +1,34 @@
+tier,path,bytes,mtime,sha256,shape
+raw,raw/binding/Binding Data Intensity 11.2.csv,7938,1798446855,f2d338910d65c39209e8c3ba3f584b17503b5f4b01eb1405326b9eb5e4b21620,41 rows x 35 cols
+raw,raw/hydrolysis/ATPase 10_17 DNA structures.xlsx,13443,1798446900,3ea2c2e813550b6ef09902e51ed60427b71f6f60d04fbb9e1daa8498f9a2ce8d,sheets: Sheet1; Sheet2
+raw,raw/hydrolysis/ATPase Endpoint 10_2_24.xlsx,10191,1798446849,4f315919af497b951d45fe3c664e48e3f9197a961292b272acf867026849287d,sheets: Totals; Sheet2
+raw,raw/hydrolysis/ATPase Timepoint 9-23.xlsx,30199,1798446846,beff30722bb7963b1ebba12d11982ed6346f3b2af8e0fe322ec66c52a028aea1,sheets: Compilation; KGLUT; 0.75mM; 1.5mM; 0.375mM
+raw,raw/hydrolysis/malachite green.xlsx,18039,1798446852,ac472a4057aa335da382ef0833125d31b507f1b26a164200f17de79d89659262,sheets: Sheet1
+raw,raw/mass_photometry/ctt100.csv,2983024,1798447060,419a436fb0083d223d21679a129891f7ff2f92debb1d3e67c9c3faa6347e154c,14484 rows x 9 cols
+raw,raw/mass_photometry/ctt25.csv,1278786,1798447060,ad0939d8f2792aff58946001fb5c1ee01d45b8510d0f588b891791a338bd4340,6211 rows x 9 cols
+raw,raw/mass_photometry/ctt50.csv,3068308,1798447060,4ff75ca3887e4eb7dd4eb060941c47ccd9b6cb83a3fcbc073ea3564327a61150,14898 rows x 9 cols
+raw,raw/mass_photometry/diff100.csv,9335240,1798447060,d18d27be099d4520ab87e2bdd206699d1802b26219f0b6ac2120a15ca0a1dcfc,45320 rows x 9 cols
+raw,raw/mass_photometry/diff25.csv,4046396,1798447060,2f91b2ef76d7fb9e515f01e612c7ebd9d02d5af3c32467f289524f8999501162,19646 rows x 9 cols
+raw,raw/mass_photometry/diff50.csv,3151120,1798447060,763c44200f480cd6a7a51d35dee808d6bedd776bed6f10446ffd89be82cef73c,15300 rows x 9 cols
+raw,raw/mass_photometry/ibarra100.csv,5470886,1798447060,9e3895af7afcc980c3db54824afecbdeabf9696c7465085b9ce5328454a69365,26561 rows x 9 cols
+raw,raw/mass_photometry/ibarra50.csv,2159642,1798447060,5663b7b5fe7266f6cf327bcabf1a5bf940beaa9c841c95b4c0b6d9e499f47159,10487 rows x 9 cols
+raw,raw/mass_photometry/wt25.csv,1299777,1798446980,7bbdd477d2f2b3656df344539eb72687234d694ee39cb7c1bb16876703892880,6313 rows x 9 cols
+raw,raw/mass_photometry/wt50.csv,7613904,1798447060,854b338f41654fa5d8b7d483aaebc391841318d1b686fe41e77a575eb86c51e0,36964 rows x 9 cols
+raw,raw/mass_photometry/zbd100.csv,3173368,1798447060,558d4d3692eefba496540fd52d9f13d1fa90c5be817c561b975487cd9ce0b3dd,15408 rows x 9 cols
+raw,raw/mass_photometry/zbd25.csv,590540,1798447060,11019940dac32755ebbd2aa700406698ac40d42a5f69596ef377e7cfaf5724d2,2870 rows x 9 cols
+raw,raw/mass_photometry/zbd50.csv,913960,1798447060,f60be763fe64756ce9855b789244889b86629ed34bbdb3990ad04f986604d1f4,4440 rows x 9 cols
+raw,raw/unwinding/Helicase activity_Time courses_total_finall.xlsx,37681,1798446842,9b4c7942b961b321450949715a1d6109f3c20b73bd69d71ac47833268e032c20,sheets: Sheet2; Sheet1
+raw,raw/unwinding/NTP_unwinding_MASTER_n3.xlsx,112679,1798446864,ad2583e9e1fd60534bc5239c59d2f4b15710eea4d647b1eb0beeb3832be60469,sheets: README; Raw_R1; Raw_R2; Raw_R3; Fits_R1; Fits_R2; Fits_R3; EndpointFraction; V0_Ak; MM_params_n3; NTPase_hydrolysis
+raw,raw/unwinding/Raw data_Unwinding_NTPs.xlsx,85978,1798446841,c5b3283b9d76661170577a79182ccba40f67531c12ff55ad51bd9ce54e9e8f02,sheets: README; Raw_R1; Raw_R2; Raw_R3
+processed,processed/Compilation Helicase data - Compilation unwinding.tsv,10787,1798446878,48d12b248d09265b7b0f7f4e5763c27f71ab4c18c5141b297a391ec702adc6dd,462 rows x 5 cols
+processed,processed/MP_all_constructs_per_recording.csv,19749,1798446869,1b8ab3370be653bea0006572fb55865af7a4dc713793cd4a2a9b1e47698f0027,57 rows x 36 cols
+processed,processed/Rates final.xlsx,41250,1798446874,d7ab67b3801c1364b0a12b928ca9000b2c933562c080f79b9dab5c25907e27f2,sheets: Sheet2
+processed,processed/Twinkle_raw_processed_data_2026-09-29.xlsx,81264,1798446866,2bfffb80766d50410b28a1c427a9a68ea8016b6d55bf0d783c1253f576cb1560,sheets: Summary; Calibration; Standards; 8mM pre; 8mM post; 1mM spike pre; 1mM spike post; Twinkle pre; Twinkle post; Early rates
+processed,processed/global_kinetics_summary.csv,1632,1798446881,b972d996d06ef9cdab3f9190d79b5afcf3bdd873c268d7b46cf838b5e0bf1ac6,52 rows x 1 cols
+processed,processed/summary.csv,3249,1798446888,5bb8c63640fb1176358e398089164d401cd9ea91269a5eca59b18726f5e408b6,41 rows x 21 cols
+processed,processed/tidy_helicase_timecourses.csv,36715,1798446835,bc439d988409d6e55774f96f7caf1008959fa86aaf1607f35e0b00c57a341721,240 rows x 10 cols
+processed,processed/twinkle_20bp_fork_kinetic_parameters.xlsx,39392,1798446872,6cc51297890e748ee4f3c41354bd74dc74ea29e79da20d11a418b3af54398abf,sheets: Summary; Slope fits; KD correction; n-step exploratory; Notes
+processed,processed/twinkle_apparent_fits_summary.csv,498,1798446884,9b33bdeece1dd754a17dfccad5e22a730909eb537f4143d6bb58d51fc6cac728,6 rows x 5 cols
+plotting,plotting/UTP_WT_dZBD_for_KaleidaGraph.xlsx,5774,1798446897,b04cb8f5b05449999f0f32b665163470ed8f9ae0c483ae13065523ceeb283f85,sheets: UTP_WT_dZBD
+plotting,plotting/helicase_template_UTP.csv,905,1798446894,27cf4d3f777c4c8d9a230b744ce2e3f285ebc45ba37571d537a3f4d59f04904c,42 rows x 4 cols
+plotting,plotting/oligomer_dotpanel_points_for_kaleidograph.tsv,484,1798446891,31809e43c3982c9509098185329e8e292322c657b940ca2008363361f20b0ac5,14 rows x 6 cols
