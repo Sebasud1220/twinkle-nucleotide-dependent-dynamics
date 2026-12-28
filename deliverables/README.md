@@ -24,6 +24,6 @@ script makes which figure, how the fits were obtained, and where the Δtail curv
 
 Rebuild everything: `/opt/mamba/envs/twinkle-md/bin/python paper/scripts/95_package.py --force`
 
-`R/` is the fifth folder: one annotated script per plotted figure (see below).
+`R/` is the fifth folder: one annotated script per plotted figure (see above).
 
 The simulation section of the manuscript is still a marked placeholder: no production MD has been run.
