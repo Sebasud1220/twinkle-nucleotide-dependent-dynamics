@@ -37,7 +37,8 @@ for f in ("TWINKLE_manuscript_reorganized.docx", "TWINKLE_manuscript_reorganized
     n += put(ROOT/"paper/manuscript"/f, OUT/"main"/f)
 for k, stem in MAIN.items(): n += vectors(stem, OUT/"main/figures", NAMES[k])
 # ---------- supplement
-for f in ("TWINKLE_supplement_matched.docx", "TWINKLE_supplement_matched_clean.docx", "TWINKLE_supplement_matched_clean.pdf"):
+for f in ("TWINKLE_supplement_matched.docx", "TWINKLE_supplement_matched_clean.docx", "TWINKLE_supplement_matched_clean.pdf",
+          "TWINKLE_supplement_NAR_mock.pdf"):
     n += put(ROOT/"paper/manuscript"/f, OUT/"supp"/f)
 import suppmap
 for num, (stems, name) in sorted(suppmap.FILES.items()):                       # numbered as in the supplement, labels in black
@@ -52,7 +53,7 @@ for p in sorted((ROOT/"analysis/pocket").glob("*.csv")) if (ROOT/"analysis/pocke
     n += put(p, OUT/"data/structure"/p.name)
 # ---------- the code that draws them
 for f in ("style.py", "figs_main.py", "figs_supp.py", "figs_illus.py", "illus.py", "refit.py", "extract_binding.py",
-          "svg2pdf.js", "build_manuscript.py", "build_supplement.py", "build_nar.py", "redline.py", "95_package.py"):
+          "svg2pdf.js", "build_manuscript.py", "build_supplement.py", "build_nar.py", "build_nar_supp.py", "redline.py", "95_package.py"):
     n += put(ROOT/"paper/scripts"/f, OUT/"plots"/f)
 for f in ("70_variants.py", "71_variant_structures.py", "72_variant_figure.py", "common.py"):
     n += put(ROOT/"scripts"/f, OUT/"plots/structure"/f)

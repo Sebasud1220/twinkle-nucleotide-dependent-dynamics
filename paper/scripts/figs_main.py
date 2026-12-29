@@ -103,7 +103,7 @@ def fig4():
     for j, t in enumerate(("Four of the eight UTP concentrations lie below", "500 µM. ΔPrimase is already at its plateau at", "62.5 µM and ΔZBD reaches its own by 125 µM,", "so neither midpoint is resolved here. Δtail", "unwinds 17% of the fork at every concentration", "below 500 µM. The series has no zero-UTP", "control, so nothing between 0 and 62.5 µM was", "measured, in any construct.")): F.text(100, 157+j*4.2, t, fontsize=6.6, color=SUB)
     F.save("Fig4_constructs_unwinding")
 def fig5():
-    F = Fig(178, 71); ks = CON; F.head(3, 5, "A", "ATP hydrolyzed in 15 min"); a = F.ax(17, 9, 78, 47); runs = lambda k, s: at.loc[(k, s), ["V1 pmol", "V2 pmol"]].values.astype(float)
+    F = Fig(178, 75); ks = CON; F.head(3, 5, "A", "ATP hydrolyzed in 15 min"); a = F.ax(17, 9, 78, 47); runs = lambda k, s: at.loc[(k, s), ["V1 pmol", "V2 pmol"]].values.astype(float)
     for i, k in enumerate(ks):
         for s, o in (("-", -.2), ("+", .2)):
             v = runs(k, s); c = tint(C[k], .55) if s == "-" else C[k]; a.bar(i+o, v.mean(), .36, color=c, lw=0, zorder=2)
@@ -117,7 +117,7 @@ def fig5():
     for k in pos:
         v = runs(k, "+"); ok = k in PLAT; y = PLAT[k][0] if ok else var[var.construct == k].pct.mean(); e = [[y-PLAT[k][1]], [PLAT[k][2]-y]] if ok else sem(var[var.construct == k].pct.dropna())   # fitted plateau ± SE, or the mean ± SE where no plateau is resolved
         a.errorbar(v.mean(), y, xerr=sem(v), yerr=e, marker=MK[k], ms=5.4, mfc=C[k] if ok else "white", mec=C[k], mew=1, ecolor=dark(C[k], .15), elinewidth=.9, capsize=1.8, capthick=.8, zorder=4); a.annotate(k, (v.mean(), y), xytext=pos[k][:2], textcoords="offset points", ha=pos[k][2], fontsize=7)
-    a.set(xlim=(0, 1300), ylim=(0, 100), xlabel="ATP hydrolyzed with fork DNA (pmol)", ylabel="UTP unwinding plateau (%)"); a.text(1290, 97, "open: no resolved plateau, mean shown", ha="right", va="top", fontsize=6.2, color=SUB); F.text(117, 64.8, "Hydrolysis with 1 mM ATP, unwinding with UTP. Bars are ± SE: across the two", fontsize=6.2, color=SUB); F.text(117, 68.3, "hydrolysis runs, and on the fitted plateau (or on the mean, for open symbols).", fontsize=6.2, color=SUB); F.save("Fig5_constructs_hydrolysis")
+    a.set(xlim=(0, 1300), ylim=(0, 100), xlabel="ATP hydrolyzed with fork DNA (pmol)", ylabel="UTP unwinding plateau (%)"); a.text(1290, 97, "open: no resolved plateau, mean shown", ha="right", va="top", fontsize=6.2, color=SUB); F.text(117, 64.8, "Hydrolysis with 1 mM ATP, unwinding with UTP.", fontsize=6.2, color=SUB); F.text(117, 68.3, "Bars are ± SE: across the two hydrolysis runs, and on", fontsize=6.2, color=SUB); F.text(117, 71.8, "the fitted plateau (or on the mean, for open symbols).", fontsize=6.2, color=SUB); F.save("Fig5_constructs_hydrolysis")
 def profiles():
     p = pd.read_csv(DATA/"profiles.csv"); r = pd.read_csv(DATA/"legacy.csv"); s = pd.read_csv(DATA/"recordings.csv", dtype={"run": str}); out = {}
     for g, z in r[r.dose == 50].groupby("sample"): d = z.pivot(index="subunits", columns="file", values="density"); out[g] = (d.index.values, d.mean(axis=1).values, d.sem(axis=1).fillna(0).values)
