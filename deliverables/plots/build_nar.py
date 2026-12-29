@@ -3,15 +3,16 @@
 
 Reads the tracked .docx, takes the accepted view of every edit, and renders HTML through Chromium.
 This imitates the journal's look. It is not their submission template, and nothing here is a submission-ready file."""
-import sys, html, re, shutil, asyncio; from pathlib import Path
+import sys, os, html, re, shutil, tempfile; from pathlib import Path
 import docx; from docx.oxml.ns import qn
 from docx.table import Table; from docx.text.paragraph import Paragraph
 ROOT = Path(__file__).resolve().parents[2]; FIG = ROOT/"paper/figures"; OUT = ROOT/"paper/manuscript"
-SRC = OUT/"TWINKLE_manuscript_reorganized.docx"; WORK = Path("/tmp/claude-0/s/672406577754/scratchpad/nar_build"); WORK.mkdir(parents=True, exist_ok=True)
+SRC = OUT/"TWINKLE_manuscript_reorganized.docx"; WORK = Path(os.environ.get("TWINKLE_BUILD_DIR") or Path(tempfile.gettempdir())/"twinkle_nar_build"); WORK.mkdir(parents=True, exist_ok=True)
 FIGS = {1: "Fig1_constructs_assays", 2: "Fig2_nucleotide_extent_speed", 3: "Fig3_hydrolysis_vs_unwinding", 4: "Fig4_constructs_unwinding",
         5: "Fig5_constructs_hydrolysis", 6: "Fig6_assembly_binding", 7: "Fig7_pocket", 8: "../../figures/variants/Fig_variants",
         9: "../../figures/variants/Fig_dcap", 10: "Fig8_model"}
-WIDE = {1, 2, 4, 6, 7, 8, 9, 10}                     # figures that span both columns
+WIDE = set(FIGS)   # every main figure is multi-panel and spans both columns.
+                   # A single-column figure needs aspect ratio < 1.4 or it renders too small to read.
 def deleted(p): 
     r = p.find(qn("w:pPr"))
     return r is not None and r.find(qn("w:rPr")) is not None and r.find(qn("w:rPr")).find(qn("w:del")) is not None
@@ -26,6 +27,7 @@ def esc(s): return html.escape(s)
 def rich(s):
     s = esc(s)
     s = re.sub(r"\(Figure (\d+)([A-K,–\- ]*)\)", lambda m: f"(Figure {m.group(1)}{m.group(2)})", s)
+    s = re.sub(r"([ACGT]{12,})", r'<span class="seq">\1</span>', s)   # long nucleotide runs carry no break points of their own
     return s
 d = docx.Document(SRC); body = d.element.body
 items = []                                        # (kind, payload)
@@ -59,9 +61,25 @@ def figure_html(n):
     cls = "fig wide" if n in WIDE else "fig"
     return f'<figure class="{cls}"><img src="{src.name}"><figcaption><b>{esc(head)}</b>{esc(rest)}</figcaption></figure>'
 # ---------- place each figure after the paragraph that first cites it
+# Methods forward-reference Figures 4, 5 and 6 long before the reader meets them, so a citation
+# there does not place the figure; the first citation in any other section does.
+NOPLACE = {"materials and methods"}
+def cites(v, n): return bool(re.search(rf"Figure {n}(?![0-9])", v)) and not v.startswith("Figure")
+first, good, sec = {}, {}, ""
+for idx, (k, v) in enumerate(flow[4:]):
+    if k == "table": continue
+    if k.startswith("Heading 2"): sec = v.strip().lower()
+    for n in FIGS:
+        if not cites(v, n): continue
+        first.setdefault(n, idx)
+        if sec not in NOPLACE: good.setdefault(n, idx)
+AT = {}
+for n in FIGS:
+    t = good.get(n, first.get(n))
+    if t is not None: AT.setdefault(t, []).append(n)
 placed, out = set(), []
 title, authors, affil, corr = flow[0][1], flow[1][1], flow[2][1], flow[3][1]
-for k, v in flow[4:]:
+for idx, (k, v) in enumerate(flow[4:]):
     if k == "table": out.append(table_html(v)); continue
     eq = re.match(r"^(Y ?=.*?)\s*\((\d)\)$", v)
     if k.startswith("Heading 2"): out.append(f'<h2>{esc(v)}</h2>')
@@ -71,8 +89,8 @@ for k, v in flow[4:]:
     elif eq: out.append(f'<p class="eq"><span>{esc(eq.group(1))}</span><span>({eq.group(2)})</span></p>')
     elif v.startswith("Keywords:"): out.append(f'<p class="kw">{esc(v)}</p>')
     else: out.append(f"<p>{rich(v)}</p>")
-    for n in sorted(FIGS):
-        if n not in placed and re.search(rf"Figure {n}\b", v) and not v.startswith("Figure"): out.append(figure_html(n)); placed.add(n)
+    for n in sorted(AT.get(idx, [])):
+        if n not in placed: out.append(figure_html(n)); placed.add(n)
 for n in sorted(set(FIGS)-placed): out.append(figure_html(n))
 abstract = ""
 for j, (k, v) in enumerate(flow[4:]):
@@ -92,7 +110,8 @@ h1 { font-size: 15pt; line-height: 1.22; text-align: center; margin: 2mm 6mm 3mm
 .cols { column-count: 2; column-gap: 6.5mm; text-align: justify; hyphens: auto; }
 h2 { font-size: 9pt; text-transform: uppercase; letter-spacing: .5pt; margin: 4mm 0 1.2mm; color: #0d2a4a; break-after: avoid; }
 h3 { font-size: 8.4pt; margin: 3mm 0 1mm; color: #1b5c8f; break-after: avoid; }
-p { margin: 0 0 1.4mm; text-indent: 3.2mm; }
+p { margin: 0 0 1.4mm; text-indent: 3.2mm; overflow-wrap: break-word; }
+.seq { font-family: "Liberation Mono","DejaVu Sans Mono",monospace; font-size: 7.5pt; word-break: break-all; }
 h2 + p, h3 + p, figure + p, table + p, .eq + p { text-indent: 0; }
 .eq { display: flex; justify-content: space-between; margin: 1.6mm 0; text-indent: 0; font-style: italic; }
 figure { margin: 2.5mm 0 3mm; break-inside: avoid; text-align: center; }

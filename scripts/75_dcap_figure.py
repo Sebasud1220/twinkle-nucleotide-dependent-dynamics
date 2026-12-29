@@ -34,7 +34,7 @@ F.text(102, 66.6, "closes the site in WT; in Δcap the chain from 634 lies over 
 F.head(4, 76, "C", "Every predicted interface is a flat 60° step")
 a = F.ax(16, 81, 44, 34)
 g = pd.read_csv(A/"dcap_geometry.csv")
-for k, c, m in (("WT", WTREF, "o"), ("Δcap", DC, "v")):
+for k, c, m in (("WT", WTC, "o"), ("Δcap", DC, "v")):
     z = g[g.job.str.startswith(k)]
     a.scatter(z.rotation_deg+np.linspace(-.06, .06, len(z)), z.rise_A, s=11, fc=tint(c, .35), ec=c, lw=.5, marker=m, label=f"{k} predictions", zorder=3)
 e = pd.read_csv(A/"ring_geometry.csv"); e = e[e.structure.str.startswith("8E2L")]
@@ -79,7 +79,7 @@ w = p[p.job == "WT GTP"].set_index(["role", "residue"]).pct_of_sites
 d = p[p.job == "Δcap GTP"].set_index(["role", "residue"]).pct_of_sites
 t = pd.concat([w.rename("WT"), d.rename("Δcap")], axis=1).fillna(0)
 t = t[t.max(axis=1) >= 20].reset_index()
-t["key"] = [f"{'' if r == 'cis' else '′'}{n}" for r, n in zip(t.role, t.residue)]
+t["key"] = [f"{n}{'' if r == 'cis' else '′'}" for r, n in zip(t.role, t.residue)]
 t = t.sort_values(["role", "residue"], ascending=[True, False])
 y = np.arange(len(t))
 a.barh(y-.19, t.WT, .36, color=tint(WTC, .3), ec=WTC, lw=.45, label="WT", zorder=3)
