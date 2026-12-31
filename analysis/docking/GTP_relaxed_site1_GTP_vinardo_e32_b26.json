@@ -1,0 +1,78 @@
+{
+ "target": "GTP_relaxed",
+ "reference": "predicted",
+ "structure": "structures/GTP_relaxed.cif",
+ "site": 1,
+ "nucleotide": "GTP",
+ "rotatable_bonds": 10,
+ "scoring": "vinardo",
+ "exhaustiveness": 32,
+ "box_A": 26.0,
+ "poses": 20,
+ "seed": 20261231,
+ "metals_in_receptor": [
+  "MG"
+ ],
+ "contact_chains": {
+  "A": [
+   415,
+   628
+  ],
+  "B": [
+   403,
+   614
+  ]
+ },
+ "seconds": 182.3,
+ "affinity_kcal_per_mol": [
+  -8.25,
+  -8.19,
+  -7.43,
+  -7.24,
+  -7.1,
+  -6.96,
+  -6.95,
+  -6.92,
+  -6.8,
+  -6.78,
+  -6.77,
+  -6.36,
+  -6.33,
+  -6.24,
+  -6.24,
+  -5.78,
+  -5.77,
+  -5.75,
+  -5.7,
+  -5.41
+ ],
+ "rmsd_A": [
+  6.5,
+  6.04,
+  4.82,
+  6.65,
+  4.74,
+  5.92,
+  6.87,
+  6.35,
+  7.25,
+  3.67,
+  4.22,
+  7.71,
+  3.77,
+  6.88,
+  4.06,
+  13.51,
+  8.09,
+  8.37,
+  9.44,
+  11.78
+ ],
+ "native_pose": -7.94,
+ "native_pose_minimised": -8.79,
+ "top_pose_affinity": -8.25,
+ "top_pose_rmsd": 6.5,
+ "best_rmsd": 3.67,
+ "best_rmsd_rank": 10,
+ "passes_2A_on_top_pose": false
+}

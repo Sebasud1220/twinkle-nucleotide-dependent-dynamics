@@ -1,0 +1,78 @@
+{
+ "target": "ATP",
+ "reference": "predicted",
+ "structure": "structures/ATP_dry.cif",
+ "site": 1,
+ "nucleotide": "ATP",
+ "rotatable_bonds": 11,
+ "scoring": "vina",
+ "exhaustiveness": 32,
+ "box_A": 26.0,
+ "poses": 20,
+ "seed": 20261231,
+ "metals_in_receptor": [
+  "MG"
+ ],
+ "contact_chains": {
+  "A": [
+   415,
+   628
+  ],
+  "B": [
+   580,
+   614
+  ]
+ },
+ "seconds": 141.4,
+ "affinity_kcal_per_mol": [
+  -9.9,
+  -9.79,
+  -9.67,
+  -9.56,
+  -9.54,
+  -9.53,
+  -9.53,
+  -9.5,
+  -9.46,
+  -9.45,
+  -9.39,
+  -9.31,
+  -9.24,
+  -9.02,
+  -8.98,
+  -8.87,
+  -8.86,
+  -8.83,
+  -8.83,
+  -8.67
+ ],
+ "rmsd_A": [
+  6.32,
+  6.3,
+  5.83,
+  7.33,
+  5.26,
+  3.82,
+  2.01,
+  5.31,
+  7.44,
+  3.88,
+  6.81,
+  6.44,
+  7.53,
+  8.2,
+  7.67,
+  6.51,
+  10.37,
+  9.99,
+  8.01,
+  10.52
+ ],
+ "native_pose": -8.73,
+ "native_pose_minimised": -10.02,
+ "top_pose_affinity": -9.9,
+ "top_pose_rmsd": 6.32,
+ "best_rmsd": 2.01,
+ "best_rmsd_rank": 7,
+ "passes_2A_on_top_pose": false
+}

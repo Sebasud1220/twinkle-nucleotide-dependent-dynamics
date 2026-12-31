@@ -1,0 +1,26 @@
+# Docking environment, separate from twinkle-md.
+#
+# It is kept apart because nothing here is needed to build or run the simulations, and
+# because Meeko and the Vina bindings pull their own pinned numpy. Only scripts/80_dock.py
+# uses it.
+#
+# The versions in the comments are the ones the test in reports/DOCKING.md was run with,
+# installed with pip into a python 3.11 virtual environment on 31 December 2026. Every
+# one of them is a CPU build; none of this needs a GPU.
+#
+#   mamba env create -f environment-docking.yml
+#   mamba activate twinkle-dock
+#   python scripts/80_dock.py --target 8e2l --exhaustiveness 32
+name: twinkle-dock
+channels: [conda-forge]
+dependencies:
+  - python=3.11            # the Vina wheels stop at cp311
+  - numpy<2.3              # tested with 2.2.6
+  - scipy                  # tested with 1.17.1
+  - pandas
+  - pip
+  - pip:
+      - rdkit==2026.9.3    # ligand build, bond perception, symmetry-aware RMSD
+      - gemmi==0.7.5       # cutting one site out of the hexamer
+      - meeko==0.9.0       # receptor and ligand PDBQT, flexible side chains
+      - vina==1.2.7        # AutoDock Vina 1.2.7 python bindings, vina and vinardo scoring

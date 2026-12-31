@@ -48,7 +48,11 @@ deliverables/  The packaged bundle (main, supp, data, plots, .ai). Not tracked; 
 mamba env create -f environment.yml     # the project python is /opt/mamba/envs/twinkle-md/bin/python
 ```
 
-R figures use a second environment, `r-twinkle`. Residue numbers are human Q96RR1 throughout;
+R figures use a second environment, `r-twinkle`. Docking uses a third, `twinkle-dock`
+(`environment-docking.yml`), kept apart because Meeko and the Vina bindings pin their own numpy and
+nothing in it is needed to build or run a simulation; only `scripts/80_dock.py` uses it, and
+`reports/DOCKING.md` says what that script found and why docking is not used for placement or
+ranking. Residue numbers are human Q96RR1 throughout;
 AlphaFold3 numbering is seqid + 31, and 8E2L (*Lates calcarifer*) is human + 120.
 
 ## What is not tracked, and how to rebuild it

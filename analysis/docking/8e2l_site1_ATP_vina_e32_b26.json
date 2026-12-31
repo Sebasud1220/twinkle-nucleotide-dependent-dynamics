@@ -1,0 +1,78 @@
+{
+ "target": "8e2l",
+ "reference": "observed",
+ "structure": "inputs/pdb/8e2l.cif",
+ "site": 1,
+ "nucleotide": "ATP",
+ "rotatable_bonds": 11,
+ "scoring": "vina",
+ "exhaustiveness": 32,
+ "box_A": 26.0,
+ "poses": 20,
+ "seed": 20261231,
+ "metals_in_receptor": [
+  "MG"
+ ],
+ "contact_chains": {
+  "C": [
+   295,
+   508
+  ],
+  "B": [
+   460,
+   493
+  ]
+ },
+ "seconds": 127.7,
+ "affinity_kcal_per_mol": [
+  -10.58,
+  -10.34,
+  -10.29,
+  -10.06,
+  -10.06,
+  -9.98,
+  -9.8,
+  -9.79,
+  -9.72,
+  -9.65,
+  -9.61,
+  -9.54,
+  -9.47,
+  -9.44,
+  -9.32,
+  -9.27,
+  -9.26,
+  -9.25,
+  -9.2,
+  -9.06
+ ],
+ "rmsd_A": [
+  4.6,
+  3.42,
+  3.07,
+  4.75,
+  2.96,
+  1.79,
+  1.91,
+  8.15,
+  8.34,
+  5.0,
+  3.41,
+  6.45,
+  3.78,
+  9.07,
+  8.57,
+  8.49,
+  5.84,
+  9.03,
+  9.13,
+  3.58
+ ],
+ "native_pose": -7.72,
+ "native_pose_minimised": -8.27,
+ "top_pose_affinity": -10.58,
+ "top_pose_rmsd": 4.6,
+ "best_rmsd": 1.79,
+ "best_rmsd_rank": 6,
+ "passes_2A_on_top_pose": false
+}

@@ -22,6 +22,7 @@ Updated 26 December 2026. Nothing has been run on a GPU; no production simulatio
 | Deliverable package | main, supp, data, plots with .pdf/.svg/.png/.ai figures | `deliverables/` |
 | Δcap predictions (your two AlphaFold3 jobs, 26 Dec) | analysed: ring geometry, confidence, pocket contacts, interface and deviation from the matched WT prediction; new Figure 9 with two renders, Results section, Methods sentence, model figure renumbered to 10 | `reports/DCAP_AF3.md`, `analysis/variants/dcap_*.csv`, `figures/variants/Fig_dcap.*`, `scripts/73_dcap_af3.py`, `74_dcap_render.py`, `75_dcap_figure.py` |
 | Editable documents | tracked and clean (accepted) Word files for the main text and the supplement, beside their PDFs | `paper/manuscript/*_clean.docx`, `deliverables/main/`, `deliverables/supp/` |
+| Docking: tools surveyed, environment built, method tested | complete as a method check; the answer is that the Vina family cannot rank nucleotide poses in this site, so docking is not used for placement or for ranking | `reports/DOCKING.md`, `scripts/80_dock.py`, `analysis/docking/`, `environment-docking.yml` |
 | Figure revision (your spoken notes) | linear concentration axes everywhere, fits drawn only over the measured range with a dotted leader to the origin, ΔZBD fitted (Hill through zero), new Figure 4K at 0–500 µM with the ΔPrimase fit, visible SE on both axes of Figure 5B, Figure 6B kept as the six-subunit window (now on a linear axis), recording counts moved from Figure 6A into its legend | `paper/figures/`, `paper/scripts/{style,figs_main,build_manuscript}.py` |
 
 ## Not done
@@ -227,3 +228,32 @@ close to the 1 GB GitHub asks repositories to stay under; the two talk decks (60
 
 The bundle is still rebuilt by `paper/scripts/95_package.py --force`, so a rebuild will show
 up as modified files rather than as an untracked tree.
+
+## Docking, 31 December 2026
+
+Asked to take up molecular docking using four named repositories and to find anything else that
+docks without a GPU. The GPU was never the obstacle: all four repositories are wrappers around
+AutoDock Vina, which is CPU-only, and the stack (Vina 1.2.7 bindings, Meeko 0.9, RDKit, gemmi)
+installs from wheels and runs on four cores. `environment-docking.yml` pins it, deliberately apart
+from `twinkle-md`.
+
+`scripts/80_dock.py` then asked the question that matters: can docking reproduce a nucleotide pose
+we already have? It rebuilds the nucleotide from SMILES as a fresh 4- conformer, docks it into one
+site of a chosen structure, and compares every pose with that structure's own nucleotide by a
+symmetry-aware heavy-atom RMSD. Eight runs, against the observed ATP of 8E2L and against our own
+relaxed AlphaFold3 models.
+
+The search finds near-native poses; the scoring function will not rank them first. Against the
+8E2L cryo-EM pose the best of twenty is 1.79 Å but sits sixth, and the top-ranked pose is 4.6 Å
+away. Scored in place, the observed pose comes out at −7.72 kcal/mol against −10.58 for that
+top-ranked decoy: the function prefers the wrong pose by 2.3 kcal/mol. Exhaustiveness 8 → 32 → 64,
+a 26 Å box → 20 Å, `vina` → `vinardo`, and dropping the site Mg all leave the top pose within
+0.01 Å of where it was. The metal that organises the site is nearly invisible to the function.
+
+What follows for the project: docking is not used to place nucleotides — the relaxed AlphaFold3
+exchange of D1 and D11 is a better starting point — and a docking affinity must not be used to
+rank ATP, UTP, CTP and dGTP, which is the manuscript's own question. `reports/DOCKING.md` carries
+the full evaluation of the four repositories, the other CPU-only engines worth knowing, what
+docking could legitimately do here (receptor-ensemble docking into MD snapshots, once production
+exists), and the four things that would need approval before going further. Nothing from this went
+into the paper, the talk or the deliverables.
