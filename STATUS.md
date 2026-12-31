@@ -23,6 +23,7 @@ Updated 26 December 2026. Nothing has been run on a GPU; no production simulatio
 | Δcap predictions (your two AlphaFold3 jobs, 26 Dec) | analysed: ring geometry, confidence, pocket contacts, interface and deviation from the matched WT prediction; new Figure 9 with two renders, Results section, Methods sentence, model figure renumbered to 10 | `reports/DCAP_AF3.md`, `analysis/variants/dcap_*.csv`, `figures/variants/Fig_dcap.*`, `scripts/73_dcap_af3.py`, `74_dcap_render.py`, `75_dcap_figure.py` |
 | Editable documents | tracked and clean (accepted) Word files for the main text and the supplement, beside their PDFs | `paper/manuscript/*_clean.docx`, `deliverables/main/`, `deliverables/supp/` |
 | Docking: tools surveyed, environment built, method tested | complete as a method check; the answer is that the Vina family cannot rank nucleotide poses in this site, so docking is not used for placement or for ranking | `reports/DOCKING.md`, `scripts/80_dock.py`, `analysis/docking/`, `environment-docking.yml` |
+| MM-GBSA machinery, validated, run on all five conditions | single-frame interaction energies for the nucleotide in every site, two ligand groupings, no cutoff; no ranking of the nucleotides is supported, and two silent-failure traps in the method are documented | `reports/MMGBSA.md`, `scripts/81_mmgbsa.py`, `analysis/mmgbsa/` |
 | Figure revision (your spoken notes) | linear concentration axes everywhere, fits drawn only over the measured range with a dotted leader to the origin, ΔZBD fitted (Hill through zero), new Figure 4K at 0–500 µM with the ΔPrimase fit, visible SE on both axes of Figure 5B, Figure 6B kept as the six-subunit window (now on a linear axis), recording counts moved from Figure 6A into its legend | `paper/figures/`, `paper/scripts/{style,figs_main,build_manuscript}.py` |
 
 ## Not done
@@ -257,3 +258,35 @@ the full evaluation of the four repositories, the other CPU-only engines worth k
 docking could legitimately do here (receptor-ensemble docking into MD snapshots, once production
 exists), and the four things that would need approval before going further. Nothing from this went
 into the paper, the talk or the deliverables.
+
+## MM-GBSA, 31 December 2026
+
+Docking having shown that an empirical score cannot rank nucleotide poses here, the next rung up is
+MM-GBSA on the structures we already have: the same CHARMM36m force field as the simulations, a
+physical decomposition rather than a fitted score, and no GPU. `scripts/81_mmgbsa.py` computes the
+ligand-receptor interaction exactly - Coulomb summed directly from the force field's charges,
+dispersion taken from the force field's own NBFIX pair tables - and the solvation difference with
+OpenMM's OBC2 and the ACE surface term, for each of the six sites, under two ligand groupings
+(nucleotide plus its Mg and three first-shell waters, or the nucleotide alone).
+
+Two traps were found by measurement, and both return a plausible number rather than an error. This
+force field puts all of its Lennard-Jones in a `CustomNonbondedForce` for NBFIX, leaving every
+epsilon in the `NonbondedForce` at zero, so reading sigma and epsilon from the obvious place gives
+**exactly zero** for the dispersion term - worth -136 kJ/mol at ATP site 1. And a 2.5 nm cutoff on
+the GB pair sums, which is 25 times faster, gives a solvation term of +1743 kJ/mol where the
+untruncated value is **+3646**: truncation does not cancel in the complex - receptor - ligand
+subtraction when the receptor carries +30 e. No cutoff is now the default.
+
+The result does not support a ranking, and the report says so first. Differences between conditions
+(12 to 91 kJ/mol from ATP) are the size of the scatter across the six chemically identical sites of
+one ring (SD 27 to 57), which differ only in model geometry. The one nucleotide that stands out is
+GTP - the AlphaFold3 reference model the other four were exchanged into, which is the signature of
+model bias rather than chemistry. The only cleanly resolved term is dispersion, which separates
+purines from pyrimidines by about 30 kJ/mol because a purine is a bigger base. Magnitudes near
+-900 kJ/mol are not binding free energies and must never be quoted as such: the ligand is charged,
+there is no entropy term, and there is one frame.
+
+What this is really for: the machinery is finished and frame averaging is the only thing it still
+needs. Once production trajectories exist, each nucleotide would be scored in a pocket relaxed
+around itself instead of around GTP, and the model-bias objection above would lift. Nothing from
+this went into the paper, the talk or the deliverables.
