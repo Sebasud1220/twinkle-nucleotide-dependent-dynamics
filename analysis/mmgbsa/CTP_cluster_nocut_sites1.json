@@ -1,0 +1,60 @@
+{
+ "condition": "CTP",
+ "structure": "structures/CTP_dry.cif",
+ "group": "cluster",
+ "cutoff_nm": null,
+ "frames": 1,
+ "entropy_term": false,
+ "composition": {
+  "nucleotide": "CTP",
+  "magnesium": 6,
+  "waters_per_site": 3
+ },
+ "sites": [
+  {
+   "site": 1,
+   "ligand_atoms": 51,
+   "ligand_charge": -2.0,
+   "dE_coulomb": -4386.3,
+   "dE_lj": -97.1,
+   "dE_MM": -4483.4,
+   "dG_solv": 3561.5,
+   "dG_total": -921.9,
+   "seconds": 645.1
+  }
+ ],
+ "across_sites": {
+  "dE_coulomb": {
+   "mean": -4386.3,
+   "sd": null,
+   "min": -4386.3,
+   "max": -4386.3
+  },
+  "dE_lj": {
+   "mean": -97.1,
+   "sd": null,
+   "min": -97.1,
+   "max": -97.1
+  },
+  "dE_MM": {
+   "mean": -4483.4,
+   "sd": null,
+   "min": -4483.4,
+   "max": -4483.4
+  },
+  "dG_solv": {
+   "mean": 3561.5,
+   "sd": null,
+   "min": 3561.5,
+   "max": 3561.5
+  },
+  "dG_total": {
+   "mean": -921.9,
+   "sd": null,
+   "min": -921.9,
+   "max": -921.9
+  }
+ },
+ "caveat": "One geometry, no ensemble and no entropy term. The six sites of one ring are not independent (D12), so their spread is not a standard error. Not a binding free energy and not comparable with a measured K_1/2.",
+ "seconds_total": 717
+}

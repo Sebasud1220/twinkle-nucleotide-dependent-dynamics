@@ -1,0 +1,115 @@
+{
+ "condition": "GTP",
+ "structure": "structures/GTP_relaxed.cif",
+ "group": "ntp",
+ "cutoff_nm": 2.5,
+ "frames": 1,
+ "entropy_term": false,
+ "composition": {
+  "nucleotide": "GTP",
+  "magnesium": 6,
+  "waters_per_site": 3
+ },
+ "sites": [
+  {
+   "site": 1,
+   "ligand_atoms": 44,
+   "ligand_charge": -4.0,
+   "dE_coulomb": -9731.2,
+   "dE_lj": -80.1,
+   "dE_MM": -9811.3,
+   "dG_solv": 4153.8,
+   "dG_total": -5657.5,
+   "seconds": 35.5
+  },
+  {
+   "site": 2,
+   "ligand_atoms": 44,
+   "ligand_charge": -4.0,
+   "dE_coulomb": -9814.3,
+   "dE_lj": -114.8,
+   "dE_MM": -9929.2,
+   "dG_solv": 4217.6,
+   "dG_total": -5711.6,
+   "seconds": 38.6
+  },
+  {
+   "site": 3,
+   "ligand_atoms": 44,
+   "ligand_charge": -4.0,
+   "dE_coulomb": -9802.3,
+   "dE_lj": -101.5,
+   "dE_MM": -9903.8,
+   "dG_solv": 4223.4,
+   "dG_total": -5680.4,
+   "seconds": 33.5
+  },
+  {
+   "site": 4,
+   "ligand_atoms": 44,
+   "ligand_charge": -4.0,
+   "dE_coulomb": -9821.2,
+   "dE_lj": -96.9,
+   "dE_MM": -9918.1,
+   "dG_solv": 4259.2,
+   "dG_total": -5658.9,
+   "seconds": 37.8
+  },
+  {
+   "site": 5,
+   "ligand_atoms": 44,
+   "ligand_charge": -4.0,
+   "dE_coulomb": -9743.7,
+   "dE_lj": -93.9,
+   "dE_MM": -9837.6,
+   "dG_solv": 4233.6,
+   "dG_total": -5603.9,
+   "seconds": 38.8
+  },
+  {
+   "site": 6,
+   "ligand_atoms": 44,
+   "ligand_charge": -4.0,
+   "dE_coulomb": -9892.1,
+   "dE_lj": -94.6,
+   "dE_MM": -9986.8,
+   "dG_solv": 4239.2,
+   "dG_total": -5747.6,
+   "seconds": 42.6
+  }
+ ],
+ "across_sites": {
+  "dE_coulomb": {
+   "mean": -9800.8,
+   "sd": 58.4,
+   "min": -9892.1,
+   "max": -9731.2
+  },
+  "dE_lj": {
+   "mean": -97.0,
+   "sd": 11.3,
+   "min": -114.8,
+   "max": -80.1
+  },
+  "dE_MM": {
+   "mean": -9897.8,
+   "sd": 64.0,
+   "min": -9986.8,
+   "max": -9811.3
+  },
+  "dG_solv": {
+   "mean": 4221.1,
+   "sd": 36.0,
+   "min": 4153.8,
+   "max": 4259.2
+  },
+  "dG_total": {
+   "mean": -5676.7,
+   "sd": 49.5,
+   "min": -5747.6,
+   "max": -5603.9
+  }
+ },
+ "caveat": "One geometry, no ensemble and no entropy term. The six sites of one ring are not independent (D12), so their spread is not a standard error. Not a binding free energy and not comparable with a measured K_1/2.",
+ "seconds_total": 298
+}
